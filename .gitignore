@@ -1,0 +1,56 @@
+# Secrets (WiFi/token) – NEVER commit
+node1_sensor/secrets.h
+node2_actuator/secrets.h
+
+# Firmware binaries (dùng Git Releases hoặc lưu tạm bên ngoài)
+*.bin
+*.elf
+build/
+.pio/
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+venv/
+.venv/
+
+# macOS / Windows
+.DS_Store
+Thumbs.db
+
+# Arduino IDE tạm
+*.ino.globals.h
+
+# ThingsBoard local data (N07)
+local_tb/tb-data/
+local_tb/tb-logs/
+
+# ML: ket qua train/export (tao lai bang lenh) va du lieu DEMO tong hop
+ml/out/
+ml/data_demo/
+
+# Ghi chu lam viec cuc bo (khong dua len repo)
+CLAUDE.md
+.claude/
+
+# Anh chup goc (chua che thong tin ca nhan)
+anh_chup/
+
+# Video minh chung (qua lon cho GitHub): dua len YouTube/Drive, ghi link trong bao cao
+*.mp4
+
+# Huong dan git noi bo nhom (khong dua len repo)
+HUONG_DAN_GIT_NHOM.md
+HUONG_DAN_GIT_NHOM.pdf
+
+# Ban sao cu, file de bai, anh goc o thu muc goc (chua che thong tin)
+Smart_Green_House_IoT_Assignment-feature-m4-m9/
+BaoCaoMau_BaiTapLon_IoT.docx
+ThongBao_BaiTapLon_IoT.docx
+/*.png
+
+# Thu am tu thu, file tam, cache dung video
+docs/video/thu_am/recordings/
+docs/video/thu_am/_tmp/
+docs/video/hyperframes/.hyperframes/
