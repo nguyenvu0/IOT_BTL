@@ -1,0 +1,5 @@
+label=0
+minutes=3.0
+samples=89
+bad_lines=0
+note=trong phong, dau do ngap it hon s01, DHT20 de yen

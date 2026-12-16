@@ -1,0 +1,5 @@
+label=2
+minutes=3.0
+samples=88
+bad_lines=0
+note=am cao bang ha hoi lien tuc vao DHT20, khong dung nguon nhiet, dau do am

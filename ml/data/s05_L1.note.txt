@@ -1,0 +1,5 @@
+label=1
+minutes=3.0
+samples=90
+bad_lines=0
+note=dat kho / vi tri khac s04, trong phong

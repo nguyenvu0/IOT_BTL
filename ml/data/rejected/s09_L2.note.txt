@@ -1,0 +1,5 @@
+label=2
+minutes=3.0
+samples=88
+bad_lines=0
+note=am/am nhe gan DHT20 (cach lam: chua xac nhan), dau do am

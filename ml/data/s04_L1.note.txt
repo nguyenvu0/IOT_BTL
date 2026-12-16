@@ -1,0 +1,5 @@
+label=1
+minutes=3.0
+samples=87
+bad_lines=2
+note=dau do lau kho, trong khong khi, trong phong
