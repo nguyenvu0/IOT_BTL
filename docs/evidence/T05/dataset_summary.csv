@@ -1,0 +1,13 @@
+file,label,samples,windows,dropped_fault_windows_without_fault
+s01_L0.csv,0,90,86,0
+s02_L0.csv,0,89,85,0
+s03_L0.csv,0,89,85,0
+s04_L1.csv,1,87,83,0
+s05_L1.csv,1,90,86,0
+s06_L1.csv,1,91,87,0
+s07_L2.csv,2,88,84,0
+s08_L2.csv,2,89,85,0
+s09_L2.csv,2,91,87,0
+s10_L3.csv,3,82,78,0
+s11_L3.csv,3,81,77,0
+s12_L3.csv,3,81,77,0

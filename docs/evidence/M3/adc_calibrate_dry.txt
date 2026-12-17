@@ -1,0 +1,8 @@
+# tools/adc_calibrate tren Node 1 (COM12), 12/11/2026, cam bien dat KHO trong khong khi
+# Day: A0 (module) -> A1 (GPIO2), VCC -> 3V3, GND -> GND, D0 khong cam. ADC 12-bit.
+raw avg=4095 min=4095 max=4095
+raw avg=4095 min=4095 max=4095
+raw avg=4095 min=4095 max=4095
+raw avg=4095 min=4095 max=4095
+raw avg=4095 min=4095 max=4095
+# Nhan xet: bao hoa o 4095 (min=max), chua phan biet duoc "kho that" voi "day long/chan tha noi". Can do luc uot.

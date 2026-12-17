@@ -1,0 +1,19 @@
+# tools/i2c_scan, Serial 115200, SDA=11 SCL=12 (xem Muc 3.1 bao cao)
+# 08/11/2026 lan 1 (LCD chua gan): COM3 -> "Done, 0 device(s)"; COM12 -> "Found device at 0x38" (DHT20)
+# 08/11/2026 lan 2 (sau khi gan LCD vao board COM3 = Node 2):
+Scanning I2C (SDA=11, SCL=12)...
+Found device at 0x21
+Done, 1 device(s)
+# => LCD1602 o 0x21, khop LCD_I2C_ADDR trong config.h. Chua kiem tra hien thi chu tren LCD.
+# 12/11/2026 (Node 1 = COM12: LCD + DHT20 bang day Grove, cam bien dat bang jumper A1):
+Scanning I2C (SDA=11, SCL=12)...
+Found device at 0x21
+Found device at 0x38
+Done, 2 device(s)
+# => Node 1: LCD 0x21 + DHT20 0x38 deu nhan. Chua do cam bien dat (adc_calibrate chua chay).
+# 12/11/2026 Node 2 = COM3 (LCD bang jumper): KHONG mo duoc cong ("A device attached to the system is not functioning"), chua quet duoc.
+# 12/11/2026 (sau khi kiem tra lai day) Node 2 = COM3 (LCD cam bang jumper):
+Scanning I2C (SDA=11, SCL=12)...
+Found device at 0x27
+Done, 1 device(s)
+# => LCD Node 2 o 0x27 (khac Node 1 o 0x21) -> node2_actuator/config.h LCD_I2C_ADDR = 0x27.
