@@ -1,0 +1,101 @@
+16:02:41.375 # bat dau ghi COM3
+16:02:41.375 # mo cong
+16:02:41.535 [OTA] state DOWNLOADING
+16:02:42.600 [OTA] state DOWNLOADING
+16:02:43.007 [NOW] rx seq=3581 T=24.8 H=58.2 soil=100 cls=0 ht=255
+16:02:43.661 [OTA] state DOWNLOADING
+16:02:44.128 [MQTT] telemetry sent: {"fan":0,"pump":0,"auto":true,"rssi":-47,"heap":193708,"uptime":7,"fw_version":"1.0.0","alert_level":0,"espnow_age_s":1}
+16:02:44.803 [OTA] state DOWNLOADING
+16:02:45.010 [NOW] rx seq=3582 T=24.8 H=58.2 soil=100 cls=0 ht=255
+16:02:45.852 [OTA] state DOWNLOADING
+16:02:47.005 [NOW] rx seq=3583 T=24.8 H=58.2 soil=100 cls=0 ht=255
+16:02:47.021 [STATS] up=10s heap=198380 minheap=186132 stack_free: control=2088 display=2020 actuator=1780 coreiot=4692 espnow=1724 web=4288
+16:02:47.036 [OTA] state DOWNLOADING
+16:02:47.508 [NOW] stats rx=5 lost=0 loss=0% dup=0 reboot=0 bad_ver=0 bad_src=0 bad_len=0 qfull=0 ack_err=0
+16:02:48.087 [OTA] state DOWNLOADING
+16:02:49.024 [NOW] rx seq=3584 T=24.8 H=58.3 soil=100 cls=0 ht=255
+16:02:49.276 [OTA] state DOWNLOADING
+16:02:49.282 [MQTT] telemetry sent: {"fan":0,"pump":0,"auto":true,"rssi":-45,"heap":193852,"uptime":12,"fw_version":"1.0.0","alert_level":0,"espnow_age_s":0}
+16:02:50.369 [OTA] state DOWNLOADING
+16:02:51.031 [NOW] rx seq=3585 T=24.8 H=58.2 soil=100 cls=0 ht=255
+16:02:51.547 [OTA] state DOWNLOADING
+16:02:52.579 [OTA] state DOWNLOADING
+16:02:53.023 [NOW] rx seq=3586 T=24.8 H=58.2 soil=100 cls=0 ht=255
+16:02:53.712 [OTA] state DOWNLOADING
+16:02:54.366 [MQTT] telemetry sent: {"fan":0,"pump":0,"auto":true,"rssi":-46,"heap":195788,"uptime":17,"fw_version":"1.0.0","alert_level":0,"espnow_age_s":1}
+16:02:54.747 [OTA] state DOWNLOADING
+16:02:55.043 [NOW] rx seq=3587 T=24.8 H=58.2 soil=100 cls=0 ht=255
+16:02:55.879 [OTA] state DOWNLOADING
+16:02:57.026 [OTA] state DOWNLOADING
+16:02:57.031 [STATS] up=20s heap=198756 minheap=186132 stack_free: control=2088 display=2020 actuator=1780 coreiot=4692 espnow=1724 web=4288
+16:02:57.044 [NOW] stats rx=9 lost=0 loss=0% dup=0 reboot=0 bad_ver=0 bad_src=0 bad_len=0 qfull=0 ack_err=0
+16:02:57.047 [NOW] rx seq=3588 T=24.8 H=58.3 soil=100 cls=0 ht=255
+16:02:57.943 [OTA] state DOWNLOADING
+16:02:58.944 [OTA] state DOWNLOADING
+16:02:59.036 [NOW] rx seq=3589 T=24.8 H=58.2 soil=100 cls=0 ht=255
+16:02:59.475 [MQTT] telemetry sent: {"fan":0,"pump":0,"auto":true,"rssi":-44,"heap":195788,"uptime":22,"fw_version":"1.0.0","alert_level":0,"espnow_age_s":0}
+16:02:59.991 [OTA] state DOWNLOADING
+16:03:00.990 [OTA] state DOWNLOADING
+16:03:01.048 [NOW] rx seq=3590 T=24.8 H=58.3 soil=100 cls=0 ht=255
+16:03:02.017 [OTA] state DOWNLOADING
+16:03:03.053 [NOW] rx seq=3591 T=24.8 H=58.2 soil=100 cls=0 ht=255
+16:03:03.149 [OTA] state DOWNLOADING
+16:03:04.175 [OTA] state DOWNLOADING
+16:03:04.551 [MQTT] telemetry sent: {"fan":0,"pump":0,"auto":true,"rssi":-45,"heap":195788,"uptime":27,"fw_version":"1.0.0","alert_level":0,"espnow_age_s":1}
+16:03:05.052 [NOW] rx seq=3592 T=24.8 H=58.2 soil=100 cls=0 ht=255
+16:03:05.289 [OTA] state DOWNLOADING
+16:03:06.344 [OTA] state DOWNLOADING
+16:03:07.034 [STATS] up=30s heap=191864 minheap=186132 stack_free: control=2088 display=2020 actuator=1780 coreiot=4692 espnow=1724 web=4288
+16:03:07.063 [NOW] stats rx=14 lost=0 loss=0% dup=0 reboot=0 bad_ver=0 bad_src=0 bad_len=0 qfull=0 ack_err=0
+16:03:07.067 [NOW] rx seq=3593 T=24.8 H=58.2 soil=100 cls=0 ht=255
+16:03:07.476 [OTA] state DOWNLOADING
+16:03:09.066 [OTA] state DOWNLOADING
+16:03:09.066 [NOW] rx seq=3594 T=24.8 H=58.3 soil=100 cls=0 ht=255
+16:03:09.524 [OTA] state DOWNLOADING
+16:03:09.656 [MQTT] telemetry sent: {"fan":0,"pump":0,"auto":true,"rssi":-44,"heap":196024,"uptime":32,"fw_version":"1.0.0","alert_level":0,"espnow_age_s":0}
+16:03:10.562 [OTA] state DOWNLOADING
+16:03:11.068 [NOW] rx seq=3595 T=24.8 H=58.3 soil=100 cls=0 ht=255
+16:03:11.604 [OTA] state DOWNLOADING
+16:03:12.608 [OTA] state DOWNLOADING
+16:03:13.073 [NOW] rx seq=3596 T=24.8 H=58.3 soil=100 cls=0 ht=255
+16:03:13.644 [OTA] state DOWNLOADING
+16:03:14.649 [OTA] state DOWNLOADING
+16:03:14.788 [MQTT] telemetry sent: {"fan":0,"pump":0,"auto":true,"rssi":-44,"heap":196024,"uptime":37,"fw_version":"1.0.0","alert_level":0,"espnow_age_s":1}
+16:03:15.078 [NOW] rx seq=3597 T=24.8 H=58.3 soil=100 cls=0 ht=255
+16:03:15.769 [OTA] state DOWNLOADING
+16:03:16.804 [OTA] state DOWNLOADING
+16:03:16.982 [NOW] rx seq=3598 T=24.8 H=58.3 soil=100 cls=0 ht=255
+16:03:17.483 [STATS] up=40s heap=196608 minheap=186132 stack_free: control=2088 display=2020 actuator=1780 coreiot=4692 espnow=1724 web=4288
+16:03:17.490 [NOW] stats rx=20 lost=0 loss=0% dup=0 reboot=0 bad_ver=0 bad_src=0 bad_len=0 qfull=0 ack_err=0
+16:03:17.789 [OTA] downloaded 1068400 B in 38421 ms
+16:03:17.789 [OTA] state DOWNLOADED
+16:03:17.789 [OTA] state VERIFIED
+16:03:17.907 [OTA] state UPDATING
+16:03:18.928 ESP-ROM:esp32s3-20210327
+16:03:18.928 Build:Mar 27 2021
+16:03:18.934 rst:0xc (RTC_SW_CPU_RST),boot:0x2a (SPI_FAST_FLASH_BOOT)
+16:03:18.935 Saved PC:0x4037b8f2
+16:03:18.935 SPIWP:0xee
+16:03:18.935 mode:DIO, clock div:1
+16:03:18.935 load:0x3fce2820,len:0x1188
+16:03:18.941 load:0x403c8700,len:0x4
+16:03:18.941 load:0x403c8704,len:0xbf0
+16:03:18.941 load:0x403cb700,len:0x30e4
+16:03:18.948 entry 0x403c88ac
+16:03:19.181 [CFG] using secrets.h (ssid='***' host=app.coreiot.io:1883)
+16:03:19.191 [MAIN] greenhouse-node2 v1.0.1 boot
+16:03:19.191 [ACT] fan=OFF pump=OFF (auto)
+16:03:19.226 [WIFI] connecting to '<ssid>' (attempt 1)
+16:03:19.281 [NOW] ready, self=80:B5:4E:DF:FD:AC ch=1
+16:03:19.281 [WEB] server on port 80
+16:03:20.681 [WIFI] connected ip=192.168.0.23 rssi=-45 ch=9
+16:03:20.684 [MQTT] connecting app.coreiot.io:1883 token=<hidden>
+16:03:20.796 [MQTT] connected, subscribe RPC ok
+16:03:20.804 [OTA] after reboot: expected 1.0.1 running 1.0.1 -> UPDATED
+16:03:20.812 [MQTT] telemetry sent: {"fan":0,"pump":0,"auto":true,"rssi":-45,"heap":200120,"uptime":1,"fw_version":"1.0.1","alert_level":0,"espnow_age_s":999}
+16:03:20.984 [NOW] rx seq=3600 T=24.8 H=58.2 soil=100 cls=0 ht=255
+16:03:21.185 [CTRL] data fresh
+16:03:22.989 [NOW] rx seq=3601 T=24.8 H=58.3 soil=100 cls=0 ht=255
+16:03:24.992 [NOW] rx seq=3602 T=24.8 H=58.3 soil=100 cls=0 ht=255
+16:03:25.816 [MQTT] telemetry sent: {"fan":0,"pump":0,"auto":true,"rssi":-43,"heap":202708,"uptime":6,"fw_version":"1.0.1","alert_level":0,"espnow_age_s":0}
+16:03:26.823 # ket thuc ghi

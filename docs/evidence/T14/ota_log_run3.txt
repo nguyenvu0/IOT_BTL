@@ -1,0 +1,1568 @@
+16:14:44.644 # bat dau ghi COM3
+16:14:44.658 # mo cong
+16:14:44.977 [NOW] rx seq=3942 T=24.7 H=58.4 soil=100 cls=0 ht=255
+16:14:45.531 [MQTT] telemetry sent: {"fan":0,"pump":0,"auto":true,"rssi":-41,"heap":201840,"uptime":686,"fw_version":"1.0.1","alert_level":0,"espnow_age_s":0}
+16:14:46.983 [NOW] rx seq=3943 T=24.7 H=58.4 soil=100 cls=0 ht=255
+16:14:48.987 [NOW] rx seq=3944 T=24.7 H=58.4 soil=100 cls=0 ht=255
+16:14:49.243 [STATS] up=690s heap=202984 minheap=191104 stack_free: control=2088 display=2020 actuator=2056 coreiot=4728 espnow=1736 web=4292
+16:14:49.497 [NOW] stats rx=345 lost=0 loss=0% dup=0 reboot=0 bad_ver=0 bad_src=0 bad_len=0 qfull=0 ack_err=0
+16:14:50.549 [MQTT] telemetry sent: {"fan":0,"pump":0,"auto":true,"rssi":-44,"heap":201840,"uptime":691,"fw_version":"1.0.1","alert_level":0,"espnow_age_s":1}
+16:14:51.017 [NOW] rx seq=3945 T=24.7 H=58.4 soil=100 cls=0 ht=255
+16:14:53.023 [NOW] rx seq=3946 T=24.7 H=58.4 soil=100 cls=0 ht=255
+16:14:55.021 [NOW] rx seq=3947 T=24.7 H=58.4 soil=100 cls=0 ht=255
+16:14:55.538 [MQTT] telemetry sent: {"fan":0,"pump":0,"auto":true,"rssi":-43,"heap":201840,"uptime":696,"fw_version":"1.0.1","alert_level":0,"espnow_age_s":0}
+16:14:57.020 [NOW] rx seq=3948 T=24.7 H=58.4 soil=100 cls=0 ht=255
+16:14:59.034 [NOW] rx seq=3949 T=24.7 H=58.4 soil=100 cls=0 ht=255
+16:14:59.254 [STATS] up=700s heap=202984 minheap=191104 stack_free: control=2088 display=2020 actuator=2056 coreiot=4728 espnow=1736 web=4292
+16:14:59.531 [NOW] stats rx=350 lost=0 loss=0% dup=0 reboot=0 bad_ver=0 bad_src=0 bad_len=0 qfull=0 ack_err=0
+16:15:00.597 [MQTT] telemetry sent: {"fan":0,"pump":0,"auto":true,"rssi":-42,"heap":201840,"uptime":701,"fw_version":"1.0.1","alert_level":0,"espnow_age_s":1}
+16:15:01.031 [NOW] rx seq=3950 T=24.7 H=58.4 soil=100 cls=0 ht=255
+16:15:03.045 [NOW] rx seq=3951 T=24.7 H=58.4 soil=100 cls=0 ht=255
+16:15:05.053 [NOW] rx seq=3952 T=24.6 H=58.5 soil=100 cls=0 ht=255
+16:15:05.598 [MQTT] telemetry sent: {"fan":0,"pump":0,"auto":true,"rssi":-42,"heap":201840,"uptime":706,"fw_version":"1.0.1","alert_level":0,"espnow_age_s":0}
+16:15:07.052 [NOW] rx seq=3953 T=24.7 H=58.4 soil=100 cls=0 ht=255
+16:15:09.056 [NOW] rx seq=3954 T=24.7 H=58.5 soil=100 cls=0 ht=255
+16:15:09.248 [STATS] up=710s heap=202984 minheap=191104 stack_free: control=2088 display=2020 actuator=2056 coreiot=4728 espnow=1736 web=4292
+16:15:09.551 [NOW] stats rx=355 lost=0 loss=0% dup=0 reboot=0 bad_ver=0 bad_src=0 bad_len=0 qfull=0 ack_err=0
+16:15:10.592 [MQTT] telemetry sent: {"fan":0,"pump":0,"auto":true,"rssi":-44,"heap":201840,"uptime":711,"fw_version":"1.0.1","alert_level":0,"espnow_age_s":1}
+16:15:11.066 [NOW] rx seq=3955 T=24.7 H=58.4 soil=100 cls=0 ht=255
+16:15:13.071 [NOW] rx seq=3956 T=24.6 H=58.4 soil=100 cls=0 ht=255
+16:15:15.075 [NOW] rx seq=3957 T=24.7 H=58.5 soil=100 cls=0 ht=255
+16:15:15.646 [MQTT] telemetry sent: {"fan":0,"pump":0,"auto":true,"rssi":-44,"heap":201840,"uptime":716,"fw_version":"1.0.1","alert_level":0,"espnow_age_s":0}
+16:15:17.080 [NOW] rx seq=3958 T=24.6 H=58.4 soil=100 cls=0 ht=255
+16:15:19.081 [NOW] rx seq=3959 T=24.6 H=58.4 soil=100 cls=0 ht=255
+16:15:19.252 [STATS] up=720s heap=202984 minheap=191104 stack_free: control=2088 display=2020 actuator=2056 coreiot=4728 espnow=1736 web=4292
+16:15:19.583 [NOW] stats rx=360 lost=0 loss=0% dup=0 reboot=0 bad_ver=0 bad_src=0 bad_len=0 qfull=0 ack_err=0
+16:15:20.653 [MQTT] telemetry sent: {"fan":0,"pump":0,"auto":true,"rssi":-43,"heap":201840,"uptime":721,"fw_version":"1.0.1","alert_level":0,"espnow_age_s":1}
+16:15:20.984 [NOW] rx seq=3960 T=24.6 H=58.4 soil=100 cls=0 ht=255
+16:15:22.991 [NOW] rx seq=3961 T=24.7 H=58.4 soil=100 cls=0 ht=255
+16:15:24.987 [NOW] rx seq=3962 T=24.6 H=58.4 soil=100 cls=0 ht=255
+16:15:25.661 [MQTT] telemetry sent: {"fan":0,"pump":0,"auto":true,"rssi":-43,"heap":201840,"uptime":726,"fw_version":"1.0.1","alert_level":0,"espnow_age_s":0}
+16:15:26.992 [NOW] rx seq=3963 T=24.7 H=58.5 soil=100 cls=0 ht=255
+16:15:28.993 [NOW] rx seq=3964 T=24.6 H=58.5 soil=100 cls=0 ht=255
+16:15:29.253 [STATS] up=730s heap=202984 minheap=191104 stack_free: control=2088 display=2020 actuator=2056 coreiot=4728 espnow=1736 web=4292
+16:15:29.505 [NOW] stats rx=365 lost=0 loss=0% dup=0 reboot=0 bad_ver=0 bad_src=0 bad_len=0 qfull=0 ack_err=0
+16:15:30.658 [MQTT] telemetry sent: {"fan":0,"pump":0,"auto":true,"rssi":-45,"heap":201840,"uptime":731,"fw_version":"1.0.1","alert_level":0,"espnow_age_s":1}
+16:15:30.994 [NOW] rx seq=3965 T=24.6 H=58.5 soil=100 cls=0 ht=255
+16:15:33.001 [NOW] rx seq=3966 T=24.6 H=58.5 soil=100 cls=0 ht=255
+16:15:35.021 [NOW] rx seq=3967 T=24.6 H=58.4 soil=100 cls=0 ht=255
+16:15:37.025 [MQTT] telemetry sent: {"fan":0,"pump":0,"auto":true,"rssi":-42,"heap":201836,"uptime":736,"fw_version":"1.0.1","alert_level":0,"espnow_age_s":0}
+16:15:37.025 [NOW] rx seq=3968 T=24.6 H=58.5 soil=100 cls=0 ht=255
+16:15:39.026 [NOW] rx seq=3969 T=24.6 H=58.5 soil=100 cls=0 ht=255
+16:15:39.259 [STATS] up=740s heap=202984 minheap=191104 stack_free: control=2088 display=2020 actuator=2056 coreiot=4728 espnow=1736 web=4292
+16:15:39.520 [NOW] stats rx=370 lost=0 loss=0% dup=0 reboot=0 bad_ver=0 bad_src=0 bad_len=0 qfull=0 ack_err=0
+16:15:40.663 [MQTT] telemetry sent: {"fan":0,"pump":0,"auto":true,"rssi":-44,"heap":201836,"uptime":741,"fw_version":"1.0.1","alert_level":0,"espnow_age_s":1}
+16:15:41.029 [NOW] rx seq=3970 T=24.6 H=58.5 soil=100 cls=0 ht=255
+16:15:43.024 [NOW] rx seq=3971 T=24.6 H=58.5 soil=100 cls=0 ht=255
+16:15:45.031 [NOW] rx seq=3972 T=24.6 H=58.5 soil=100 cls=0 ht=255
+16:15:45.720 [MQTT] telemetry sent: {"fan":0,"pump":0,"auto":true,"rssi":-44,"heap":201836,"uptime":746,"fw_version":"1.0.1","alert_level":0,"espnow_age_s":0}
+16:15:47.031 [NOW] rx seq=3973 T=24.6 H=58.5 soil=100 cls=0 ht=255
+16:15:49.038 [NOW] rx seq=3974 T=24.6 H=58.6 soil=100 cls=0 ht=255
+16:15:49.262 [STATS] up=750s heap=202984 minheap=191104 stack_free: control=2088 display=2020 actuator=2056 coreiot=4728 espnow=1736 web=4292
+16:15:49.541 [NOW] stats rx=375 lost=0 loss=0% dup=0 reboot=0 bad_ver=0 bad_src=0 bad_len=0 qfull=0 ack_err=0
+16:15:50.722 [MQTT] telemetry sent: {"fan":0,"pump":0,"auto":true,"rssi":-41,"heap":201836,"uptime":751,"fw_version":"1.0.1","alert_level":0,"espnow_age_s":1}
+16:15:53.053 [NOW] rx seq=3975 T=24.6 H=58.5 soil=100 cls=0 ht=255
+16:15:53.057 [NOW] rx seq=3976 T=24.6 H=58.5 soil=100 cls=0 ht=255
+16:15:55.049 [NOW] rx seq=3977 T=24.6 H=58.6 soil=100 cls=0 ht=255
+16:15:55.764 [MQTT] telemetry sent: {"fan":0,"pump":0,"auto":true,"rssi":-43,"heap":200260,"uptime":756,"fw_version":"1.0.1","alert_level":0,"espnow_age_s":0}
+16:15:57.061 [NOW] rx seq=3978 T=24.6 H=58.5 soil=100 cls=0 ht=255
+16:15:59.053 [NOW] rx seq=3979 T=24.6 H=58.5 soil=100 cls=0 ht=255
+16:15:59.248 [STATS] up=760s heap=199832 minheap=191104 stack_free: control=2088 display=2020 actuator=2056 coreiot=4728 espnow=1736 web=4292
+16:15:59.566 [NOW] stats rx=380 lost=0 loss=0% dup=0 reboot=0 bad_ver=0 bad_src=0 bad_len=0 qfull=0 ack_err=0
+16:16:00.823 [MQTT] telemetry sent: {"fan":0,"pump":0,"auto":true,"rssi":-43,"heap":198684,"uptime":761,"fw_version":"1.0.1","alert_level":0,"espnow_age_s":1}
+16:16:01.072 [NOW] rx seq=3980 T=24.6 H=58.5 soil=100 cls=0 ht=255
+16:16:03.074 [NOW] rx seq=3981 T=24.6 H=58.5 soil=100 cls=0 ht=255
+16:16:05.065 [NOW] rx seq=3982 T=24.6 H=58.6 soil=100 cls=0 ht=255
+16:16:05.820 [MQTT] telemetry sent: {"fan":0,"pump":0,"auto":true,"rssi":-43,"heap":201836,"uptime":766,"fw_version":"1.0.1","alert_level":0,"espnow_age_s":0}
+16:16:07.075 [NOW] rx seq=3983 T=24.6 H=58.6 soil=100 cls=0 ht=255
+16:16:08.976 [NOW] rx seq=3984 T=24.6 H=58.6 soil=100 cls=0 ht=255
+16:16:09.264 [STATS] up=770s heap=202984 minheap=191104 stack_free: control=2088 display=2020 actuator=2056 coreiot=4728 espnow=1736 web=4292
+16:16:10.870 [NOW] stats rx=385 lost=0 loss=0% dup=0 reboot=0 bad_ver=0 bad_src=0 bad_len=0 qfull=0 ack_err=0
+16:16:10.981 [MQTT] telemetry sent: {"fan":0,"pump":0,"auto":true,"rssi":-42,"heap":201836,"uptime":771,"fw_version":"1.0.1","alert_level":0,"espnow_age_s":1}
+16:16:10.981 [NOW] rx seq=3985 T=24.6 H=58.6 soil=100 cls=0 ht=255
+16:16:12.983 [NOW] rx seq=3986 T=24.6 H=58.6 soil=100 cls=0 ht=255
+16:16:14.988 [NOW] rx seq=3987 T=24.6 H=58.6 soil=100 cls=0 ht=255
+16:16:15.923 [MQTT] telemetry sent: {"fan":0,"pump":0,"auto":true,"rssi":-43,"heap":201836,"uptime":776,"fw_version":"1.0.1","alert_level":0,"espnow_age_s":0}
+16:16:17.001 [NOW] rx seq=3988 T=24.6 H=58.6 soil=100 cls=0 ht=255
+16:16:19.001 [NOW] rx seq=3989 T=24.6 H=58.6 soil=100 cls=0 ht=255
+16:16:19.264 [STATS] up=780s heap=202984 minheap=191104 stack_free: control=2088 display=2020 actuator=2056 coreiot=4728 espnow=1736 web=4292
+16:16:19.504 [NOW] stats rx=390 lost=0 loss=0% dup=0 reboot=0 bad_ver=0 bad_src=0 bad_len=0 qfull=0 ack_err=0
+16:16:20.923 [MQTT] telemetry sent: {"fan":0,"pump":0,"auto":true,"rssi":-43,"heap":201836,"uptime":781,"fw_version":"1.0.1","alert_level":0,"espnow_age_s":1}
+16:16:21.003 [NOW] rx seq=3990 T=24.6 H=58.6 soil=100 cls=0 ht=255
+16:16:23.005 [NOW] rx seq=3991 T=24.6 H=58.6 soil=100 cls=0 ht=255
+16:16:25.001 [NOW] rx seq=3992 T=24.6 H=58.6 soil=100 cls=0 ht=255
+16:16:25.928 [MQTT] telemetry sent: {"fan":0,"pump":0,"auto":true,"rssi":-41,"heap":200260,"uptime":786,"fw_version":"1.0.1","alert_level":0,"espnow_age_s":0}
+16:16:29.013 [NOW] rx seq=3993 T=24.6 H=58.5 soil=100 cls=0 ht=255
+16:16:29.013 [NOW] rx seq=3994 T=24.6 H=58.6 soil=100 cls=0 ht=255
+16:16:29.266 [STATS] up=790s heap=202984 minheap=191104 stack_free: control=2088 display=2020 actuator=2056 coreiot=4728 espnow=1736 web=4292
+16:16:30.934 [NOW] stats rx=395 lost=0 loss=0% dup=0 reboot=0 bad_ver=0 bad_src=0 bad_len=0 qfull=0 ack_err=0
+16:16:30.941 [MQTT] telemetry sent: {"fan":0,"pump":0,"auto":true,"rssi":-42,"heap":201836,"uptime":791,"fw_version":"1.0.1","alert_level":0,"espnow_age_s":1}
+16:16:31.029 [NOW] rx seq=3995 T=24.6 H=58.6 soil=100 cls=0 ht=255
+16:16:33.030 [NOW] rx seq=3996 T=24.6 H=58.6 soil=100 cls=0 ht=255
+16:16:35.035 [NOW] rx seq=3997 T=24.6 H=58.6 soil=100 cls=0 ht=255
+16:16:35.925 [MQTT] telemetry sent: {"fan":0,"pump":0,"auto":true,"rssi":-42,"heap":201844,"uptime":796,"fw_version":"1.0.1","alert_level":0,"espnow_age_s":0}
+16:16:37.042 [NOW] rx seq=3998 T=24.6 H=58.6 soil=100 cls=0 ht=255
+16:16:39.038 [NOW] rx seq=3999 T=24.6 H=58.5 soil=100 cls=0 ht=255
+16:16:39.267 [STATS] up=800s heap=202988 minheap=191104 stack_free: control=2088 display=2020 actuator=2056 coreiot=4728 espnow=1736 web=4292
+16:16:39.545 [NOW] stats rx=400 lost=0 loss=0% dup=0 reboot=0 bad_ver=0 bad_src=0 bad_len=0 qfull=0 ack_err=0
+16:16:40.989 [MQTT] telemetry sent: {"fan":0,"pump":0,"auto":true,"rssi":-42,"heap":201844,"uptime":801,"fw_version":"1.0.1","alert_level":0,"espnow_age_s":1}
+16:16:43.058 [NOW] rx seq=4000 T=24.6 H=58.6 soil=100 cls=0 ht=255
+16:16:43.063 [NOW] rx seq=4001 T=24.6 H=58.5 soil=100 cls=0 ht=255
+16:16:45.062 [NOW] rx seq=4002 T=24.6 H=58.5 soil=100 cls=0 ht=255
+16:16:46.043 [MQTT] telemetry sent: {"fan":0,"pump":0,"auto":true,"rssi":-42,"heap":201844,"uptime":806,"fw_version":"1.0.1","alert_level":0,"espnow_age_s":0}
+16:16:47.067 [NOW] rx seq=4003 T=24.6 H=58.5 soil=100 cls=0 ht=255
+16:16:49.067 [NOW] rx seq=4004 T=24.6 H=58.5 soil=100 cls=0 ht=255
+16:16:49.272 [STATS] up=810s heap=202988 minheap=191104 stack_free: control=2088 display=2020 actuator=2056 coreiot=4728 espnow=1736 web=4292
+16:16:49.558 [NOW] stats rx=405 lost=0 loss=0% dup=0 reboot=0 bad_ver=0 bad_src=0 bad_len=0 qfull=0 ack_err=0
+16:16:51.073 [NOW] rx seq=4005 T=24.6 H=58.5 soil=100 cls=0 ht=255
+16:16:51.095 [MQTT] telemetry sent: {"fan":0,"pump":0,"auto":true,"rssi":-43,"heap":201844,"uptime":811,"fw_version":"1.0.1","alert_level":0,"espnow_age_s":0}
+16:16:53.070 [NOW] rx seq=4006 T=24.6 H=58.5 soil=100 cls=0 ht=255
+16:16:55.084 [NOW] rx seq=4007 T=24.6 H=58.5 soil=100 cls=0 ht=255
+16:16:56.141 [MQTT] telemetry sent: {"fan":0,"pump":0,"auto":true,"rssi":-44,"heap":201844,"uptime":816,"fw_version":"1.0.1","alert_level":0,"espnow_age_s":1}
+16:16:57.084 [NOW] rx seq=4008 T=24.6 H=58.5 soil=100 cls=0 ht=255
+16:16:58.985 [NOW] rx seq=4009 T=24.6 H=58.5 soil=100 cls=0 ht=255
+16:16:59.270 [STATS] up=820s heap=202988 minheap=191104 stack_free: control=2088 display=2020 actuator=2056 coreiot=4728 espnow=1736 web=4292
+16:16:59.486 [NOW] stats rx=410 lost=0 loss=0% dup=0 reboot=0 bad_ver=0 bad_src=0 bad_len=0 qfull=0 ack_err=0
+16:17:00.993 [NOW] rx seq=4010 T=24.6 H=58.5 soil=100 cls=0 ht=255
+16:17:01.194 [MQTT] telemetry sent: {"fan":0,"pump":0,"auto":true,"rssi":-44,"heap":201844,"uptime":822,"fw_version":"1.0.1","alert_level":0,"espnow_age_s":0}
+16:17:02.996 [NOW] rx seq=4011 T=24.6 H=58.5 soil=100 cls=0 ht=255
+16:17:04.990 [NOW] rx seq=4012 T=24.6 H=58.5 soil=100 cls=0 ht=255
+16:17:06.203 [MQTT] telemetry sent: {"fan":0,"pump":0,"auto":true,"rssi":-43,"heap":201844,"uptime":827,"fw_version":"1.0.1","alert_level":0,"espnow_age_s":1}
+16:17:07.006 [NOW] rx seq=4013 T=24.6 H=58.4 soil=100 cls=0 ht=255
+16:17:09.008 [NOW] rx seq=4014 T=24.6 H=58.5 soil=100 cls=0 ht=255
+16:17:09.257 [STATS] up=830s heap=202988 minheap=191104 stack_free: control=2088 display=2020 actuator=2056 coreiot=4728 espnow=1736 web=4292
+16:17:09.498 [NOW] stats rx=415 lost=0 loss=0% dup=0 reboot=0 bad_ver=0 bad_src=0 bad_len=0 qfull=0 ack_err=0
+16:17:11.009 [NOW] rx seq=4015 T=24.6 H=58.5 soil=100 cls=0 ht=255
+16:17:11.245 [MQTT] telemetry sent: {"fan":0,"pump":0,"auto":true,"rssi":-43,"heap":201844,"uptime":832,"fw_version":"1.0.1","alert_level":0,"espnow_age_s":0}
+16:17:12.999 [NOW] rx seq=4016 T=24.6 H=58.5 soil=100 cls=0 ht=255
+16:17:15.014 [NOW] rx seq=4017 T=24.6 H=58.5 soil=100 cls=0 ht=255
+16:17:16.243 [MQTT] telemetry sent: {"fan":0,"pump":0,"auto":true,"rssi":-43,"heap":201844,"uptime":837,"fw_version":"1.0.1","alert_level":0,"espnow_age_s":1}
+16:17:17.012 [NOW] rx seq=4018 T=24.6 H=58.5 soil=100 cls=0 ht=255
+16:17:19.020 [NOW] rx seq=4019 T=24.6 H=58.4 soil=100 cls=0 ht=255
+16:17:19.257 [STATS] up=840s heap=201412 minheap=191104 stack_free: control=2088 display=2020 actuator=2056 coreiot=4728 espnow=1736 web=4292
+16:17:19.513 [NOW] stats rx=420 lost=0 loss=0% dup=0 reboot=0 bad_ver=0 bad_src=0 bad_len=0 qfull=0 ack_err=0
+16:17:21.027 [NOW] rx seq=4020 T=24.6 H=58.5 soil=100 cls=0 ht=255
+16:17:21.251 [MQTT] telemetry sent: {"fan":0,"pump":0,"auto":true,"rssi":-41,"heap":201844,"uptime":842,"fw_version":"1.0.1","alert_level":0,"espnow_age_s":0}
+16:17:23.037 [NOW] rx seq=4021 T=24.6 H=58.4 soil=100 cls=0 ht=255
+16:17:25.036 [NOW] rx seq=4022 T=24.6 H=58.4 soil=100 cls=0 ht=255
+16:17:26.757 [MQTT] telemetry sent: {"fan":0,"pump":0,"auto":true,"rssi":-41,"heap":201844,"upt
+16:17:27.030 ime":847,"fw_version":"1.0.1","alert_level":0,"espnow_age_s":1}
+16:17:27.046 [NOW] rx seq=4023 T=24.6 H=58.4 soil=100 cls=0 ht=255
+16:17:29.033 [NOW] rx seq=4024 T=24.6 H=58.4 soil=100 cls=0 ht=255
+16:17:29.257 [STATS] up=850s heap=202988 minheap=191104 stack_free: control=2088 display=2020 actuator=2056 coreiot=4728 espnow=1736 web=4292
+16:17:29.546 [NOW] stats rx=425 lost=0 loss=0% dup=0 reboot=0 bad_ver=0 bad_src=0 bad_len=0 qfull=0 ack_err=0
+16:17:31.048 [NOW] rx seq=4025 T=24.6 H=58.4 soil=100 cls=0 ht=255
+16:17:31.251 [MQTT] telemetry sent: {"fan":0,"pump":0,"auto":true,"rssi":-41,"heap":201620,"uptime":852,"fw_version":"1.0.1","alert_level":0,"espnow_age_s":0}
+16:17:33.044 [NOW] rx seq=4026 T=24.6 H=58.4 soil=100 cls=0 ht=255
+16:17:35.056 [NOW] rx seq=4027 T=24.6 H=58.4 soil=100 cls=0 ht=255
+16:17:36.251 [MQTT] telemetry sent: {"fan":0,"pump":0,"auto":true,"rssi":-41,"heap":201844,"uptime":857,"fw_version":"1.0.1","alert_level":0,"espnow_age_s":1}
+16:17:37.056 [NOW] rx seq=4028 T=24.6 H=58.4 soil=100 cls=0 ht=255
+16:17:39.056 [NOW] rx seq=4029 T=24.6 H=58.4 soil=100 cls=0 ht=255
+16:17:39.264 [STATS] up=860s heap=202988 minheap=191104 stack_free: control=2088 display=2020 actuator=2056 coreiot=4728 espnow=1736 web=4292
+16:17:39.569 [NOW] stats rx=430 lost=0 loss=0% dup=0 reboot=0 bad_ver=0 bad_src=0 bad_len=0 qfull=0 ack_err=0
+16:17:41.058 [NOW] rx seq=4030 T=24.6 H=58.4 soil=100 cls=0 ht=255
+16:17:41.299 [MQTT] telemetry sent: {"fan":0,"pump":0,"auto":true,"rssi":-43,"heap":201844,"uptime":862,"fw_version":"1.0.1","alert_level":0,"espnow_age_s":0}
+16:17:43.076 [NOW] rx seq=4031 T=24.6 H=58.3 soil=100 cls=0 ht=255
+16:17:45.072 [NOW] rx seq=4032 T=24.6 H=58.4 soil=100 cls=0 ht=255
+16:17:46.308 [MQTT] telemetry sent: {"fan":0,"pump":0,"auto":true,"rssi":-41,"heap":201844,"uptime":867,"fw_version":"1.0.1","alert_level":0,"espnow_age_s":1}
+16:17:47.080 [NOW] rx seq=4033 T=24.6 H=58.3 soil=100 cls=0 ht=255
+16:17:48.987 [NOW] rx seq=4034 T=24.6 H=58.3 soil=100 cls=0 ht=255
+16:17:49.271 [STATS] up=870s heap=202988 minheap=191104 stack_free: control=2088 display=2020 actuator=2056 coreiot=4728 espnow=1736 web=4292
+16:17:49.488 [NOW] stats rx=435 lost=0 loss=0% dup=0 reboot=0 bad_ver=0 bad_src=0 bad_len=0 qfull=0 ack_err=0
+16:17:50.985 [NOW] rx seq=4035 T=24.6 H=58.4 soil=100 cls=0 ht=255
+16:17:51.304 [MQTT] telemetry sent: {"fan":0,"pump":0,"auto":true,"rssi":-41,"heap":201844,"uptime":872,"fw_version":"1.0.1","alert_level":0,"espnow_age_s":0}
+16:17:52.987 [NOW] rx seq=4036 T=24.6 H=58.3 soil=100 cls=0 ht=255
+16:17:54.996 [NOW] rx seq=4037 T=24.6 H=58.4 soil=100 cls=0 ht=255
+16:17:56.365 [MQTT] telemetry sent: {"fan":0,"pump":0,"auto":true,"rssi":-42,"heap":201844,"uptime":877,"fw_version":"1.0.1","alert_level":0,"espnow_age_s":1}
+16:17:57.002 [NOW] rx seq=4038 T=24.6 H=58.3 soil=100 cls=0 ht=255
+16:17:59.006 [NOW] rx seq=4039 T=24.6 H=58.3 soil=100 cls=0 ht=255
+16:17:59.271 [STATS] up=880s heap=202988 minheap=191104 stack_free: control=2088 display=2020 actuator=2056 coreiot=4728 espnow=1736 web=4292
+16:17:59.505 [NOW] stats rx=440 lost=0 loss=0% dup=0 reboot=0 bad_ver=0 bad_src=0 bad_len=0 qfull=0 ack_err=0
+16:18:01.002 [NOW] rx seq=4040 T=24.6 H=58.4 soil=100 cls=0 ht=255
+16:18:01.417 [MQTT] telemetry sent: {"fan":0,"pump":0,"auto":true,"rssi":-41,"heap":201844,"uptime":882,"fw_version":"1.0.1","alert_level":0,"espnow_age_s":0}
+16:18:03.014 [NOW] rx seq=4041 T=24.6 H=58.4 soil=100 cls=0 ht=255
+16:18:05.021 [NOW] rx seq=4042 T=24.6 H=58.4 soil=100 cls=0 ht=255
+16:18:06.469 [MQTT] telemetry sent: {"fan":0,"pump":0,"auto":true,"rssi":-41,"heap":201844,"uptime":887,"fw_version":"1.0.1","alert_level":0,"espnow_age_s":1}
+16:18:07.021 [NOW] rx seq=4043 T=24.6 H=58.4 soil=100 cls=0 ht=255
+16:18:09.025 [NOW] rx seq=4044 T=24.6 H=58.4 soil=100 cls=0 ht=255
+16:18:09.276 [STATS] up=890s heap=202988 minheap=191104 stack_free: control=2088 display=2020 actuator=2056 coreiot=4728 espnow=1736 web=4292
+16:18:09.528 [NOW] stats rx=445 lost=0 loss=0% dup=0 reboot=0 bad_ver=0 bad_src=0 bad_len=0 qfull=0 ack_err=0
+16:18:11.025 [NOW] rx seq=4045 T=24.6 H=58.3 soil=100 cls=0 ht=255
+16:18:11.472 [MQTT] telemetry sent: {"fan":0,"pump":0,"auto":true,"rssi":-41,"heap":201844,"uptime":892,"fw_version":"1.0.1","alert_level":0,"espnow_age_s":0}
+16:18:13.046 [NOW] rx seq=4046 T=24.6 H=58.4 soil=100 cls=0 ht=255
+16:18:15.038 [NOW] rx seq=4047 T=24.6 H=58.4 soil=100 cls=0 ht=255
+16:18:16.527 [MQTT] telemetry sent: {"fan":0,"pump":0,"auto":true,"rssi":-42,"heap":201844,"uptime":897,"fw_version":"1.0.1","alert_level":0,"espnow_age_s":1}
+16:18:17.046 [NOW] rx seq=4048 T=24.6 H=58.4 soil=100 cls=0 ht=255
+16:18:19.048 [NOW] rx seq=4049 T=24.6 H=58.4 soil=100 cls=0 ht=255
+16:18:19.270 [STATS] up=900s heap=202988 minheap=191104 stack_free: control=2088 display=2020 actuator=2056 coreiot=4728 espnow=1736 web=4292
+16:18:19.547 [NOW] stats rx=450 lost=0 loss=0% dup=0 reboot=0 bad_ver=0 bad_src=0 bad_len=0 qfull=0 ack_err=0
+16:18:21.035 [NOW] rx seq=4050 T=24.6 H=58.4 soil=100 cls=0 ht=255
+16:18:21.532 [MQTT] telemetry sent: {"fan":0,"pump":0,"auto":true,"rssi":-41,"heap":201844,"uptime":902,"fw_version":"1.0.1","alert_level":0,"espnow_age_s":0}
+16:18:23.054 [NOW] rx seq=4051 T=24.6 H=58.4 soil=100 cls=0 ht=255
+16:18:25.050 [NOW] rx seq=4052 T=24.6 H=58.4 soil=100 cls=0 ht=255
+16:18:26.528 [MQTT] telemetry sent: {"fan":0,"pump":0,"auto":true,"rssi":-42,"heap":201844,"uptime":907,"fw_version":"1.0.1","alert_level":0,"espnow_age_s":1}
+16:18:27.063 [NOW] rx seq=4053 T=24.6 H=58.4 soil=100 cls=0 ht=255
+16:18:29.274 [NOW] rx seq=4054 T=24.6 H=58.4 soil=100 cls=0 ht=255
+16:18:29.278 [STATS] up=910s heap=202988 minheap=191104 stack_free: control=2088 display=2020 actuator=2056 coreiot=4728 espnow=1736 web=4292
+16:18:29.568 [NOW] stats rx=455 lost=0 loss=0% dup=0 reboot=0 bad_ver=0 bad_src=0 bad_len=0 qfull=0 ack_err=0
+16:18:31.074 [NOW] rx seq=4055 T=24.6 H=58.4 soil=100 cls=0 ht=255
+16:18:31.530 [MQTT] telemetry sent: {"fan":0,"pump":0,"auto":true,"rssi":-41,"heap":201844,"uptime":912,"fw_version":"1.0.1","alert_level":0,"espnow_age_s":0}
+16:18:33.078 [NOW] rx seq=4056 T=24.6 H=58.4 soil=100 cls=0 ht=255
+16:18:35.083 [NOW] rx seq=4057 T=24.6 H=58.4 soil=100 cls=0 ht=255
+16:18:36.538 [MQTT] telemetry sent: {"fan":0,"pump":0,"auto":true,"rssi":-41,"heap":201844,"uptime":917,"fw_version":"1.0.1","alert_level":0,"espnow_age_s":1}
+16:18:37.086 [NOW] rx seq=4058 T=24.6 H=58.4 soil=100 cls=0 ht=255
+16:18:38.990 [NOW] rx seq=4059 T=24.6 H=58.4 soil=100 cls=0 ht=255
+16:18:39.265 [STATS] up=920s heap=202988 minheap=191104 stack_free: control=2088 display=2020 actuator=2056 coreiot=4728 espnow=1736 web=4292
+16:18:39.490 [NOW] stats rx=460 lost=0 loss=0% dup=0 reboot=0 bad_ver=0 bad_src=0 bad_len=0 qfull=0 ack_err=0
+16:18:40.987 [NOW] rx seq=4060 T=24.6 H=58.4 soil=100 cls=0 ht=255
+16:18:41.529 [MQTT] telemetry sent: {"fan":0,"pump":0,"auto":true,"rssi":-42,"heap":201844,"uptime":922,"fw_version":"1.0.1","alert_level":0,"espnow_age_s":0}
+16:18:42.996 [NOW] rx seq=4061 T=24.6 H=58.4 soil=100 cls=0 ht=255
+16:18:44.998 [NOW] rx seq=4062 T=24.6 H=58.4 soil=100 cls=0 ht=255
+16:18:46.535 [MQTT] telemetry sent: {"fan":0,"pump":0,"auto":true,"rssi":-40,"heap":201844,"uptime":927,"fw_version":"1.0.1","alert_level":0,"espnow_age_s":1}
+16:18:47.003 [NOW] rx seq=4063 T=24.6 H=58.4 soil=100 cls=0 ht=255
+16:18:49.006 [NOW] rx seq=4064 T=24.6 H=58.4 soil=100 cls=0 ht=255
+16:18:49.277 [STATS] up=930s heap=201412 minheap=191104 stack_free: control=2088 display=2020 actuator=2056 coreiot=4728 espnow=1736 web=4292
+16:18:49.501 [NOW] stats rx=465 lost=0 loss=0% dup=0 reboot=0 bad_ver=0 bad_src=0 bad_len=0 qfull=0 ack_err=0
+16:18:51.013 [NOW] rx seq=4065 T=24.6 H=58.4 soil=100 cls=0 ht=255
+16:18:51.539 [MQTT] telemetry sent: {"fan":0,"pump":0,"auto":true,"rssi":-40,"heap":201844,"uptime":932,"fw_version":"1.0.1","alert_level":0,"espnow_age_s":0}
+16:18:53.011 [NOW] rx seq=4066 T=24.6 H=58.4 soil=100 cls=0 ht=255
+16:18:55.011 [NOW] rx seq=4067 T=24.6 H=58.4 soil=100 cls=0 ht=255
+16:18:56.540 [MQTT] telemetry sent: {"fan":0,"pump":0,"auto":true,"rssi":-41,"heap":201844,"uptime":937,"fw_version":"1.0.1","alert_level":0,"espnow_age_s":1}
+16:18:57.023 [NOW] rx seq=4068 T=24.6 H=58.4 soil=100 cls=0 ht=255
+16:18:59.031 [NOW] rx seq=4069 T=24.6 H=58.5 soil=100 cls=0 ht=255
+16:18:59.282 [STATS] up=940s heap=202988 minheap=191104 stack_free: control=2088 display=2020 actuator=2056 coreiot=4728 espnow=1736 web=4292
+16:18:59.527 [NOW] stats rx=470 lost=0 loss=0% dup=0 reboot=0 bad_ver=0 bad_src=0 bad_len=0 qfull=0 ack_err=0
+16:19:01.034 [NOW] rx seq=4070 T=24.6 H=58.5 soil=100 cls=0 ht=255
+16:19:01.549 [MQTT] telemetry sent: {"fan":0,"pump":0,"auto":true,"rssi":-41,"heap":201844,"uptime":942,"fw_version":"1.0.1","alert_level":0,"espnow_age_s":0}
+16:19:03.040 [NOW] rx seq=4071 T=24.6 H=58.4 soil=100 cls=0 ht=255
+16:19:05.036 [NOW] rx seq=4072 T=24.6 H=58.4 soil=100 cls=0 ht=255
+16:19:06.543 [MQTT] telemetry sent: {"fan":0,"pump":0,"auto":true,"rssi":-41,"heap":201844,"uptime":947,"fw_version":"1.0.1","alert_level":0,"espnow_age_s":1}
+16:19:07.043 [NOW] rx seq=4073 T=24.6 H=58.4 soil=100 cls=0 ht=255
+16:19:09.049 [NOW] rx seq=4074 T=24.6 H=58.5 soil=100 cls=0 ht=255
+16:19:09.552 [STATS] up=950s heap=202988 minheap=191104 stack_free: control=2088 display=2020 actuator=2056 coreiot=4728 espnow=1736 web=4292
+16:19:09.554 [NOW] stats rx=475 lost=0 loss=0% dup=0 reboot=0 bad_ver=0 bad_src=0 bad_len=0 qfull=0 ack_err=0
+16:19:11.054 [NOW] rx seq=4075 T=24.6 H=58.5 soil=100 cls=0 ht=255
+16:19:11.547 [MQTT] telemetry sent: {"fan":0,"pump":0,"auto":true,"rssi":-41,"heap":201844,"uptime":952,"fw_version":"1.0.1","alert_level":0,"espnow_age_s":0}
+16:19:13.060 [NOW] rx seq=4076 T=24.6 H=58.5 soil=100 cls=0 ht=255
+16:19:15.061 [NOW] rx seq=4077 T=24.6 H=58.5 soil=100 cls=0 ht=255
+16:19:16.550 [MQTT] telemetry sent: {"fan":0,"pump":0,"auto":true,"rssi":-41,"heap":201844,"uptime":957,"fw_version":"1.0.1","alert_level":0,"espnow_age_s":1}
+16:19:17.069 [NOW] rx seq=4078 T=24.6 H=58.5 soil=100 cls=0 ht=255
+16:19:19.073 [NOW] rx seq=4079 T=24.6 H=58.5 soil=100 cls=0 ht=255
+16:19:19.284 [STATS] up=960s heap=202988 minheap=191104 stack_free: control=2088 display=2020 actuator=2056 coreiot=4728 espnow=1736 web=4292
+16:19:19.573 [NOW] stats rx=480 lost=0 loss=0% dup=0 reboot=0 bad_ver=0 bad_src=0 bad_len=0 qfull=0 ack_err=0
+16:19:21.072 [NOW] rx seq=4080 T=24.6 H=58.5 soil=100 cls=0 ht=255
+16:19:21.542 [MQTT] telemetry sent: {"fan":0,"pump":0,"auto":true,"rssi":-41,"heap":201844,"uptime":962,"fw_version":"1.0.1","alert_level":0,"espnow_age_s":0}
+16:19:23.076 [NOW] rx seq=4081 T=24.6 H=58.5 soil=100 cls=0 ht=255
+16:19:25.070 [NOW] rx seq=4082 T=24.5 H=58.5 soil=100 cls=0 ht=255
+16:19:26.993 [MQTT] telemetry sent: {"fan":0,"pump":0,"auto":true,"rssi":-41,"heap":201844,"uptime":967,"fw_version":"1.0.1","alert_level":0,"espnow_age_s":1}
+16:19:26.997 [NOW] rx seq=4083 T=24.5 H=58.5 soil=100 cls=0 ht=255
+16:19:28.991 [NOW] rx seq=4084 T=24.5 H=58.5 soil=100 cls=0 ht=255
+16:19:29.281 [STATS] up=970s heap=202988 minheap=191104 stack_free: control=2088 display=2020 actuator=2056 coreiot=4728 espnow=1736 web=4292
+16:19:29.488 [NOW] stats rx=485 lost=0 loss=0% dup=0 reboot=0 bad_ver=0 bad_src=0 bad_len=0 qfull=0 ack_err=0
+16:19:30.994 [NOW] rx seq=4085 T=24.5 H=58.5 soil=100 cls=0 ht=255
+16:19:31.612 [MQTT] telemetry sent: {"fan":0,"pump":0,"auto":true,"rssi":-40,"heap":201844,"uptime":972,"fw_version":"1.0.1","alert_level":0,"espnow_age_s":0}
+16:19:32.999 [NOW] rx seq=4086 T=24.5 H=58.5 soil=100 cls=0 ht=255
+16:19:34.998 [NOW] rx seq=4087 T=24.5 H=58.5 soil=100 cls=0 ht=255
+16:19:36.613 [MQTT] telemetry sent: {"fan":0,"pump":0,"auto":true,"rssi":-40,"heap":201844,"uptime":977,"fw_version":"1.0.1","alert_level":0,"espnow_age_s":1}
+16:19:36.996 [NOW] rx seq=4088 T=24.5 H=58.5 soil=100 cls=0 ht=255
+16:19:39.009 [NOW] rx seq=4089 T=24.5 H=58.5 soil=100 cls=0 ht=255
+16:19:39.280 [STATS] up=980s heap=202988 minheap=191104 stack_free: control=2088 display=2020 actuator=2056 coreiot=4728 espnow=1736 web=4292
+16:19:39.510 [NOW] stats rx=490 lost=0 loss=0% dup=0 reboot=0 bad_ver=0 bad_src=0 bad_len=0 qfull=0 ack_err=0
+16:19:41.004 [NOW] rx seq=4090 T=24.5 H=58.5 soil=100 cls=0 ht=255
+16:19:41.610 [MQTT] telemetry sent: {"fan":0,"pump":0,"auto":true,"rssi":-41,"heap":201844,"uptime":982,"fw_version":"1.0.1","alert_level":0,"espnow_age_s":0}
+16:19:43.014 [NOW] rx seq=4091 T=24.6 H=58.5 soil=100 cls=0 ht=255
+16:19:45.014 [NOW] rx seq=4092 T=24.6 H=58.5 soil=100 cls=0 ht=255
+16:19:46.669 [MQTT] telemetry sent: {"fan":0,"pump":0,"auto":true,"rssi":-40,"heap":201844,"uptime":987,"fw_version":"1.0.1","alert_level":0,"espnow_age_s":1}
+16:19:47.013 [NOW] rx seq=4093 T=24.6 H=58.5 soil=100 cls=0 ht=255
+16:19:49.011 [NOW] rx seq=4094 T=24.5 H=58.5 soil=100 cls=0 ht=255
+16:19:49.285 [STATS] up=990s heap=202988 minheap=191104 stack_free: control=2088 display=2020 actuator=2056 coreiot=4728 espnow=1736 web=4292
+16:19:49.518 [NOW] stats rx=495 lost=0 loss=0% dup=0 reboot=0 bad_ver=0 bad_src=0 bad_len=0 qfull=0 ack_err=0
+16:19:51.663 [NOW] rx seq=4095 T=24.5 H=58.5 soil=100 cls=0 ht=255
+16:19:51.665 [MQTT] telemetry sent: {"fan":0,"pump":0,"auto":true,"rssi":-40,"heap":201844,"uptime":992,"fw_version":"1.0.1","alert_level":0,"espnow_age_s":0}
+16:19:53.027 [NOW] rx seq=4096 T=24.6 H=58.5 soil=100 cls=0 ht=255
+16:19:55.041 [NOW] rx seq=4097 T=24.6 H=58.5 soil=100 cls=0 ht=255
+16:19:56.674 [MQTT] telemetry sent: {"fan":0,"pump":0,"auto":true,"rssi":-41,"heap":201844,"uptime":997,"fw_version":"1.0.1","alert_level":0,"espnow_age_s":1}
+16:19:57.044 [NOW] rx seq=4098 T=24.5 H=58.5 soil=100 cls=0 ht=255
+16:19:59.045 [NOW] rx seq=4099 T=24.6 H=58.5 soil=100 cls=0 ht=255
+16:19:59.552 [STATS] up=1000s heap=202988 minheap=191104 stack_free: control=2088 display=2020 actuator=2056 coreiot=4728 espnow=1736 web=4292
+16:19:59.557 [NOW] stats rx=500 lost=0 loss=0% dup=0 reboot=0 bad_ver=0 bad_src=0 bad_len=0 qfull=0 ack_err=0
+16:20:01.043 [NOW] rx seq=4100 T=24.6 H=58.5 soil=100 cls=0 ht=255
+16:20:01.728 [MQTT] telemetry sent: {"fan":0,"pump":0,"auto":true,"rssi":-40,"heap":201844,"uptime":1002,"fw_version":"1.0.1","alert_level":0,"espnow_age_s":0}
+16:20:03.037 [NOW] rx seq=4101 T=24.6 H=58.5 soil=100 cls=0 ht=255
+16:20:05.057 [NOW] rx seq=4102 T=24.5 H=58.5 soil=100 cls=0 ht=255
+16:20:06.721 [MQTT] telemetry sent: {"fan":0,"pump":0,"auto":true,"rssi":-40,"heap":201844,"uptime":1007,"fw_version":"1.0.1","alert_level":0,"espnow_age_s":1}
+16:20:07.066 [NOW] rx seq=4103 T=24.6 H=58.5 soil=100 cls=0 ht=255
+16:20:09.067 [NOW] rx seq=4104 T=24.6 H=58.5 soil=100 cls=0 ht=255
+16:20:09.568 [STATS] up=1010s heap=202988 minheap=191104 stack_free: control=2088 display=2020 actuator=2056 coreiot=4728 espnow=1736 web=4292
+16:20:09.569 [NOW] stats rx=505 lost=0 loss=0% dup=0 reboot=0 bad_ver=0 bad_src=0 bad_len=0 qfull=0 ack_err=0
+16:20:11.070 [NOW] rx seq=4105 T=24.6 H=58.5 soil=100 cls=0 ht=255
+16:20:11.721 [MQTT] telemetry sent: {"fan":0,"pump":0,"auto":true,"rssi":-40,"heap":201844,"uptime":1012,"fw_version":"1.0.1","alert_level":0,"espnow_age_s":0}
+16:20:13.072 [NOW] rx seq=4106 T=24.6 H=58.5 soil=100 cls=0 ht=255
+16:20:15.068 [NOW] rx seq=4107 T=24.6 H=58.5 soil=100 cls=0 ht=255
+16:20:16.732 [MQTT] telemetry sent: {"fan":0,"pump":0,"auto":true,"rssi":-41,"heap":201844,"uptime":1017,"fw_version":"1.0.1","alert_level":0,"espnow_age_s":1}
+16:20:17.081 [NOW] rx seq=4108 T=24.6 H=58.5 soil=100 cls=0 ht=255
+16:20:19.078 [NOW] rx seq=4109 T=24.6 H=58.5 soil=100 cls=0 ht=255
+16:20:19.285 [STATS] up=1020s heap=202988 minheap=191104 stack_free: control=2088 display=2020 actuator=2056 coreiot=4728 espnow=1736 web=4292
+16:20:19.587 [NOW] stats rx=510 lost=0 loss=0% dup=0 reboot=0 bad_ver=0 bad_src=0 bad_len=0 qfull=0 ack_err=0
+16:20:20.996 [NOW] rx seq=4110 T=24.6 H=58.5 soil=100 cls=0 ht=255
+16:20:21.786 [MQTT] telemetry sent: {"fan":0,"pump":0,"auto":true,"rssi":-42,"heap":201844,"uptime":1022,"fw_version":"1.0.1","alert_level":0,"espnow_age_s":0}
+16:20:22.998 [NOW] rx seq=4111 T=24.6 H=58.4 soil=100 cls=0 ht=255
+16:20:25.001 [NOW] rx seq=4112 T=24.6 H=58.5 soil=100 cls=0 ht=255
+16:20:26.829 [MQTT] telemetry sent: {"fan":0,"pump":0,"auto":true,"rssi":-41,"heap":201844,"uptime":1027,"fw_version":"1.0.1","alert_level":0,"espnow_age_s":1}
+16:20:27.003 [NOW] rx seq=4113 T=24.6 H=58.5 soil=100 cls=0 ht=255
+16:20:29.006 [NOW] rx seq=4114 T=24.6 H=58.4 soil=100 cls=0 ht=255
+16:20:29.515 [STATS] up=1030s heap=202988 minheap=191104 stack_free: control=2088 display=2020 actuator=2056 coreiot=4728 espnow=1736 web=4292
+16:20:29.520 [NOW] stats rx=515 lost=0 loss=0% dup=0 reboot=0 bad_ver=0 bad_src=0 bad_len=0 qfull=0 ack_err=0
+16:20:31.010 [NOW] rx seq=4115 T=24.5 H=58.4 soil=100 cls=0 ht=255
+16:20:31.835 [MQTT] telemetry sent: {"fan":0,"pump":0,"auto":true,"rssi":-42,"heap":201836,"uptime":1032,"fw_version":"1.0.1","alert_level":0,"espnow_age_s":0}
+16:20:33.018 [NOW] rx seq=4116 T=24.6 H=58.5 soil=100 cls=0 ht=255
+16:20:35.023 [NOW] rx seq=4117 T=24.6 H=58.5 soil=100 cls=0 ht=255
+16:20:36.840 [MQTT] telemetry sent: {"fan":0,"pump":0,"auto":true,"rssi":-41,"heap":201836,"uptime":1037,"fw_version":"1.0.1","alert_level":0,"espnow_age_s":1}
+16:20:37.028 [NOW] rx seq=4118 T=24.6 H=58.4 soil=100 cls=0 ht=255
+16:20:39.028 [NOW] rx seq=4119 T=24.5 H=58.4 soil=100 cls=0 ht=255
+16:20:39.277 [STATS] up=1040s heap=202980 minheap=191104 stack_free: control=2088 display=2020 actuator=2056 coreiot=4728 espnow=1736 web=4292
+16:20:39.531 [NOW] stats rx=520 lost=0 loss=0% dup=0 reboot=0 bad_ver=0 bad_src=0 bad_len=0 qfull=0 ack_err=0
+16:20:41.028 [NOW] rx seq=4120 T=24.6 H=58.4 soil=100 cls=0 ht=255
+16:20:41.885 [MQTT] telemetry sent: {"fan":0,"pump":0,"auto":true,"rssi":-41,"heap":201836,"uptime":1042,"fw_version":"1.0.1","alert_level":0,"espnow_age_s":0}
+16:20:43.034 [NOW] rx seq=4121 T=24.6 H=58.4 soil=100 cls=0 ht=255
+16:20:45.039 [NOW] rx seq=4122 T=24.6 H=58.4 soil=100 cls=0 ht=255
+16:20:46.922 [MQTT] telemetry sent: {"fan":0,"pump":0,"auto":true,"rssi":-41,"heap":200260,"uptime":1047,"fw_version":"1.0.1","alert_level":0,"espnow_age_s":1}
+16:20:47.033 [NOW] rx seq=4123 T=24.6 H=58.4 soil=100 cls=0 ht=255
+16:20:49.050 [NOW] rx seq=4124 T=24.6 H=58.4 soil=100 cls=0 ht=255
+16:20:49.293 [STATS] up=1050s heap=199828 minheap=191104 stack_free: control=2088 display=2020 actuator=2056 coreiot=4728 espnow=1736 web=4292
+16:20:49.540 [NOW] stats rx=525 lost=0 loss=0% dup=0 reboot=0 bad_ver=0 bad_src=0 bad_len=0 qfull=0 ack_err=0
+16:20:51.054 [NOW] rx seq=4125 T=24.6 H=58.4 soil=100 cls=0 ht=255
+16:20:51.995 [MQTT] telemetry sent: {"fan":0,"pump":0,"auto":true,"rssi":-42,"heap":198672,"uptime":1052,"fw_version":"1.0.1","alert_level":0,"espnow_age_s":0}
+16:20:53.049 [NOW] rx seq=4126 T=24.6 H=58.4 soil=100 cls=0 ht=255
+16:20:55.061 [NOW] rx seq=4127 T=24.6 H=58.4 soil=100 cls=0 ht=255
+16:20:57.031 [MQTT] telemetry sent: {"fan":0,"pump":0,"auto":true,"rssi":-39,"heap":198672,"uptime":1057,"fw_version":"1.0.1","alert_level":0,"espnow_age_s":1}
+16:20:57.063 [NOW] rx seq=4128 T=24.6 H=58.4 soil=100 cls=0 ht=255
+16:20:59.054 [NOW] rx seq=4129 T=24.6 H=58.4 soil=100 cls=0 ht=255
+16:20:59.280 [STATS] up=1060s heap=199828 minheap=191104 stack_free: control=2088 display=2020 actuator=2056 coreiot=4728 espnow=1736 web=4292
+16:20:59.571 [NOW] stats rx=530 lost=0 loss=0% dup=0 reboot=0 bad_ver=0 bad_src=0 bad_len=0 qfull=0 ack_err=0
+16:21:01.064 [NOW] rx seq=4130 T=24.6 H=58.4 soil=100 cls=0 ht=255
+16:21:02.045 [MQTT] telemetry sent: {"fan":0,"pump":0,"auto":true,"rssi":-44,"heap":198672,"uptime":1062,"fw_version":"1.0.1","alert_level":0,"espnow_age_s":0}
+16:21:03.076 [NOW] rx seq=4131 T=24.5 H=58.4 soil=100 cls=0 ht=255
+16:21:05.084 [NOW] rx seq=4132 T=24.6 H=58.4 soil=100 cls=0 ht=255
+16:21:07.048 [MQTT] telemetry sent: {"fan":0,"pump":0,"auto":true,"rssi":-42,"heap":201836,"uptime":1067,"fw_version":"1.0.1","alert_level":0,"espnow_age_s":1}
+16:21:07.086 [NOW] rx seq=4133 T=24.6 H=58.4 soil=100 cls=0 ht=255
+16:21:08.985 [NOW] rx seq=4134 T=24.6 H=58.4 soil=100 cls=0 ht=255
+16:21:09.295 [STATS] up=1070s heap=202980 minheap=191104 stack_free: control=2088 display=2020 actuator=2056 coreiot=4728 espnow=1736 web=4292
+16:21:09.493 [NOW] stats rx=535 lost=0 loss=0% dup=0 reboot=0 bad_ver=0 bad_src=0 bad_len=0 qfull=0 ack_err=0
+16:21:10.992 [NOW] rx seq=4135 T=24.6 H=58.4 soil=100 cls=0 ht=255
+16:21:12.052 [MQTT] telemetry sent: {"fan":0,"pump":0,"auto":true,"rssi":-42,"heap":201836,"uptime":1072,"fw_version":"1.0.1","alert_level":0,"espnow_age_s":1}
+16:21:12.997 [NOW] rx seq=4136 T=24.6 H=58.4 soil=100 cls=0 ht=255
+16:21:14.992 [NOW] rx seq=4137 T=24.6 H=58.4 soil=100 cls=0 ht=255
+16:21:17.005 [NOW] rx seq=4138 T=24.5 H=58.4 soil=100 cls=0 ht=255
+16:21:17.053 [MQTT] telemetry sent: {"fan":0,"pump":0,"auto":true,"rssi":-42,"heap":201836,"uptime":1077,"fw_version":"1.0.1","alert_level":0,"espnow_age_s":0}
+16:21:19.007 [NOW] rx seq=4139 T=24.6 H=58.4 soil=100 cls=0 ht=255
+16:21:19.290 [STATS] up=1080s heap=202980 minheap=191104 stack_free: control=2088 display=2020 actuator=2056 coreiot=4728 espnow=1736 web=4292
+16:21:19.514 [NOW] stats rx=540 lost=0 loss=0% dup=0 reboot=0 bad_ver=0 bad_src=0 bad_len=0 qfull=0 ack_err=0
+16:21:21.011 [NOW] rx seq=4140 T=24.5 H=58.4 soil=100 cls=0 ht=255
+16:21:22.092 [MQTT] telemetry sent: {"fan":0,"pump":0,"auto":true,"rssi":-42,"heap":201836,"uptime":1082,"fw_version":"1.0.1","alert_level":0,"espnow_age_s":1}
+16:21:23.016 [NOW] rx seq=4141 T=24.5 H=58.4 soil=100 cls=0 ht=255
+16:21:25.021 [NOW] rx seq=4142 T=24.5 H=58.4 soil=100 cls=0 ht=255
+16:21:27.024 [NOW] rx seq=4143 T=24.5 H=58.4 soil=100 cls=0 ht=255
+16:21:27.103 [MQTT] telemetry sent: {"fan":0,"pump":0,"auto":true,"rssi":-42,"heap":201836,"uptime":1087,"fw_version":"1.0.1","alert_level":0,"espnow_age_s":0}
+16:21:29.030 [NOW] rx seq=4144 T=24.6 H=58.4 soil=100 cls=0 ht=255
+16:21:29.296 [STATS] up=1090s heap=201404 minheap=191104 stack_free: control=2088 display=2020 actuator=2056 coreiot=4728 espnow=1736 web=4292
+16:21:29.533 [NOW] stats rx=545 lost=0 loss=0% dup=0 reboot=0 bad_ver=0 bad_src=0 bad_len=0 qfull=0 ack_err=0
+16:21:31.033 [NOW] rx seq=4145 T=24.6 H=58.4 soil=100 cls=0 ht=255
+16:21:32.160 [MQTT] telemetry sent: {"fan":0,"pump":0,"auto":true,"rssi":-43,"heap":201844,"uptime":1092,"fw_version":"1.0.1","alert_level":0,"espnow_age_s":1}
+16:21:33.033 [NOW] rx seq=4146 T=24.6 H=58.4 soil=100 cls=0 ht=255
+16:21:35.041 [NOW] rx seq=4147 T=24.5 H=58.4 soil=100 cls=0 ht=255
+16:21:37.049 [NOW] rx seq=4148 T=24.5 H=58.4 soil=100 cls=0 ht=255
+16:21:37.160 [MQTT] telemetry sent: {"fan":0,"pump":0,"auto":true,"rssi":-43,"heap":201844,"uptime":1097,"fw_version":"1.0.1","alert_level":0,"espnow_age_s":0}
+16:21:39.036 [NOW] rx seq=4149 T=24.6 H=58.4 soil=100 cls=0 ht=255
+16:21:39.548 [STATS] up=1100s heap=202988 minheap=191104 stack_free: control=2088 display=2020 actuator=2056 coreiot=4728 espnow=1736 web=4292
+16:21:39.548 [NOW] stats rx=550 lost=0 loss=0% dup=0 reboot=0 bad_ver=0 bad_src=0 bad_len=0 qfull=0 ack_err=0
+16:21:41.051 [NOW] rx seq=4150 T=24.5 H=58.4 soil=100 cls=0 ht=255
+16:21:42.148 [MQTT] telemetry sent: {"fan":0,"pump":0,"auto":true,"rssi":-43,"heap":201844,"uptime":1102,"fw_version":"1.0.1","alert_level":0,"espnow_age_s":1}
+16:21:43.062 [NOW] rx seq=4151 T=24.6 H=58.4 soil=100 cls=0 ht=255
+16:21:45.064 [NOW] rx seq=4152 T=24.5 H=58.4 soil=100 cls=0 ht=255
+16:21:47.065 [NOW] rx seq=4153 T=24.5 H=58.4 soil=100 cls=0 ht=255
+16:21:49.077 [MQTT] telemetry sent: {"fan":0,"pump":0,"auto":true,"rssi":-43,"heap":201844,"uptime":1108,"fw_version":"1.0.1","alert_level":0,"espnow_age_s":0}
+16:21:49.080 [NOW] rx seq=4154 T=24.5 H=58.4 soil=100 cls=0 ht=255
+16:21:49.298 [STATS] up=1110s heap=202988 minheap=191104 stack_free: control=2088 display=2020 actuator=2056 coreiot=4728 espnow=1736 web=4292
+16:21:49.573 [NOW] stats rx=555 lost=0 loss=0% dup=0 reboot=0 bad_ver=0 bad_src=0 bad_len=0 qfull=0 ack_err=0
+16:21:51.061 [NOW] rx seq=4155 T=24.5 H=58.5 soil=100 cls=0 ht=255
+16:21:52.266 [MQTT] telemetry sent: {"fan":0,"pump":0,"auto":true,"rssi":-43,"heap":201844,"uptime":1113,"fw_version":"1.0.1","alert_level":0,"espnow_age_s":1}
+16:21:53.071 [NOW] rx seq=4156 T=24.6 H=58.4 soil=100 cls=0 ht=255
+16:21:55.074 [NOW] rx seq=4157 T=24.5 H=58.5 soil=100 cls=0 ht=255
+16:21:57.074 [NOW] rx seq=4158 T=24.5 H=58.4 soil=100 cls=0 ht=255
+16:21:57.314 [MQTT] telemetry sent: {"fan":0,"pump":0,"auto":true,"rssi":-42,"heap":201844,"uptime":1118,"fw_version":"1.0.1","alert_level":0,"espnow_age_s":0}
+16:21:58.993 [NOW] rx seq=4159 T=24.5 H=58.4 soil=100 cls=0 ht=255
+16:21:59.299 [STATS] up=1120s heap=202988 minheap=191104 stack_free: control=2088 display=2020 actuator=2056 coreiot=4728 espnow=1736 web=4292
+16:21:59.494 [NOW] stats rx=560 lost=0 loss=0% dup=0 reboot=0 bad_ver=0 bad_src=0 bad_len=0 qfull=0 ack_err=0
+16:22:00.993 [NOW] rx seq=4160 T=24.6 H=58.5 soil=100 cls=0 ht=255
+16:22:02.366 [MQTT] telemetry sent: {"fan":0,"pump":0,"auto":true,"rssi":-42,"heap":201844,"uptime":1123,"fw_version":"1.0.1","alert_level":0,"espnow_age_s":1}
+16:22:02.990 [NOW] rx seq=4161 T=24.6 H=58.5 soil=100 cls=0 ht=255
+16:22:05.000 [NOW] rx seq=4162 T=24.5 H=58.5 soil=100 cls=0 ht=255
+16:22:06.992 [NOW] rx seq=4163 T=24.5 H=58.4 soil=100 cls=0 ht=255
+16:22:08.997 [MQTT] telemetry sent: {"fan":0,"pump":0,"auto":true,"rssi":-42,"heap":201844,"uptime":1128,"fw_version":"1.0.1","alert_level":0,"espnow_age_s":0}
+16:22:09.013 [NOW] rx seq=4164 T=24.5 H=58.5 soil=100 cls=0 ht=255
+16:22:09.303 [STATS] up=1130s heap=201412 minheap=191104 stack_free: control=2088 display=2020 actuator=2056 coreiot=4728 espnow=1736 web=4292
+16:22:09.510 [NOW] stats rx=565 lost=0 loss=0% dup=0 reboot=0 bad_ver=0 bad_src=0 bad_len=0 qfull=0 ack_err=0
+16:22:11.014 [NOW] rx seq=4165 T=24.5 H=58.5 soil=100 cls=0 ht=255
+16:22:12.425 [MQTT] telemetry sent: {"fan":0,"pump":0,"auto":true,"rssi":-42,"heap":200268,"uptime":1133,"fw_version":"1.0.1","alert_level":0,"espnow_age_s":1}
+16:22:13.012 [NOW] rx seq=4166 T=24.5 H=58.4 soil=100 cls=0 ht=255
+16:22:15.010 [NOW] rx seq=4167 T=24.5 H=58.5 soil=100 cls=0 ht=255
+16:22:17.027 [NOW] rx seq=4168 T=24.5 H=58.4 soil=100 cls=0 ht=255
+16:22:17.412 [MQTT] telemetry sent: {"fan":0,"pump":0,"auto":true,"rssi":-40,"heap":198692,"uptime":1138,"fw_version":"1.0.1","alert_level":0,"espnow_age_s":0}
+16:22:19.026 [NOW] rx seq=4169 T=24.5 H=58.5 soil=100 cls=0 ht=255
+16:22:19.298 [STATS] up=1140s heap=202988 minheap=191104 stack_free: control=2088 display=2020 actuator=2056 coreiot=4728 espnow=1736 web=4292
+16:22:19.526 [NOW] stats rx=570 lost=0 loss=0% dup=0 reboot=0 bad_ver=0 bad_src=0 bad_len=0 qfull=0 ack_err=0
+16:22:21.034 [NOW] rx seq=4170 T=24.5 H=58.5 soil=100 cls=0 ht=255
+16:22:22.466 [MQTT] telemetry sent: {"fan":0,"pump":0,"auto":true,"rssi":-44,"heap":201844,"uptime":1143,"fw_version":"1.0.1","alert_level":0,"espnow_age_s":1}
+16:22:23.029 [NOW] rx seq=4171 T=24.5 H=58.5 soil=100 cls=0 ht=255
+16:22:25.041 [NOW] rx seq=4172 T=24.5 H=58.5 soil=100 cls=0 ht=255
+16:22:27.048 [NOW] rx seq=4173 T=24.5 H=58.5 soil=100 cls=0 ht=255
+16:22:27.470 [MQTT] telemetry sent: {"fan":0,"pump":0,"auto":true,"rssi":-42,"heap":201844,"uptime":1148,"fw_version":"1.0.1","alert_level":0,"espnow_age_s":0}
+16:22:29.037 [NOW] rx seq=4174 T=24.5 H=58.5 soil=100 cls=0 ht=255
+16:22:29.293 [STATS] up=1150s heap=202988 minheap=191104 stack_free: control=2088 display=2020 actuator=2056 coreiot=4728 espnow=1736 web=4292
+16:22:29.557 [NOW] stats rx=575 lost=0 loss=0% dup=0 reboot=0 bad_ver=0 bad_src=0 bad_len=0 qfull=0 ack_err=0
+16:22:31.054 [NOW] rx seq=4175 T=24.5 H=58.5 soil=100 cls=0 ht=255
+16:22:32.467 [MQTT] telemetry sent: {"fan":0,"pump":0,"auto":true,"rssi":-42,"heap":201832,"uptime":1153,"fw_version":"1.0.1","alert_level":0,"espnow_age_s":1}
+16:22:33.053 [NOW] rx seq=4176 T=24.5 H=58.5 soil=100 cls=0 ht=255
+16:22:35.064 [NOW] rx seq=4177 T=24.5 H=58.5 soil=100 cls=0 ht=255
+16:22:37.067 [NOW] rx seq=4178 T=24.5 H=58.5 soil=100 cls=0 ht=255
+16:22:37.471 [MQTT] telemetry sent: {"fan":0,"pump":0,"auto":true,"rssi":-42,"heap":201832,"uptime":1158,"fw_version":"1.0.1","alert_level":0,"espnow_age_s":0}
+16:22:39.064 [NOW] rx seq=4179 T=24.5 H=58.5 soil=100 cls=0 ht=255
+16:22:39.287 [STATS] up=1160s heap=202984 minheap=191104 stack_free: control=2088 display=2020 actuator=2056 coreiot=4728 espnow=1736 web=4292
+16:22:39.574 [NOW] stats rx=580 lost=0 loss=0% dup=0 reboot=0 bad_ver=0 bad_src=0 bad_len=0 qfull=0 ack_err=0
+16:22:42.481 [NOW] rx seq=4180 T=24.5 H=58.5 soil=100 cls=0 ht=255
+16:22:42.486 [MQTT] telemetry sent: {"fan":0,"pump":0,"auto":true,"rssi":-42,"heap":201832,"uptime":1163,"fw_version":"1.0.1","alert_level":0,"espnow_age_s":1}
+16:22:43.082 [NOW] rx seq=4181 T=24.5 H=58.6 soil=100 cls=0 ht=255
+16:22:45.081 [NOW] rx seq=4182 T=24.5 H=58.6 soil=100 cls=0 ht=255
+16:22:47.089 [NOW] rx seq=4183 T=24.5 H=58.6 soil=100 cls=0 ht=255
+16:22:47.535 [MQTT] telemetry sent: {"fan":0,"pump":0,"auto":true,"rssi":-44,"heap":201832,"uptime":1168,"fw_version":"1.0.1","alert_level":0,"espnow_age_s":0}
+16:22:48.986 [NOW] rx seq=4184 T=24.5 H=58.6 soil=100 cls=0 ht=255
+16:22:49.305 [STATS] up=1170s heap=202984 minheap=191104 stack_free: control=2088 display=2020 actuator=2056 coreiot=4728 espnow=1736 web=4292
+16:22:49.494 [NOW] stats rx=585 lost=0 loss=0% dup=0 reboot=0 bad_ver=0 bad_src=0 bad_len=0 qfull=0 ack_err=0
+16:22:50.992 [NOW] rx seq=4185 T=24.5 H=58.5 soil=100 cls=0 ht=255
+16:22:52.527 [MQTT] telemetry sent: {"fan":0,"pump":0,"auto":true,"rssi":-43,"heap":201832,"uptime":1173,"fw_version":"1.0.1","alert_level":0,"espnow_age_s":1}
+16:22:52.987 [NOW] rx seq=4186 T=24.5 H=58.6 soil=100 cls=0 ht=255
+16:22:55.003 [NOW] rx seq=4187 T=24.5 H=58.5 soil=100 cls=0 ht=255
+16:22:57.006 [NOW] rx seq=4188 T=24.5 H=58.6 soil=100 cls=0 ht=255
+16:22:58.050 [MQTT] telemetry sent: {"fan":0,"pump":0,"auto":true,"rssi":-43,"heap":201832,"upti
+16:22:59.004 me":1178,"fw_version":"1.0.1","alert_level":0,"espnow_age_s":0}
+16:22:59.009 [NOW] rx seq=4189 T=24.5 H=58.5 soil=100 cls=0 ht=255
+16:22:59.305 [STATS] up=1180s heap=202984 minheap=191104 stack_free: control=2088 display=2020 actuator=2056 coreiot=4728 espnow=1736 web=4292
+16:22:59.512 [NOW] stats rx=590 lost=0 loss=0% dup=0 reboot=0 bad_ver=0 bad_src=0 bad_len=0 qfull=0 ack_err=0
+16:23:01.015 [NOW] rx seq=4190 T=24.5 H=58.6 soil=100 cls=0 ht=255
+16:23:02.577 [MQTT] telemetry sent: {"fan":0,"pump":0,"auto":true,"rssi":-44,"heap":201832,"uptime":1183,"fw_version":"1.0.1","alert_level":0,"espnow_age_s":1}
+16:23:03.021 [NOW] rx seq=4191 T=24.5 H=58.6 soil=100 cls=0 ht=255
+16:23:05.025 [NOW] rx seq=4192 T=24.5 H=58.6 soil=100 cls=0 ht=255
+16:23:07.017 [NOW] rx seq=4193 T=24.5 H=58.5 soil=100 cls=0 ht=255
+16:23:07.589 [MQTT] telemetry sent: {"fan":0,"pump":0,"auto":true,"rssi":-44,"heap":201832,"uptime":1188,"fw_version":"1.0.1","alert_level":0,"espnow_age_s":0}
+16:23:09.034 [NOW] rx seq=4194 T=24.5 H=58.6 soil=100 cls=0 ht=255
+16:23:09.306 [STATS] up=1190s heap=202984 minheap=191104 stack_free: control=2088 display=2020 actuator=2056 coreiot=4728 espnow=1736 web=4292
+16:23:09.529 [NOW] stats rx=595 lost=0 loss=0% dup=0 reboot=0 bad_ver=0 bad_src=0 bad_len=0 qfull=0 ack_err=0
+16:23:11.039 [NOW] rx seq=4195 T=24.5 H=58.5 soil=100 cls=0 ht=255
+16:23:12.593 [MQTT] telemetry sent: {"fan":0,"pump":0,"auto":true,"rssi":-43,"heap":201832,"uptime":1193,"fw_version":"1.0.1","alert_level":0,"espnow_age_s":1}
+16:23:13.035 [NOW] rx seq=4196 T=24.5 H=58.5 soil=100 cls=0 ht=255
+16:23:15.048 [NOW] rx seq=4197 T=24.5 H=58.6 soil=100 cls=0 ht=255
+16:23:17.051 [NOW] rx seq=4198 T=24.5 H=58.5 soil=100 cls=0 ht=255
+16:23:17.637 [MQTT] telemetry sent: {"fan":0,"pump":0,"auto":true,"rssi":-43,"heap":201832,"uptime":1198,"fw_version":"1.0.1","alert_level":0,"espnow_age_s":0}
+16:23:19.056 [NOW] rx seq=4199 T=24.5 H=58.5 soil=100 cls=0 ht=255
+16:23:19.308 [STATS] up=1200s heap=201408 minheap=191104 stack_free: control=2088 display=2020 actuator=2056 coreiot=4728 espnow=1736 web=4292
+16:23:19.557 [NOW] stats rx=600 lost=0 loss=0% dup=0 reboot=0 bad_ver=0 bad_src=0 bad_len=0 qfull=0 ack_err=0
+16:23:21.059 [NOW] rx seq=4200 T=24.4 H=58.5 soil=100 cls=0 ht=255
+16:23:22.646 [MQTT] telemetry sent: {"fan":0,"pump":0,"auto":true,"rssi":-45,"heap":200264,"uptime":1203,"fw_version":"1.0.1","alert_level":0,"espnow_age_s":1}
+16:23:23.063 [NOW] rx seq=4201 T=24.5 H=58.6 soil=100 cls=0 ht=255
+16:23:23.961 [OTA] start greenhouse-node2 1.0.1 -> 1.0.2, 1068400 B, SHA256, attempt 1/3
+16:23:23.962 [OTA] state DOWNLOADING
+16:23:24.011 [OTA] state DOWNLOADING
+16:23:25.010 [OTA] state DOWNLOADING
+16:23:25.065 [NOW] rx seq=4202 T=24.4 H=58.5 soil=100 cls=0 ht=255
+16:23:26.010 [OTA] state DOWNLOADING
+16:23:26.999 [OTA] state DOWNLOADING
+16:23:27.071 [NOW] rx seq=4203 T=24.4 H=58.5 soil=100 cls=0 ht=255
+16:23:27.665 [MQTT] telemetry sent: {"fan":0,"pump":0,"auto":true,"rssi":-45,"heap":194560,"uptime":1208,"fw_version":"1.0.1","alert_level":0,"espnow_age_s":0}
+16:23:28.015 [OTA] state DOWNLOADING
+16:23:29.013 [OTA] state DOWNLOADING
+16:23:29.060 [NOW] rx seq=4204 T=24.4 H=58.5 soil=100 cls=0 ht=255
+16:23:29.301 [STATS] up=1210s heap=195712 minheap=191104 stack_free: control=2088 display=2020 actuator=2056 coreiot=4728 espnow=1736 web=4292
+16:23:29.574 [NOW] stats rx=605 lost=0 loss=0% dup=0 reboot=0 bad_ver=0 bad_src=0 bad_len=0 qfull=0 ack_err=0
+16:23:30.008 [OTA] state DOWNLOADING
+16:23:31.019 [OTA] state DOWNLOADING
+16:23:31.075 [NOW] rx seq=4205 T=24.4 H=58.6 soil=100 cls=0 ht=255
+16:23:32.034 [OTA] state DOWNLOADING
+16:23:32.764 [MQTT] telemetry sent: {"fan":0,"pump":0,"auto":true,"rssi":-45,"heap":195740,"uptime":1213,"fw_version":"1.0.1","alert_level":0,"espnow_age_s":1}
+16:23:33.072 [OTA] state DOWNLOADING
+16:23:33.072 [NOW] rx seq=4206 T=24.5 H=58.6 soil=100 cls=0 ht=255
+16:23:34.276 [OTA] state DOWNLOADING
+16:23:35.072 [NOW] rx seq=4207 T=24.4 H=58.6 soil=100 cls=0 ht=255
+16:23:36.989 [OTA] state DOWNLOADING
+16:23:36.989 [NOW] rx seq=4208 T=24.4 H=58.6 soil=100 cls=0 ht=255
+16:23:37.588 [OTA] state DOWNLOADING
+16:23:37.797 [MQTT] telemetry sent: {"fan":0,"pump":0,"auto":true,"rssi":-45,"heap":194548,"uptime":1218,"fw_version":"1.0.1","alert_level":0,"espnow_age_s":0}
+16:23:38.592 [OTA] state DOWNLOADING
+16:23:38.993 [NOW] rx seq=4209 T=24.4 H=58.6 soil=100 cls=0 ht=255
+16:23:39.299 [STATS] up=1220s heap=195684 minheap=187208 stack_free: control=2088 display=2020 actuator=2056 coreiot=4728 espnow=1736 web=4292
+16:23:39.492 [NOW] stats rx=610 lost=0 loss=0% dup=0 reboot=0 bad_ver=0 bad_src=0 bad_len=0 qfull=0 ack_err=0
+16:23:39.603 [OTA] state DOWNLOADING
+16:23:40.598 [OTA] state DOWNLOADING
+16:23:40.996 [NOW] rx seq=4210 T=24.4 H=58.5 soil=100 cls=0 ht=255
+16:23:42.606 [OTA] state DOWNLOADING
+16:23:42.606 [OTA] state DOWNLOADING
+16:23:42.813 [MQTT] telemetry sent: {"fan":0,"pump":0,"auto":true,"rssi":-45,"heap":197700,"uptime":1223,"fw_version":"1.0.1","alert_level":0,"espnow_age_s":1}
+16:23:42.989 [NOW] rx seq=4211 T=24.4 H=58.5 soil=100 cls=0 ht=255
+16:23:43.780 [OTA] state DOWNLOADING
+16:23:44.853 [OTA] state DOWNLOADING
+16:23:44.997 [NOW] rx seq=4212 T=24.4 H=58.6 soil=100 cls=0 ht=255
+16:23:46.182 [OTA] state DOWNLOADING
+16:23:47.007 [NOW] rx seq=4213 T=24.4 H=58.6 soil=100 cls=0 ht=255
+16:23:47.200 [OTA] state DOWNLOADING
+16:23:47.926 [MQTT] telemetry sent: {"fan":0,"pump":0,"auto":true,"rssi":-46,"heap":195884,"uptime":1228,"fw_version":"1.0.1","alert_level":0,"espnow_age_s":0}
+16:23:48.194 [OTA] state DOWNLOADING
+16:23:49.000 [NOW] rx seq=4214 T=24.4 H=58.6 soil=100 cls=0 ht=255
+16:23:49.270 [OTA] state DOWNLOADING
+16:23:49.306 [STATS] up=1230s heap=195684 minheap=187208 stack_free: control=2088 display=2020 actuator=2056 coreiot=4728 espnow=1736 web=4292
+16:23:49.512 [NOW] stats rx=615 lost=0 loss=0% dup=0 reboot=0 bad_ver=0 bad_src=0 bad_len=0 qfull=0 ack_err=0
+16:23:50.395 [OTA] state DOWNLOADING
+16:23:51.521 [NOW] rx seq=4215 T=24.4 H=58.6 soil=100 cls=0 ht=255
+16:23:51.521 [OTA] state DOWNLOADING
+16:23:52.599 [OTA] state DOWNLOADING
+16:23:53.009 [MQTT] telemetry sent: {"fan":0,"pump":0,"auto":true,"rssi":-46,"heap":195884,"uptime":1233,"fw_version":"1.0.1","alert_level":0,"espnow_age_s":1}
+16:23:53.629 [NOW] rx seq=4216 T=24.4 H=58.6 soil=100 cls=0 ht=255
+16:23:53.629 [OTA] state DOWNLOADING
+16:23:55.015 [NOW] rx seq=4217 T=24.4 H=58.7 soil=100 cls=0 ht=255
+16:23:57.031 [NOW] rx seq=4218 T=24.4 H=58.6 soil=100 cls=0 ht=255
+16:23:58.410 [OTA] state DOWNLOADING
+16:23:58.421 [MQTT] telemetry sent: {"fan":0,"pump":0,"auto":true,"rssi":-44,"heap":194308,"uptime":1239,"fw_version":"1.0.1","alert_level":0,"espnow_age_s":1}
+16:23:59.024 [NOW] rx seq=4219 T=24.4 H=58.7 soil=100 cls=0 ht=255
+16:23:59.310 [STATS] up=1240s heap=196248 minheap=187208 stack_free: control=2088 display=2020 actuator=2056 coreiot=4728 espnow=1736 web=4292
+16:23:59.517 [OTA] state DOWNLOADING
+16:23:59.534 [NOW] stats rx=620 lost=0 loss=0% dup=0 reboot=0 bad_ver=0 bad_src=0 bad_len=0 qfull=0 ack_err=0
+16:24:00.559 [OTA] state DOWNLOADING
+16:24:03.042 [NOW] rx seq=4220 T=24.4 H=58.7 soil=100 cls=0 ht=255
+16:24:03.042 [NOW] rx seq=4221 T=24.4 H=58.7 soil=100 cls=0 ht=255
+16:24:03.115 [OTA] state DOWNLOADING
+16:24:03.521 [MQTT] telemetry sent: {"fan":0,"pump":0,"auto":true,"rssi":-44,"heap":195884,"uptime":1244,"fw_version":"1.0.1","alert_level":0,"espnow_age_s":0}
+16:24:04.190 [OTA] state DOWNLOADING
+16:24:05.043 [NOW] rx seq=4222 T=24.4 H=58.6 soil=100 cls=0 ht=255
+16:24:07.054 [NOW] rx seq=4223 T=24.4 H=58.7 soil=100 cls=0 ht=255
+16:24:08.625 [OTA] state DOWNLOADING
+16:24:08.634 [MQTT] telemetry sent: {"fan":0,"pump":0,"auto":true,"rssi":-44,"heap":194308,"uptime":1249,"fw_version":"1.0.1","alert_level":0,"espnow_age_s":1}
+16:24:09.053 [NOW] rx seq=4224 T=24.4 H=58.7 soil=100 cls=0 ht=255
+16:24:09.307 [STATS] up=1250s heap=197260 minheap=187208 stack_free: control=2088 display=2020 actuator=2056 coreiot=4728 espnow=1736 web=4292
+16:24:09.557 [NOW] stats rx=625 lost=0 loss=0% dup=0 reboot=0 bad_ver=0 bad_src=0 bad_len=0 qfull=0 ack_err=0
+16:24:09.694 [OTA] state DOWNLOADING
+16:24:10.754 [OTA] state DOWNLOADING
+16:24:11.057 [NOW] rx seq=4225 T=24.4 H=58.7 soil=100 cls=0 ht=255
+16:24:11.761 [OTA] state DOWNLOADING
+16:24:12.766 [OTA] state DOWNLOADING
+16:24:13.065 [NOW] rx seq=4226 T=24.4 H=58.6 soil=100 cls=0 ht=255
+16:24:13.669 [MQTT] telemetry sent: {"fan":0,"pump":0,"auto":true,"rssi":-44,"heap":191316,"uptime":1254,"fw_version":"1.0.1","alert_level":0,"espnow_age_s":0}
+16:24:13.766 [OTA] state DOWNLOADING
+16:24:14.770 [OTA] state DOWNLOADING
+16:24:15.051 [NOW] rx seq=4227 T=24.4 H=58.6 soil=100 cls=0 ht=255
+16:24:15.799 [OTA] state DOWNLOADING
+16:24:16.815 [OTA] state DOWNLOADING
+16:24:17.072 [NOW] rx seq=4228 T=24.4 H=58.6 soil=100 cls=0 ht=255
+16:24:17.896 [OTA] state DOWNLOADING
+16:24:18.953 [MQTT] telemetry sent: {"fan":0,"pump":0,"auto":true,"rssi":-43,"heap":194548,"uptime":1259,"fw_version":"1.0.1","alert_level":0,"espnow_age_s":1}
+16:24:18.955 [OTA] state DOWNLOADING
+16:24:19.081 [NOW] rx seq=4229 T=24.4 H=58.7 soil=100 cls=0 ht=255
+16:24:19.313 [STATS] up=1260s heap=195684 minheap=187208 stack_free: control=2088 display=2020 actuator=2056 coreiot=4728 espnow=1736 web=4292
+16:24:19.569 [NOW] stats rx=630 lost=0 loss=0% dup=0 reboot=0 bad_ver=0 bad_src=0 bad_len=0 qfull=0 ack_err=0
+16:24:19.936 [OTA] state DOWNLOADING
+16:24:20.945 [OTA] state DOWNLOADING
+16:24:21.085 [NOW] rx seq=4230 T=24.4 H=58.6 soil=100 cls=0 ht=255
+16:24:21.948 [OTA] state DOWNLOADING
+16:24:22.950 [OTA] state DOWNLOADING
+16:24:23.090 [NOW] rx seq=4231 T=24.4 H=58.6 soil=100 cls=0 ht=255
+16:24:23.702 [MQTT] telemetry sent: {"fan":0,"pump":0,"auto":true,"rssi":-42,"heap":194548,"uptime":1264,"fw_version":"1.0.1","alert_level":0,"espnow_age_s":0}
+16:24:23.951 [OTA] state DOWNLOADING
+16:24:24.948 [OTA] state DOWNLOADING
+16:24:24.996 [NOW] rx seq=4232 T=24.4 H=58.6 soil=100 cls=0 ht=255
+16:24:25.942 [OTA] state DOWNLOADING
+16:24:26.950 [OTA] state DOWNLOADING
+16:24:26.999 [NOW] rx seq=4233 T=24.4 H=58.6 soil=100 cls=0 ht=255
+16:24:27.945 [OTA] state DOWNLOADING
+16:24:28.056 [OTA] chunk 131 timeout, retry 1
+16:24:28.747 [MQTT] telemetry sent: {"fan":0,"pump":0,"auto":true,"rssi":-42,"heap":195884,"uptime":1269,"fw_version":"1.0.1","alert_level":0,"espnow_age_s":1}
+16:24:29.012 [NOW] rx seq=4234 T=24.4 H=58.6 soil=100 cls=0 ht=255
+16:24:29.309 [OTA] state DOWNLOADING
+16:24:29.317 [STATS] up=1270s heap=197260 minheap=184356 stack_free: control=2088 display=2020 actuator=2056 coreiot=4728 espnow=1736 web=4292
+16:24:29.514 [NOW] stats rx=635 lost=0 loss=0% dup=0 reboot=0 bad_ver=0 bad_src=0 bad_len=0 qfull=0 ack_err=0
+16:24:30.122 [OTA] state DOWNLOADING
+16:24:31.013 [NOW] rx seq=4235 T=24.4 H=58.6 soil=100 cls=0 ht=255
+16:24:31.241 [OTA] state DOWNLOADING
+16:24:33.007 [NOW] rx seq=4236 T=24.4 H=58.7 soil=100 cls=0 ht=255
+16:24:35.009 [NOW] rx seq=4237 T=24.4 H=58.6 soil=100 cls=0 ht=255
+16:24:38.518 [NOW] rx seq=4238 T=24.4 H=58.7 soil=100 cls=0 ht=255
+16:24:38.518 [OTA] state DOWNLOADING
+16:24:38.534 [MQTT] telemetry sent: {"fan":0,"pump":0,"auto":true,"rssi":-44,"heap":195848,"uptime":1279,"fw_version":"1.0.1","alert_level":0,"espnow_age_s":1}
+16:24:39.015 [NOW] rx seq=4239 T=24.4 H=58.7 soil=100 cls=0 ht=255
+16:24:39.303 [STATS] up=1280s heap=198836 minheap=184356 stack_free: control=2088 display=2020 actuator=2056 coreiot=4728 espnow=1736 web=4292
+16:24:39.526 [NOW] stats rx=640 lost=0 loss=0% dup=0 reboot=0 bad_ver=0 bad_src=0 bad_len=0 qfull=0 ack_err=0
+16:24:39.526 [OTA] state DOWNLOADING
+16:24:41.033 [NOW] rx seq=4240 T=24.4 H=58.7 soil=100 cls=0 ht=255
+16:24:43.039 [NOW] rx seq=4241 T=24.4 H=58.7 soil=100 cls=0 ht=255
+16:24:45.042 [NOW] rx seq=4242 T=24.4 H=58.8 soil=100 cls=0 ht=255
+16:24:45.153 [OTA] chunk 145 timeout, retry 1
+16:24:45.153 [OTA] state DOWNLOADING
+16:24:46.195 [MQTT] telemetry sent: {"fan":0,"pump":0,"auto":true,"rssi":-44,"heap":194308,"uptime":1285,"fw_version":"1.0.1","alert_level":0,"espnow_age_s":0}
+16:24:46.197 [OTA] state DOWNLOADING
+16:24:47.049 [NOW] rx seq=4243 T=24.4 H=58.7 soil=100 cls=0 ht=255
+16:24:47.209 [OTA] state DOWNLOADING
+16:24:48.463 [OTA] state DOWNLOADING
+16:24:49.046 [NOW] rx seq=4244 T=24.4 H=58.7 soil=100 cls=0 ht=255
+16:24:49.313 [STATS] up=1290s heap=196432 minheap=184356 stack_free: control=2088 display=2020 actuator=2056 coreiot=4728 espnow=1736 web=4292
+16:24:49.555 [NOW] stats rx=645 lost=0 loss=0% dup=0 reboot=0 bad_ver=0 bad_src=0 bad_len=0 qfull=0 ack_err=0
+16:24:50.178 [OTA] state DOWNLOADING
+16:24:50.178 [MQTT] telemetry sent: {"fan":0,"pump":0,"auto":true,"rssi":-45,"heap":194308,"uptime":1291,"fw_version":"1.0.1","alert_level":0,"espnow_age_s":1}
+16:24:51.056 [NOW] rx seq=4245 T=24.4 H=58.7 soil=100 cls=0 ht=255
+16:24:53.060 [NOW] rx seq=4246 T=24.4 H=58.7 soil=100 cls=0 ht=255
+16:24:55.062 [NOW] rx seq=4247 T=24.4 H=58.7 soil=100 cls=0 ht=255
+16:24:55.637 [OTA] state DOWNLOADING
+16:24:55.655 [MQTT] telemetry sent: {"fan":0,"pump":0,"auto":true,"rssi":-44,"heap":193440,"uptime":1296,"fw_version":"1.0.1","alert_level":0,"espnow_age_s":0}
+16:24:56.644 [OTA] state DOWNLOADING
+16:24:57.063 [NOW] rx seq=4248 T=24.4 H=58.7 soil=100 cls=0 ht=255
+16:24:57.648 [OTA] state DOWNLOADING
+16:24:58.651 [OTA] state DOWNLOADING
+16:24:59.071 [NOW] rx seq=4249 T=24.4 H=58.7 soil=100 cls=0 ht=255
+16:24:59.317 [STATS] up=1300s heap=194852 minheap=184356 stack_free: control=2088 display=2020 actuator=2056 coreiot=4728 espnow=1736 web=4292
+16:24:59.573 [NOW] stats rx=650 lost=0 loss=0% dup=0 reboot=0 bad_ver=0 bad_src=0 bad_len=0 qfull=0 ack_err=0
+16:25:01.075 [NOW] rx seq=4250 T=24.4 H=58.7 soil=100 cls=0 ht=255
+16:25:03.078 [NOW] rx seq=4251 T=24.4 H=58.7 soil=100 cls=0 ht=255
+16:25:04.602 [OTA] chunk 167 timeout, retry 1
+16:25:04.602 [OTA] state DOWNLOADING
+16:25:04.611 [MQTT] telemetry sent: {"fan":0,"pump":0,"auto":true,"rssi":-44,"heap":194308,"uptime":1305,"fw_version":"1.0.1","alert_level":0,"espnow_age_s":1}
+16:25:05.077 [NOW] rx seq=4252 T=24.4 H=58.7 soil=100 cls=0 ht=255
+16:25:05.602 [OTA] state DOWNLOADING
+16:25:06.597 [OTA] state DOWNLOADING
+16:25:07.077 [NOW] rx seq=4253 T=24.4 H=58.7 soil=100 cls=0 ht=255
+16:25:07.605 [OTA] state DOWNLOADING
+16:25:08.594 [OTA] state DOWNLOADING
+16:25:09.087 [NOW] rx seq=4254 T=24.4 H=58.7 soil=100 cls=0 ht=255
+16:25:09.310 [STATS] up=1310s heap=193280 minheap=184356 stack_free: control=2088 display=2020 actuator=2056 coreiot=4728 espnow=1736 web=4292
+16:25:09.591 [NOW] stats rx=655 lost=0 loss=0% dup=0 reboot=0 bad_ver=0 bad_src=0 bad_len=0 qfull=0 ack_err=0
+16:25:09.608 [OTA] state DOWNLOADING
+16:25:09.612 [MQTT] telemetry sent: {"fan":0,"pump":0,"auto":true,"rssi":-45,"heap":192144,"uptime":1310,"fw_version":"1.0.1","alert_level":0,"espnow_age_s":0}
+16:25:10.600 [OTA] state DOWNLOADING
+16:25:10.997 [NOW] rx seq=4255 T=24.4 H=58.7 soil=100 cls=0 ht=255
+16:25:11.611 [OTA] state DOWNLOADING
+16:25:12.611 [OTA] state DOWNLOADING
+16:25:13.002 [NOW] rx seq=4256 T=24.4 H=58.6 soil=100 cls=0 ht=255
+16:25:13.613 [OTA] state DOWNLOADING
+16:25:14.616 [OTA] chunk 167 timeout, retry 2
+16:25:14.617 [OTA] state DOWNLOADING
+16:25:14.627 [MQTT] telemetry sent: {"fan":0,"pump":0,"auto":true,"rssi":-44,"heap":192144,"uptime":1315,"fw_version":"1.0.1","alert_level":0,"espnow_age_s":1}
+16:25:14.997 [NOW] rx seq=4257 T=24.5 H=58.6 soil=100 cls=0 ht=255
+16:25:15.618 [OTA] state DOWNLOADING
+16:25:16.619 [OTA] state DOWNLOADING
+16:25:17.003 [NOW] rx seq=4258 T=24.5 H=58.6 soil=100 cls=0 ht=255
+16:25:17.612 [OTA] state DOWNLOADING
+16:25:18.622 [OTA] state DOWNLOADING
+16:25:19.011 [NOW] rx seq=4259 T=24.5 H=58.6 soil=100 cls=0 ht=255
+16:25:19.312 [STATS] up=1320s heap=193280 minheap=184356 stack_free: control=2088 display=2020 actuator=2056 coreiot=4728 espnow=1736 web=4292
+16:25:19.509 [NOW] stats rx=660 lost=0 loss=0% dup=0 reboot=0 bad_ver=0 bad_src=0 bad_len=0 qfull=0 ack_err=0
+16:25:19.622 [OTA] state DOWNLOADING
+16:25:19.626 [MQTT] telemetry sent: {"fan":0,"pump":0,"auto":true,"rssi":-44,"heap":192144,"uptime":1320,"fw_version":"1.0.1","alert_level":0,"espnow_age_s":0}
+16:25:20.616 [OTA] state DOWNLOADING
+16:25:21.014 [NOW] rx seq=4260 T=24.5 H=58.5 soil=100 cls=0 ht=255
+16:25:21.625 [OTA] state DOWNLOADING
+16:25:22.627 [OTA] state DOWNLOADING
+16:25:23.019 [NOW] rx seq=4261 T=24.5 H=58.5 soil=100 cls=0 ht=255
+16:25:23.615 [OTA] state DOWNLOADING
+16:25:24.625 [OTA] chunk 167 timeout, retry 3
+16:25:24.625 [OTA] state DOWNLOADING
+16:25:24.625 [MQTT] telemetry sent: {"fan":0,"pump":0,"auto":true,"rssi":-44,"heap":192144,"uptime":1325,"fw_version":"1.0.1","alert_level":0,"espnow_age_s":1}
+16:25:25.029 [NOW] rx seq=4262 T=24.5 H=58.5 soil=100 cls=0 ht=255
+16:25:25.616 [OTA] state DOWNLOADING
+16:25:27.021 [OTA] state DOWNLOADING
+16:25:27.021 [NOW] rx seq=4263 T=24.5 H=58.5 soil=100 cls=0 ht=255
+16:25:28.635 [OTA] state DOWNLOADING
+16:25:28.635 [OTA] state DOWNLOADING
+16:25:29.023 [NOW] rx seq=4264 T=24.5 H=58.5 soil=100 cls=0 ht=255
+16:25:29.330 [STATS] up=1330s heap=191704 minheap=184356 stack_free: control=2088 display=2020 actuator=2056 coreiot=4728 espnow=1736 web=4292
+16:25:29.529 [NOW] stats rx=665 lost=0 loss=0% dup=0 reboot=0 bad_ver=0 bad_src=0 bad_len=0 qfull=0 ack_err=0
+16:25:29.635 [OTA] state DOWNLOADING
+16:25:29.643 [MQTT] telemetry sent: {"fan":0,"pump":0,"auto":true,"rssi":-44,"heap":190568,"uptime":1330,"fw_version":"1.0.1","alert_level":0,"espnow_age_s":0}
+16:25:30.630 [OTA] state DOWNLOADING
+16:25:31.033 [NOW] rx seq=4265 T=24.5 H=58.5 soil=100 cls=0 ht=255
+16:25:33.033 [NOW] rx seq=4266 T=24.5 H=58.4 soil=100 cls=0 ht=255
+16:25:35.033 [NOW] rx seq=4267 T=24.5 H=58.4 soil=100 cls=0 ht=255
+16:25:35.933 [OTA] state DOWNLOADING
+16:25:35.949 [MQTT] telemetry sent: {"fan":0,"pump":0,"auto":true,"rssi":-44,"heap":191028,"uptime":1336,"fw_version":"1.0.1","alert_level":0,"espnow_age_s":0}
+16:25:36.939 [OTA] state DOWNLOADING
+16:25:37.035 [NOW] rx seq=4268 T=24.5 H=58.4 soil=100 cls=0 ht=255
+16:25:37.948 [OTA] state DOWNLOADING
+16:25:38.938 [OTA] state DOWNLOADING
+16:25:39.049 [NOW] rx seq=4269 T=24.5 H=58.4 soil=100 cls=0 ht=255
+16:25:39.321 [STATS] up=1340s heap=190872 minheap=184356 stack_free: control=2088 display=2020 actuator=2056 coreiot=4728 espnow=1736 web=4292
+16:25:39.556 [NOW] stats rx=670 lost=0 loss=0% dup=0 reboot=0 bad_ver=0 bad_src=0 bad_len=0 qfull=0 ack_err=0
+16:25:39.950 [OTA] state DOWNLOADING
+16:25:40.901 [OTA] chunk 168 timeout, retry 1
+16:25:40.938 [OTA] state DOWNLOADING
+16:25:40.956 [MQTT] telemetry sent: {"fan":0,"pump":0,"auto":true,"rssi":-44,"heap":189728,"uptime":1341,"fw_version":"1.0.1","alert_level":0,"espnow_age_s":1}
+16:25:41.059 [NOW] rx seq=4270 T=24.5 H=58.3 soil=100 cls=0 ht=255
+16:25:41.944 [OTA] state DOWNLOADING
+16:25:42.955 [OTA] state DOWNLOADING
+16:25:43.063 [NOW] rx seq=4271 T=24.6 H=58.3 soil=100 cls=0 ht=255
+16:25:43.946 [OTA] state DOWNLOADING
+16:25:44.951 [OTA] state DOWNLOADING
+16:25:45.062 [NOW] rx seq=4272 T=24.6 H=58.3 soil=100 cls=0 ht=255
+16:25:45.958 [OTA] state DOWNLOADING
+16:25:45.965 [MQTT] telemetry sent: {"fan":0,"pump":0,"auto":true,"rssi":-45,"heap":189728,"uptime":1346,"fw_version":"1.0.1","alert_level":0,"espnow_age_s":0}
+16:25:46.959 [OTA] state DOWNLOADING
+16:25:47.056 [NOW] rx seq=4273 T=24.6 H=58.2 soil=100 cls=0 ht=255
+16:25:47.961 [OTA] state DOWNLOADING
+16:25:48.960 [OTA] state DOWNLOADING
+16:25:49.071 [NOW] rx seq=4274 T=24.5 H=58.2 soil=100 cls=0 ht=255
+16:25:49.323 [STATS] up=1350s heap=190872 minheap=184356 stack_free: control=2088 display=2020 actuator=2056 coreiot=4728 espnow=1736 web=4292
+16:25:49.572 [NOW] stats rx=675 lost=0 loss=0% dup=0 reboot=0 bad_ver=0 bad_src=0 bad_len=0 qfull=0 ack_err=0
+16:25:49.960 [OTA] state DOWNLOADING
+16:25:50.914 [OTA] chunk 168 timeout, retry 2
+16:25:50.951 [OTA] state DOWNLOADING
+16:25:50.972 [MQTT] telemetry sent: {"fan":0,"pump":0,"auto":true,"rssi":-45,"heap":189728,"uptime":1351,"fw_version":"1.0.1","alert_level":0,"espnow_age_s":1}
+16:25:51.078 [NOW] rx seq=4275 T=24.6 H=58.2 soil=100 cls=0 ht=255
+16:25:51.957 [OTA] state DOWNLOADING
+16:25:52.954 [OTA] state DOWNLOADING
+16:25:53.083 [NOW] rx seq=4276 T=24.6 H=58.2 soil=100 cls=0 ht=255
+16:25:53.963 [OTA] state DOWNLOADING
+16:25:54.965 [OTA] state DOWNLOADING
+16:25:54.991 [NOW] rx seq=4277 T=24.6 H=58.2 soil=100 cls=0 ht=255
+16:25:55.970 [OTA] state DOWNLOADING
+16:25:55.970 [MQTT] telemetry sent: {"fan":0,"pump":0,"auto":true,"rssi":-42,"heap":189728,"uptime":1356,"fw_version":"1.0.1","alert_level":0,"espnow_age_s":0}
+16:25:56.964 [OTA] state DOWNLOADING
+16:25:56.998 [NOW] rx seq=4278 T=24.6 H=58.1 soil=100 cls=0 ht=255
+16:25:57.972 [OTA] state DOWNLOADING
+16:25:58.972 [OTA] state DOWNLOADING
+16:25:58.988 [NOW] rx seq=4279 T=24.6 H=58.1 soil=100 cls=0 ht=255
+16:25:59.323 [STATS] up=1360s heap=190872 minheap=184356 stack_free: control=2088 display=2020 actuator=2056 coreiot=4728 espnow=1736 web=4292
+16:25:59.499 [NOW] stats rx=680 lost=0 loss=0% dup=0 reboot=0 bad_ver=0 bad_src=0 bad_len=0 qfull=0 ack_err=0
+16:26:00.827 [OTA] state DOWNLOADING
+16:26:00.831 [OTA] abort: mqtt disconnected (received 688128/1068400)
+16:26:00.876 [MQTT] disconnected state=-4
+16:26:00.880 [MQTT] connecting app.coreiot.io:1883 token=<hidden>
+16:26:00.995 [NOW] rx seq=4280 T=24.6 H=58.1 soil=100 cls=0 ht=255
+16:26:01.232 [MQTT] connected, subscribe RPC ok
+16:26:01.236 [OTA] state FAILED err=mqtt disconnected
+16:26:01.244 [MQTT] telemetry sent: {"fan":0,"pump":0,"auto":true,"rssi":-42,"heap":190496,"uptime":1362,"fw_version":"1.0.1","alert_level":0,"espnow_age_s":0}
+16:26:01.586 [OTA] start greenhouse-node2 1.0.1 -> 1.0.2, 1068400 B, SHA256, attempt 2/3
+16:26:01.586 [OTA] state DOWNLOADING
+16:26:01.634 [OTA] state DOWNLOADING
+16:26:02.682 [OTA] state DOWNLOADING
+16:26:03.003 [NOW] rx seq=4281 T=24.6 H=58.1 soil=100 cls=0 ht=255
+16:26:04.283 [OTA] state DOWNLOADING
+16:26:05.017 [NOW] rx seq=4282 T=24.6 H=58.1 soil=100 cls=0 ht=255
+16:26:05.559 [OTA] state DOWNLOADING
+16:26:06.260 [MQTT] telemetry sent: {"fan":0,"pump":0,"auto":true,"rssi":-43,"heap":186344,"uptime":1367,"fw_version":"1.0.1","alert_level":0,"espnow_age_s":1}
+16:26:06.567 [OTA] state DOWNLOADING
+16:26:07.014 [NOW] rx seq=4283 T=24.6 H=58.0 soil=100 cls=0 ht=255
+16:26:07.565 [OTA] state DOWNLOADING
+16:26:08.571 [OTA] state DOWNLOADING
+16:26:09.027 [NOW] rx seq=4284 T=24.6 H=58.0 soil=100 cls=0 ht=255
+16:26:09.327 [STATS] up=1370s heap=187488 minheap=183176 stack_free: control=2088 display=2020 actuator=2056 coreiot=4728 espnow=1736 web=4292
+16:26:09.528 [NOW] stats rx=685 lost=0 loss=0% dup=0 reboot=0 bad_ver=0 bad_src=0 bad_len=0 qfull=0 ack_err=0
+16:26:09.564 [OTA] state DOWNLOADING
+16:26:11.019 [OTA] state DOWNLOADING
+16:26:11.019 [NOW] rx seq=4285 T=24.6 H=58.0 soil=100 cls=0 ht=255
+16:26:11.264 [MQTT] telemetry sent: {"fan":0,"pump":0,"auto":true,"rssi":-42,"heap":186344,"uptime":1372,"fw_version":"1.0.1","alert_level":0,"espnow_age_s":0}
+16:26:11.574 [OTA] state DOWNLOADING
+16:26:12.575 [OTA] state DOWNLOADING
+16:26:13.033 [NOW] rx seq=4286 T=24.6 H=57.9 soil=100 cls=0 ht=255
+16:26:13.568 [OTA] state DOWNLOADING
+16:26:14.577 [OTA] state DOWNLOADING
+16:26:15.033 [NOW] rx seq=4287 T=24.7 H=57.9 soil=100 cls=0 ht=255
+16:26:15.577 [OTA] chunk 10 timeout, retry 1
+16:26:15.578 [OTA] state DOWNLOADING
+16:26:16.284 [MQTT] telemetry sent: {"fan":0,"pump":0,"auto":true,"rssi":-42,"heap":186344,"uptime":1377,"fw_version":"1.0.1","alert_level":0,"espnow_age_s":1}
+16:26:16.580 [OTA] state DOWNLOADING
+16:26:17.044 [NOW] rx seq=4288 T=24.6 H=57.9 soil=100 cls=0 ht=255
+16:26:17.582 [OTA] state DOWNLOADING
+16:26:18.579 [OTA] state DOWNLOADING
+16:26:19.057 [NOW] rx seq=4289 T=24.6 H=57.9 soil=100 cls=0 ht=255
+16:26:19.311 [STATS] up=1380s heap=189072 minheap=183176 stack_free: control=2088 display=2020 actuator=2056 coreiot=4728 espnow=1736 web=4292
+16:26:19.553 [NOW] stats rx=690 lost=0 loss=0% dup=0 reboot=0 bad_ver=0 bad_src=0 bad_len=0 qfull=0 ack_err=0
+16:26:19.585 [OTA] state DOWNLOADING
+16:26:20.586 [OTA] state DOWNLOADING
+16:26:21.059 [NOW] rx seq=4290 T=24.7 H=57.9 soil=100 cls=0 ht=255
+16:26:21.274 [MQTT] telemetry sent: {"fan":0,"pump":0,"auto":true,"rssi":-41,"heap":187928,"uptime":1382,"fw_version":"1.0.1","alert_level":0,"espnow_age_s":0}
+16:26:21.579 [OTA] state DOWNLOADING
+16:26:22.589 [OTA] state DOWNLOADING
+16:26:23.063 [NOW] rx seq=4291 T=24.7 H=57.9 soil=100 cls=0 ht=255
+16:26:23.589 [OTA] state DOWNLOADING
+16:26:24.591 [OTA] state DOWNLOADING
+16:26:25.055 [NOW] rx seq=4292 T=24.7 H=57.9 soil=100 cls=0 ht=255
+16:26:25.591 [OTA] chunk 10 timeout, retry 2
+16:26:25.591 [OTA] state DOWNLOADING
+16:26:26.297 [MQTT] telemetry sent: {"fan":0,"pump":0,"auto":true,"rssi":-42,"heap":186344,"uptime":1387,"fw_version":"1.0.1","alert_level":0,"espnow_age_s":1}
+16:26:26.584 [OTA] state DOWNLOADING
+16:26:27.082 [NOW] rx seq=4293 T=24.7 H=57.8 soil=100 cls=0 ht=255
+16:26:27.590 [OTA] state DOWNLOADING
+16:26:28.592 [OTA] state DOWNLOADING
+16:26:28.989 [NOW] rx seq=4294 T=24.7 H=57.8 soil=100 cls=0 ht=255
+16:26:29.325 [STATS] up=1390s heap=187488 minheap=183176 stack_free: control=2088 display=2020 actuator=2056 coreiot=4728 espnow=1736 web=4292
+16:26:29.494 [NOW] stats rx=695 lost=0 loss=0% dup=0 reboot=0 bad_ver=0 bad_src=0 bad_len=0 qfull=0 ack_err=0
+16:26:29.590 [OTA] state DOWNLOADING
+16:26:30.600 [OTA] state DOWNLOADING
+16:26:30.999 [NOW] rx seq=4295 T=24.7 H=57.8 soil=100 cls=0 ht=255
+16:26:31.292 [MQTT] telemetry sent: {"fan":0,"pump":0,"auto":true,"rssi":-42,"heap":189352,"uptime":1392,"fw_version":"1.0.1","alert_level":0,"espnow_age_s":0}
+16:26:31.597 [OTA] state DOWNLOADING
+16:26:32.604 [OTA] state DOWNLOADING
+16:26:33.005 [NOW] rx seq=4296 T=24.7 H=57.8 soil=100 cls=0 ht=255
+16:26:33.604 [OTA] state DOWNLOADING
+16:26:34.594 [OTA] state DOWNLOADING
+16:26:35.011 [NOW] rx seq=4297 T=24.7 H=57.9 soil=100 cls=0 ht=255
+16:26:35.598 [OTA] chunk 10 timeout, retry 3
+16:26:35.598 [OTA] state DOWNLOADING
+16:26:36.318 [MQTT] telemetry sent: {"fan":0,"pump":0,"auto":true,"rssi":-42,"heap":189512,"uptime":1397,"fw_version":"1.0.1","alert_level":0,"espnow_age_s":1}
+16:26:36.600 [OTA] state DOWNLOADING
+16:26:37.012 [NOW] rx seq=4298 T=24.7 H=57.9 soil=100 cls=0 ht=255
+16:26:37.605 [OTA] state DOWNLOADING
+16:26:38.644 [OTA] state DOWNLOADING
+16:26:39.019 [NOW] rx seq=4299 T=24.7 H=57.8 soil=100 cls=0 ht=255
+16:26:39.324 [STATS] up=1400s heap=186668 minheap=178468 stack_free: control=2088 display=2020 actuator=2056 coreiot=4728 espnow=1736 web=4292
+16:26:39.517 [NOW] stats rx=700 lost=0 loss=0% dup=0 reboot=0 bad_ver=0 bad_src=0 bad_len=0 qfull=0 ack_err=0
+16:26:39.643 [OTA] state DOWNLOADING
+16:26:41.033 [NOW] rx seq=4300 T=24.7 H=57.8 soil=100 cls=0 ht=255
+16:26:41.041 [OTA] state DOWNLOADING
+16:26:41.435 [MQTT] telemetry sent: {"fan":0,"pump":0,"auto":true,"rssi":-40,"heap":195872,"uptime":1402,"fw_version":"1.0.1","alert_level":0,"espnow_age_s":0}
+16:26:43.023 [NOW] rx seq=4301 T=24.7 H=57.8 soil=100 cls=0 ht=255
+16:26:45.037 [NOW] rx seq=4302 T=24.7 H=57.8 soil=100 cls=0 ht=255
+16:26:45.723 [OTA] state DOWNLOADING
+16:26:46.543 [MQTT] telemetry sent: {"fan":0,"pump":0,"auto":true,"rssi":-42,"heap":195872,"uptime":1407,"fw_version":"1.0.1","alert_level":0,"espnow_age_s":1}
+16:26:46.770 [OTA] state DOWNLOADING
+16:26:47.050 [NOW] rx seq=4303 T=24.7 H=57.7 soil=100 cls=0 ht=255
+16:26:49.049 [NOW] rx seq=4304 T=24.7 H=57.7 soil=100 cls=0 ht=255
+16:26:49.321 [STATS] up=1410s heap=198836 minheap=178468 stack_free: control=2088 display=2020 actuator=2056 coreiot=4728 espnow=1736 web=4292
+16:26:49.542 [NOW] stats rx=705 lost=0 loss=0% dup=0 reboot=0 bad_ver=0 bad_src=0 bad_len=0 qfull=0 ack_err=0
+16:26:51.055 [NOW] rx seq=4305 T=24.7 H=57.7 soil=100 cls=0 ht=255
+16:26:53.048 [NOW] rx seq=4306 T=24.7 H=57.7 soil=100 cls=0 ht=255
+16:26:55.056 [NOW] rx seq=4307 T=24.7 H=57.7 soil=100 cls=0 ht=255
+16:26:55.236 [OTA] state DOWNLOADING
+16:26:55.238 [MQTT] telemetry sent: {"fan":0,"pump":0,"auto":true,"rssi":-41,"heap":195836,"uptime":1416,"fw_version":"1.0.1","alert_level":0,"espnow_age_s":0}
+16:26:56.238 [OTA] state DOWNLOADING
+16:26:57.065 [NOW] rx seq=4308 T=24.7 H=57.7 soil=100 cls=0 ht=255
+16:26:57.235 [OTA] state DOWNLOADING
+16:26:57.590 [OTA] chunk 34 timeout, retry 1
+16:26:58.242 [OTA] state DOWNLOADING
+16:26:58.602 Guru Meditation Error: Core  0 panic'ed (StoreProhibited). Exception was unhandled.
+16:26:58.602 
+16:26:58.602 Core  0 register dump:
+16:26:58.617 PC      : 0x40383dac  PS      : 0x00060233  A0      : 0x803836bc  A1      : 0x3fcb0a30
+16:26:58.617 A2      : 0x3fcc5fe8  A3      : 0x00000024  A4      : 0x00000001  A5      : 0x00060223
+16:26:58.617 A6      : 0x00000000  A7      : 0x3fca2384  A8      : 0x0000000a  A9      : 0x00000024
+16:26:58.635 A10     : 0x083fca23  A11     : 0x00000000  A12     : 0x3fca23a8  A13     : 0x3fca23dc
+16:26:58.637 A14     : 0x843fca23  A15     : 0x0000cdcd  SAR     : 0x00000017  EXCCAUSE: 0x0000001d
+16:26:58.644 EXCVADDR: 0x843fca2f  LBEG    : 0x40056f5c  LEND    : 0x40056f72  LCOUNT  : 0xffffffff
+16:26:58.644 
+16:26:58.644 
+16:26:58.649 Backtrace: 0x40383da9:0x3fcb0a30 0x403836b9:0x3fcb0a50 0x4038381c:0x3fcb0a70 0x403776eb:0x3fcb0a90 0x4037770d:0x3fcb0ac0 0x4037783f:0x3fcb0ae0 0x40377461:0x3fcb0b00 0x4037929e:0x3fcb0b50 0x403792b1:0x3fcb0b70 0x42081870:0x3fcb0b90 0x4200c413:0x3fcb0bb0 0x4200cbb9:0x3fcb0c30 0x42008651:0x3fcb0c50 0x420053e2:0x3fcb0c70 0x4037eb86:0x3fcb1040
+16:26:58.649 
+16:26:58.649 
+16:26:58.649 
+16:26:58.649 
+16:26:58.649 ELF file SHA256: 5f1ae1be9
+16:26:58.649 
+16:26:58.649 Rebooting...
+16:26:58.649 ESP-ROM:esp32s3-20210327
+16:26:58.649 Build:Mar 27 2021
+16:26:58.665 rst:0xc (RTC_SW_CPU_RST),boot:0x2a (SPI_FAST_FLASH_BOOT)
+16:26:58.665 Saved PC:0x40376f29
+16:26:58.665 SPIWP:0xee
+16:26:58.665 mode:DIO, clock div:1
+16:26:58.665 load:0x3fce2820,len:0x1188
+16:26:58.665 load:0x403c8700,len:0x4
+16:26:58.665 load:0x403c8704,len:0xbf0
+16:26:58.665 load:0x403cb700,len:0x30e4
+16:26:58.665 entry 0x403c88ac
+16:26:58.852 [CFG] using secrets.h (ssid='***' host=app.coreiot.io:1883)
+16:26:58.852 [MAIN] greenhouse-node2 v1.0.1 boot
+16:26:58.852 [ACT] fan=OFF pump=OFF (auto)
+16:26:58.900 [WIFI] connecting to '<ssid>' (attempt 1)
+16:26:58.954 [NOW] ready, self=80:B5:4E:DF:FD:AC ch=1
+16:26:58.964 [WEB] server on port 80
+16:27:00.387 [WIFI] connected ip=192.168.0.23 rssi=-46 ch=9
+16:27:00.387 [MQTT] connecting app.coreiot.io:1883 token=<hidden>
+16:27:01.055 [NOW] rx seq=4310 T=24.7 H=57.6 soil=100 cls=0 ht=255
+16:27:01.358 [CTRL] data fresh
+16:27:03.055 [NOW] rx seq=4311 T=24.8 H=57.6 soil=100 cls=0 ht=255
+16:27:05.063 [NOW] rx seq=4312 T=24.8 H=57.6 soil=100 cls=0 ht=255
+16:27:07.071 [NOW] rx seq=4313 T=24.8 H=57.6 soil=100 cls=0 ht=255
+16:27:08.392 [MQTT] connect failed state=-4, retry in 5000 ms
+16:27:09.075 [STATS] up=10s heap=205512 minheap=201316 stack_free: control=2088 display=2020 actuator=2056 coreiot=4728 espnow=1724 web=6180
+16:27:09.075 [NOW] stats rx=4 lost=0 loss=0% dup=0 reboot=0 bad_ver=0 bad_src=0 bad_len=0 qfull=0 ack_err=0
+16:27:09.075 [NOW] rx seq=4314 T=24.7 H=57.6 soil=100 cls=0 ht=255
+16:27:11.082 [NOW] rx seq=4315 T=24.8 H=57.6 soil=100 cls=0 ht=255
+16:27:13.438 [NOW] rx seq=4316 T=24.8 H=57.5 soil=100 cls=0 ht=255
+16:27:13.438 [MQTT] connecting app.coreiot.io:1883 token=<hidden>
+16:27:15.089 [NOW] rx seq=4317 T=24.8 H=57.5 soil=100 cls=0 ht=255
+16:27:16.993 [NOW] rx seq=4318 T=24.8 H=57.5 soil=100 cls=0 ht=255
+16:27:18.855 [STATS] up=20s heap=204920 minheap=200928 stack_free: control=2088 display=2020 actuator=2056 coreiot=4728 espnow=1724 web=6180
+16:27:18.999 [NOW] stats rx=9 lost=0 loss=0% dup=0 reboot=0 bad_ver=0 bad_src=0 bad_len=0 qfull=0 ack_err=0
+16:27:18.999 [NOW] rx seq=4319 T=24.8 H=57.5 soil=100 cls=0 ht=255
+16:27:21.001 [NOW] rx seq=4320 T=24.8 H=57.4 soil=100 cls=0 ht=255
+16:27:21.384 [MQTT] connect failed state=-4, retry in 5000 ms
+16:27:23.000 [NOW] rx seq=4321 T=24.8 H=57.4 soil=100 cls=0 ht=255
+16:27:24.996 [NOW] rx seq=4322 T=24.8 H=57.4 soil=100 cls=0 ht=255
+16:27:26.447 [MQTT] connecting app.coreiot.io:1883 token=<hidden>
+16:27:26.633 [MQTT] connected, subscribe RPC ok
+16:27:26.645 [MQTT] telemetry sent: {"fan":0,"pump":0,"auto":true,"rssi":-43,"heap":196676,"uptime":27,"fw_version":"1.0.1","alert_level":0,"espnow_age_s":1}
+16:27:26.900 [OTA] start greenhouse-node2 1.0.1 -> 1.0.2, 1068400 B, SHA256, attempt 3/3
+16:27:26.903 [OTA] state DOWNLOADING
+16:27:26.948 [OTA] state DOWNLOADING
+16:27:27.016 [NOW] rx seq=4323 T=24.8 H=57.5 soil=100 cls=0 ht=255
+16:27:27.949 [OTA] state DOWNLOADING
+16:27:29.004 [STATS] up=30s heap=197076 minheap=191448 stack_free: control=2088 display=2020 actuator=2056 coreiot=4728 espnow=1724 web=6180
+16:27:29.004 [NOW] stats rx=14 lost=0 loss=0% dup=0 reboot=0 bad_ver=0 bad_src=0 bad_len=0 qfull=0 ack_err=0
+16:27:29.016 [NOW] rx seq=4324 T=24.8 H=57.4 soil=100 cls=0 ht=255
+16:27:31.024 [NOW] rx seq=4325 T=24.8 H=57.4 soil=100 cls=0 ht=255
+16:27:32.802 [OTA] state DOWNLOADING
+16:27:32.818 [MQTT] telemetry sent: {"fan":0,"pump":0,"auto":true,"rssi":-43,"heap":194268,"uptime":33,"fw_version":"1.0.1","alert_level":0,"espnow_age_s":1}
+16:27:33.031 [NOW] rx seq=4326 T=24.8 H=57.4 soil=100 cls=0 ht=255
+16:27:35.030 [NOW] rx seq=4327 T=24.8 H=57.3 soil=100 cls=0 ht=255
+16:27:36.538 [OTA] state DOWNLOADING
+16:27:37.041 [NOW] rx seq=4328 T=24.8 H=57.3 soil=100 cls=0 ht=255
+16:27:37.857 [OTA] state DOWNLOADING
+16:27:37.873 [MQTT] telemetry sent: {"fan":0,"pump":0,"auto":true,"rssi":-43,"heap":194720,"uptime":39,"fw_version":"1.0.1","alert_level":0,"espnow_age_s":0}
+16:27:38.570 [OTA] state DOWNLOADING
+16:27:38.867 [STATS] up=40s heap=195856 minheap=188128 stack_free: control=2088 display=2020 actuator=2056 coreiot=4728 espnow=1724 web=4288
+16:27:39.046 [NOW] stats rx=19 lost=0 loss=0% dup=0 reboot=0 bad_ver=0 bad_src=0 bad_len=0 qfull=0 ack_err=0
+16:27:39.046 [NOW] rx seq=4329 T=24.8 H=57.3 soil=100 cls=0 ht=255
+16:27:39.556 [OTA] state DOWNLOADING
+16:27:40.570 [OTA] state DOWNLOADING
+16:27:41.054 [NOW] rx seq=4330 T=24.8 H=57.4 soil=100 cls=0 ht=255
+16:27:41.558 [OTA] state DOWNLOADING
+16:27:42.573 [OTA] state DOWNLOADING
+16:27:43.053 [MQTT] telemetry sent: {"fan":0,"pump":0,"auto":true,"rssi":-48,"heap":194720,"uptime":44,"fw_version":"1.0.1","alert_level":0,"espnow_age_s":1}
+16:27:43.068 [NOW] rx seq=4331 T=24.8 H=57.3 soil=100 cls=0 ht=255
+16:27:43.566 [OTA] state DOWNLOADING
+16:27:44.572 [OTA] state DOWNLOADING
+16:27:45.059 [NOW] rx seq=4332 T=24.8 H=57.2 soil=100 cls=0 ht=255
+16:27:45.568 [OTA] state DOWNLOADING
+16:27:46.574 [OTA] state DOWNLOADING
+16:27:47.067 [NOW] rx seq=4333 T=24.8 H=57.3 soil=100 cls=0 ht=255
+16:27:47.230 [OTA] chunk 6 timeout, retry 1
+16:27:47.581 [OTA] state DOWNLOADING
+16:27:47.889 [MQTT] telemetry sent: {"fan":0,"pump":0,"auto":true,"rssi":-46,"heap":194720,"uptime":49,"fw_version":"1.0.1","alert_level":0,"espnow_age_s":0}
+16:27:48.573 [OTA] state DOWNLOADING
+16:27:48.868 [STATS] up=50s heap=195856 minheap=188128 stack_free: control=2088 display=2020 actuator=2056 coreiot=4696 espnow=1724 web=4288
+16:27:49.065 [NOW] stats rx=24 lost=0 loss=0% dup=0 reboot=0 bad_ver=0 bad_src=0 bad_len=0 qfull=0 ack_err=0
+16:27:49.065 [NOW] rx seq=4334 T=24.8 H=57.2 soil=100 cls=0 ht=255
+16:27:49.576 [OTA] state DOWNLOADING
+16:27:50.575 [OTA] state DOWNLOADING
+16:27:51.073 [NOW] rx seq=4335 T=24.8 H=57.2 soil=100 cls=0 ht=255
+16:27:51.586 [OTA] state DOWNLOADING
+16:27:52.885 [OTA] state DOWNLOADING
+16:27:52.885 [MQTT] telemetry sent: {"fan":0,"pump":0,"auto":true,"rssi":-46,"heap":194720,"uptime":54,"fw_version":"1.0.1","alert_level":0,"espnow_age_s":1}
+16:27:53.077 [NOW] rx seq=4336 T=24.8 H=57.2 soil=100 cls=0 ht=255
+16:27:53.589 [OTA] state DOWNLOADING
+16:27:54.578 [OTA] state DOWNLOADING
+16:27:55.074 [NOW] rx seq=4337 T=24.8 H=57.2 soil=100 cls=0 ht=255
+16:27:55.586 [OTA] state DOWNLOADING
+16:27:56.977 [OTA] state DOWNLOADING
+16:27:56.977 [NOW] rx seq=4338 T=24.8 H=57.2 soil=100 cls=0 ht=255
+16:27:57.234 [OTA] chunk 6 timeout, retry 2
+16:27:57.583 [OTA] state DOWNLOADING
+16:27:57.886 [MQTT] telemetry sent: {"fan":0,"pump":0,"auto":true,"rssi":-46,"heap":193144,"uptime":59,"fw_version":"1.0.1","alert_level":0,"espnow_age_s":0}
+16:27:58.591 [OTA] state DOWNLOADING
+16:27:58.864 [STATS] up=60s heap=194280 minheap=188128 stack_free: control=2088 display=2020 actuator=2056 coreiot=4696 espnow=1724 web=4288
+16:27:58.990 [NOW] stats rx=29 lost=0 loss=0% dup=0 reboot=0 bad_ver=0 bad_src=0 bad_len=0 qfull=0 ack_err=0
+16:27:58.998 [NOW] rx seq=4339 T=24.8 H=57.1 soil=100 cls=0 ht=255
+16:28:00.999 [NOW] rx seq=4340 T=24.8 H=57.1 soil=100 cls=0 ht=255
+16:28:03.000 [NOW] rx seq=4341 T=24.8 H=57.2 soil=100 cls=0 ht=255
+16:28:04.318 [OTA] state DOWNLOADING
+16:28:04.318 [MQTT] telemetry sent: {"fan":0,"pump":0,"auto":true,"rssi":-47,"heap":194720,"uptime":65,"fw_version":"1.0.1","alert_level":0,"espnow_age_s":1}
+16:28:05.003 [NOW] rx seq=4342 T=24.8 H=57.2 soil=100 cls=0 ht=255
+16:28:05.309 [OTA] state DOWNLOADING
+16:28:06.318 [OTA] state DOWNLOADING
+16:28:07.008 [NOW] rx seq=4343 T=24.9 H=57.2 soil=100 cls=0 ht=255
+16:28:07.263 [OTA] chunk 6 timeout, retry 3
+16:28:07.310 [OTA] state DOWNLOADING
+16:28:08.319 [OTA] state DOWNLOADING
+16:28:08.863 [STATS] up=70s heap=195856 minheap=188128 stack_free: control=2088 display=2020 actuator=2056 coreiot=4696 espnow=1724 web=4288
+16:28:09.011 [NOW] stats rx=34 lost=0 loss=0% dup=0 reboot=0 bad_ver=0 bad_src=0 bad_len=0 qfull=0 ack_err=0
+16:28:09.015 [NOW] rx seq=4344 T=24.9 H=57.2 soil=100 cls=0 ht=255
+16:28:09.324 [OTA] state DOWNLOADING
+16:28:09.335 [MQTT] telemetry sent: {"fan":0,"pump":0,"auto":true,"rssi":-46,"heap":194720,"uptime":70,"fw_version":"1.0.1","alert_level":0,"espnow_age_s":0}
+16:28:10.316 [OTA] state DOWNLOADING
+16:28:11.017 [NOW] rx seq=4345 T=24.8 H=57.2 soil=100 cls=0 ht=255
+16:28:13.021 [NOW] rx seq=4346 T=24.9 H=57.1 soil=100 cls=0 ht=255
+16:28:17.029 [NOW] rx seq=4347 T=24.8 H=57.1 soil=100 cls=0 ht=255
+16:28:17.033 [NOW] rx seq=4348 T=24.9 H=57.1 soil=100 cls=0 ht=255
+16:28:18.867 [STATS] up=80s heap=194076 minheap=188128 stack_free: control=2088 display=2020 actuator=2056 coreiot=4696 espnow=1724 web=4288
+16:28:19.031 [NOW] stats rx=39 lost=0 loss=0% dup=0 reboot=0 bad_ver=0 bad_src=0 bad_len=0 qfull=0 ack_err=0
+16:28:19.034 [NOW] rx seq=4349 T=24.9 H=57.1 soil=100 cls=0 ht=255
+16:28:21.038 [NOW] rx seq=4350 T=24.9 H=57.1 soil=100 cls=0 ht=255
+16:28:21.274 [OTA] state DOWNLOADING
+16:28:21.278 [MQTT] telemetry sent: {"fan":0,"pump":0,"auto":true,"rssi":-46,"heap":190700,"uptime":82,"fw_version":"1.0.1","alert_level":0,"espnow_age_s":0}
+16:28:21.322 [OTA] abort: chunk timeout (received 24576/1068400)
+16:28:21.370 [OTA] state FAILED err=chunk timeout
+16:28:22.225 Guru Meditation Error: Core  0 panic'ed (StoreProhibited). Exception was unhandled.
+16:28:22.225 
+16:28:22.225 Core  0 register dump:
+16:28:22.241 PC      : 0x40379cc2  PS      : 0x00060933  A0      : 0x80379e38  A1      : 0x3fcbc620
+16:28:22.241 A2      : 0x3fcc5b18  A3      : 0x00000020  A4      : 0x80000020  A5      : 0x80000000
+16:28:22.241 A6      : 0x00000005  A7      : 0x00000000  A8      : 0xe83fcc29  A9      : 0x3fc9fcfc
+16:28:22.257 A10     : 0x00000000  A11     : 0x3fcc51d0  A12     : 0x783fcc51  A13     : 0x00060923
+16:28:22.257 A14     : 0x00000000  A15     : 0x0000cdcd  SAR     : 0x0000000f  EXCCAUSE: 0x0000001d
+16:28:22.257 EXCVADDR: 0xe83fcc45  LBEG    : 0x40056f5c  LEND    : 0x40056f72  LCOUNT  : 0xffffffff
+16:28:22.257 
+16:28:22.257 
+16:28:22.273 Backtrace: 0x40379cbf:0x3fcbc620 0x40379e35:0x3fcbc640 0x40379efd:0x3fcbc660 0x403791ed:0x3fcbc680 0x420b9652:0x3fcbc6a0 0x420b9ebd:0x3fcbc6c0 0x420ba391:0x3fcbc6e0 0x420b65a1:0x3fcbc720 0x4037eb86:0x3fcbc750
+16:28:22.273 
+16:28:22.273 
+16:28:22.273 
+16:28:22.273 
+16:28:22.273 ELF file SHA256: 5f1ae1be9
+16:28:22.273 
+16:28:22.273 Rebooting...
+16:28:22.273 ESP-ROM:esp32s3-20210327
+16:28:22.273 Build:Mar 27 2021
+16:28:22.273 rst:0xc (RTC_SW_CPU_RST),boot:0x2a (SPI_FAST_FLASH_BOOT)
+16:28:22.273 Saved PC:0x40376f29
+16:28:22.289 SPIWP:0xee
+16:28:22.289 mode:DIO, clock div:1
+16:28:22.289 load:0x3fce2820,len:0x1188
+16:28:22.289 load:0x403c8700,len:0x4
+16:28:22.289 load:0x403c8704,len:0xbf0
+16:28:22.289 load:0x403cb700,len:0x30e4
+16:28:22.289 entry 0x403c88ac
+16:28:22.474 [CFG] using secrets.h (ssid='***' host=app.coreiot.io:1883)
+16:28:22.474 [MAIN] greenhouse-node2 v1.0.1 boot
+16:28:22.474 [ACT] fan=OFF pump=OFF (auto)
+16:28:22.522 [WIFI] connecting to '<ssid>' (attempt 1)
+16:28:22.570 [NOW] ready, self=80:B5:4E:DF:FD:AC ch=1
+16:28:22.570 [WEB] server on port 80
+16:28:24.070 [WIFI] connected ip=192.168.0.23 rssi=-45 ch=9
+16:28:24.070 [MQTT] connecting app.coreiot.io:1883 token=<hidden>
+16:28:24.246 [MQTT] connected, subscribe RPC ok
+16:28:24.264 [MQTT] telemetry sent: {"fan":0,"pump":0,"auto":true,"rssi":-45,"heap":200112,"uptime":1,"fw_version":"1.0.1","alert_level":0,"espnow_age_s":999}
+16:28:25.039 [NOW] rx seq=4352 T=24.9 H=57.0 soil=100 cls=0 ht=255
+16:28:25.477 [CTRL] data fresh
+16:28:26.611 [OTA] state FAILED err=too many attempts
+16:28:27.035 [NOW] rx seq=4353 T=24.9 H=57.1 soil=100 cls=0 ht=255
+16:28:29.036 [NOW] rx seq=4354 T=24.9 H=57.0 soil=100 cls=0 ht=255
+16:28:29.271 [MQTT] telemetry sent: {"fan":0,"pump":0,"auto":true,"rssi":-44,"heap":202668,"uptime":6,"fw_version":"1.0.1","alert_level":0,"espnow_age_s":0}
+16:28:31.040 [NOW] rx seq=4355 T=24.9 H=57.0 soil=100 cls=0 ht=255
+16:28:32.468 [STATS] up=10s heap=203144 minheap=194884 stack_free: control=2088 display=2020 actuator=2056 coreiot=4728 espnow=1724 web=4288
+16:28:33.054 [NOW] stats rx=4 lost=0 loss=0% dup=0 reboot=0 bad_ver=0 bad_src=0 bad_len=0 qfull=0 ack_err=0
+16:28:33.056 [NOW] rx seq=4356 T=24.9 H=57.0 soil=100 cls=0 ht=255
+16:28:34.323 [MQTT] telemetry sent: {"fan":0,"pump":0,"auto":true,"rssi":-42,"heap":201996,"uptime":11,"fw_version":"1.0.1","alert_level":0,"espnow_age_s":1}
+16:28:35.043 [NOW] rx seq=4357 T=24.9 H=57.0 soil=100 cls=0 ht=255
+16:28:37.052 [NOW] rx seq=4358 T=24.9 H=56.9 soil=100 cls=0 ht=255
+16:28:39.072 [NOW] rx seq=4359 T=24.9 H=57.0 soil=100 cls=0 ht=255
+16:28:39.328 [MQTT] telemetry sent: {"fan":0,"pump":0,"auto":true,"rssi":-43,"heap":201996,"uptime":16,"fw_version":"1.0.1","alert_level":0,"espnow_age_s":0}
+16:28:41.073 [NOW] rx seq=4360 T=24.9 H=56.9 soil=100 cls=0 ht=255
+16:28:42.489 [STATS] up=20s heap=203144 minheap=194884 stack_free: control=2088 display=2020 actuator=2056 coreiot=4728 espnow=1724 web=4288
+16:28:43.069 [NOW] stats rx=9 lost=0 loss=0% dup=0 reboot=0 bad_ver=0 bad_src=0 bad_len=0 qfull=0 ack_err=0
+16:28:43.069 [NOW] rx seq=4361 T=24.9 H=56.9 soil=100 cls=0 ht=255
+16:28:44.324 [MQTT] telemetry sent: {"fan":0,"pump":0,"auto":true,"rssi":-41,"heap":201996,"uptime":21,"fw_version":"1.0.1","alert_level":0,"espnow_age_s":1}
+16:28:45.080 [NOW] rx seq=4362 T=24.9 H=57.2 soil=100 cls=0 ht=255
+16:28:47.076 [NOW] rx seq=4363 T=24.9 H=58.3 soil=100 cls=0 ht=255
+16:28:49.085 [NOW] rx seq=4364 T=25.0 H=59.9 soil=100 cls=0 ht=255
+16:28:49.329 [MQTT] telemetry sent: {"fan":0,"pump":0,"auto":true,"rssi":-42,"heap":201996,"uptime":26,"fw_version":"1.0.1","alert_level":0,"espnow_age_s":0}
+16:28:51.087 [NOW] rx seq=4365 T=24.9 H=59.9 soil=100 cls=0 ht=255
+16:28:52.481 [STATS] up=30s heap=203144 minheap=194884 stack_free: control=2088 display=2020 actuator=2056 coreiot=4728 espnow=1724 web=4288
+16:28:52.577 [NOW] stats rx=14 lost=0 loss=0% dup=0 reboot=0 bad_ver=0 bad_src=0 bad_len=0 qfull=0 ack_err=0
+16:28:54.315 [NOW] rx seq=4366 T=24.9 H=59.9 soil=100 cls=0 ht=255
+16:28:54.334 [MQTT] telemetry sent: {"fan":0,"pump":0,"auto":true,"rssi":-44,"heap":201996,"uptime":31,"fw_version":"1.0.1","alert_level":0,"espnow_age_s":1}
+16:28:54.997 [NOW] rx seq=4367 T=24.9 H=59.6 soil=100 cls=0 ht=255
+16:28:57.011 [NOW] rx seq=4368 T=24.9 H=59.3 soil=100 cls=0 ht=255
+16:28:59.324 [NOW] rx seq=4369 T=25.0 H=58.9 soil=100 cls=0 ht=255
+16:28:59.324 [MQTT] telemetry sent: {"fan":0,"pump":0,"auto":true,"rssi":-44,"heap":201996,"uptime":36,"fw_version":"1.0.1","alert_level":0,"espnow_age_s":0}
+16:29:01.032 [NOW] rx seq=4370 T=25.0 H=58.3 soil=100 cls=0 ht=255
+16:29:02.477 [STATS] up=40s heap=203144 minheap=194884 stack_free: control=2088 display=2020 actuator=2056 coreiot=4728 espnow=1724 web=4288
+16:29:03.033 [NOW] stats rx=19 lost=0 loss=0% dup=0 reboot=0 bad_ver=0 bad_src=0 bad_len=0 qfull=0 ack_err=0
+16:29:03.037 [NOW] rx seq=4371 T=25.0 H=58.1 soil=100 cls=0 ht=255
+16:29:04.334 [MQTT] telemetry sent: {"fan":0,"pump":0,"auto":true,"rssi":-43,"heap":201996,"uptime":41,"fw_version":"1.0.1","alert_level":0,"espnow_age_s":1}
+16:29:05.037 [NOW] rx seq=4372 T=25.0 H=57.8 soil=100 cls=0 ht=255
+16:29:07.045 [NOW] rx seq=4373 T=25.0 H=57.6 soil=100 cls=0 ht=255
+16:29:09.321 [NOW] rx seq=4374 T=25.0 H=57.5 soil=100 cls=0 ht=255
+16:29:09.321 [MQTT] telemetry sent: {"fan":0,"pump":0,"auto":true,"rssi":-42,"heap":201996,"uptime":46,"fw_version":"1.0.1","alert_level":0,"espnow_age_s":0}
+16:29:11.036 [NOW] rx seq=4375 T=25.0 H=57.4 soil=100 cls=0 ht=255
+16:29:12.491 [STATS] up=50s heap=203144 minheap=194884 stack_free: control=2088 display=2020 actuator=2056 coreiot=4728 espnow=1724 web=4288
+16:29:13.052 [NOW] stats rx=24 lost=0 loss=0% dup=0 reboot=0 bad_ver=0 bad_src=0 bad_len=0 qfull=0 ack_err=0
+16:29:13.052 [NOW] rx seq=4376 T=25.0 H=57.3 soil=100 cls=0 ht=255
+16:29:14.338 [MQTT] telemetry sent: {"fan":0,"pump":0,"auto":true,"rssi":-41,"heap":201996,"uptime":51,"fw_version":"1.0.1","alert_level":0,"espnow_age_s":1}
+16:29:15.047 [NOW] rx seq=4377 T=25.0 H=57.2 soil=100 cls=0 ht=255
+16:29:17.064 [NOW] rx seq=4378 T=25.0 H=57.1 soil=100 cls=0 ht=255
+16:29:19.064 [NOW] rx seq=4379 T=25.0 H=57.0 soil=100 cls=0 ht=255
+16:29:19.390 [MQTT] telemetry sent: {"fan":0,"pump":0,"auto":true,"rssi":-42,"heap":201996,"uptime":56,"fw_version":"1.0.1","alert_level":0,"espnow_age_s":0}
+16:29:21.073 [NOW] rx seq=4380 T=25.0 H=57.0 soil=100 cls=0 ht=255
+16:29:22.483 [STATS] up=60s heap=203144 minheap=194884 stack_free: control=2088 display=2020 actuator=2056 coreiot=4728 espnow=1724 web=4288
+16:29:23.076 [NOW] stats rx=29 lost=0 loss=0% dup=0 reboot=0 bad_ver=0 bad_src=0 bad_len=0 qfull=0 ack_err=0
+16:29:23.082 [NOW] rx seq=4381 T=25.0 H=56.9 soil=100 cls=0 ht=255
+16:29:24.384 [MQTT] telemetry sent: {"fan":0,"pump":0,"auto":true,"rssi":-42,"heap":201996,"uptime":61,"fw_version":"1.0.1","alert_level":0,"espnow_age_s":1}
+16:29:25.081 [NOW] rx seq=4382 T=25.0 H=56.9 soil=100 cls=0 ht=255
+16:29:27.084 [NOW] rx seq=4383 T=25.0 H=56.8 soil=100 cls=0 ht=255
+16:29:29.085 [NOW] rx seq=4384 T=25.0 H=56.8 soil=100 cls=0 ht=255
+16:29:29.385 [MQTT] telemetry sent: {"fan":0,"pump":0,"auto":true,"rssi":-42,"heap":201996,"uptime":66,"fw_version":"1.0.1","alert_level":0,"espnow_age_s":0}
+16:29:30.985 [NOW] rx seq=4385 T=25.0 H=56.8 soil=100 cls=0 ht=255
+16:29:32.992 [STATS] up=70s heap=202928 minheap=194656 stack_free: control=2088 display=2020 actuator=2056 coreiot=4728 espnow=1724 web=4288
+16:29:32.992 [NOW] stats rx=34 lost=0 loss=0% dup=0 reboot=0 bad_ver=0 bad_src=0 bad_len=0 qfull=0 ack_err=0
+16:29:32.992 [NOW] rx seq=4386 T=25.0 H=56.7 soil=100 cls=0 ht=255
+16:29:34.400 [MQTT] telemetry sent: {"fan":0,"pump":0,"auto":true,"rssi":-41,"heap":201772,"uptime":71,"fw_version":"1.0.1","alert_level":0,"espnow_age_s":1}
+16:29:35.005 [NOW] rx seq=4387 T=25.0 H=56.8 soil=100 cls=0 ht=255
+16:29:37.007 [NOW] rx seq=4388 T=25.0 H=56.7 soil=100 cls=0 ht=255
+16:29:38.999 [NOW] rx seq=4389 T=25.0 H=56.7 soil=100 cls=0 ht=255
+16:29:39.400 [MQTT] telemetry sent: {"fan":0,"pump":0,"auto":true,"rssi":-43,"heap":201772,"uptime":76,"fw_version":"1.0.1","alert_level":0,"espnow_age_s":0}
+16:29:41.021 [NOW] rx seq=4390 T=25.0 H=56.7 soil=100 cls=0 ht=255
+16:29:43.027 [STATS] up=80s heap=202928 minheap=194656 stack_free: control=2088 display=2020 actuator=2056 coreiot=4728 espnow=1724 web=4288
+16:29:43.027 [NOW] stats rx=39 lost=0 loss=0% dup=0 reboot=0 bad_ver=0 bad_src=0 bad_len=0 qfull=0 ack_err=0
+16:29:43.027 [NOW] rx seq=4391 T=25.1 H=56.7 soil=100 cls=0 ht=255
+16:29:44.389 [MQTT] telemetry sent: {"fan":0,"pump":0,"auto":true,"rssi":-42,"heap":201772,"uptime":81,"fw_version":"1.0.1","alert_level":0,"espnow_age_s":1}
+16:29:45.016 [NOW] rx seq=4392 T=25.1 H=56.6 soil=100 cls=0 ht=255
+16:29:47.024 [NOW] rx seq=4393 T=25.1 H=56.5 soil=100 cls=0 ht=255
+16:29:49.036 [NOW] rx seq=4394 T=25.1 H=56.5 soil=100 cls=0 ht=255
+16:29:49.399 [MQTT] telemetry sent: {"fan":0,"pump":0,"auto":true,"rssi":-42,"heap":201772,"uptime":86,"fw_version":"1.0.1","alert_level":0,"espnow_age_s":0}
+16:29:51.028 [NOW] rx seq=4395 T=25.1 H=56.5 soil=100 cls=0 ht=255
+16:29:53.035 [STATS] up=90s heap=202928 minheap=194656 stack_free: control=2088 display=2020 actuator=2056 coreiot=4728 espnow=1724 web=4288
+16:29:53.035 [NOW] stats rx=44 lost=0 loss=0% dup=0 reboot=0 bad_ver=0 bad_src=0 bad_len=0 qfull=0 ack_err=0
+16:29:53.035 [NOW] rx seq=4396 T=25.1 H=56.5 soil=100 cls=0 ht=255
+16:29:54.400 [MQTT] telemetry sent: {"fan":0,"pump":0,"auto":true,"rssi":-43,"heap":201772,"uptime":91,"fw_version":"1.0.1","alert_level":0,"espnow_age_s":1}
+16:29:55.055 [NOW] rx seq=4397 T=25.1 H=56.5 soil=100 cls=0 ht=255
+16:29:57.053 [NOW] rx seq=4398 T=25.1 H=56.5 soil=100 cls=0 ht=255
+16:29:59.050 [NOW] rx seq=4399 T=25.1 H=56.5 soil=100 cls=0 ht=255
+16:29:59.402 [MQTT] telemetry sent: {"fan":0,"pump":0,"auto":true,"rssi":-42,"heap":201772,"uptime":96,"fw_version":"1.0.1","alert_level":0,"espnow_age_s":0}
+16:30:01.058 [NOW] rx seq=4400 T=25.1 H=56.5 soil=100 cls=0 ht=255
+16:30:02.489 [STATS] up=100s heap=202928 minheap=194656 stack_free: control=2088 display=2020 actuator=2056 coreiot=4728 espnow=1724 web=4288
+16:30:03.056 [NOW] stats rx=49 lost=0 loss=0% dup=0 reboot=0 bad_ver=0 bad_src=0 bad_len=0 qfull=0 ack_err=0
+16:30:03.072 [NOW] rx seq=4401 T=25.1 H=56.5 soil=100 cls=0 ht=255
+16:30:04.412 [MQTT] telemetry sent: {"fan":0,"pump":0,"auto":true,"rssi":-43,"heap":201772,"uptime":101,"fw_version":"1.0.1","alert_level":0,"espnow_age_s":1}
+16:30:07.067 [NOW] rx seq=4402 T=25.1 H=56.4 soil=100 cls=0 ht=255
+16:30:07.083 [NOW] rx seq=4403 T=25.1 H=56.4 soil=100 cls=0 ht=255
+16:30:09.084 [NOW] rx seq=4404 T=25.1 H=56.4 soil=100 cls=0 ht=255
+16:30:09.408 [MQTT] telemetry sent: {"fan":0,"pump":0,"auto":true,"rssi":-42,"heap":201772,"uptime":106,"fw_version":"1.0.1","alert_level":0,"espnow_age_s":0}
+16:30:11.076 [NOW] rx seq=4405 T=25.1 H=56.4 soil=100 cls=0 ht=255
+16:30:12.492 [STATS] up=110s heap=202928 minheap=194656 stack_free: control=2088 display=2020 actuator=2056 coreiot=4728 espnow=1724 web=4288
+16:30:12.588 [NOW] stats rx=54 lost=0 loss=0% dup=0 reboot=0 bad_ver=0 bad_src=0 bad_len=0 qfull=0 ack_err=0
+16:30:13.082 [NOW] rx seq=4406 T=25.1 H=56.4 soil=100 cls=0 ht=255
+16:30:14.411 [MQTT] telemetry sent: {"fan":0,"pump":0,"auto":true,"rssi":-42,"heap":201772,"uptime":111,"fw_version":"1.0.1","alert_level":0,"espnow_age_s":1}
+16:30:14.985 [NOW] rx seq=4407 T=25.1 H=56.4 soil=100 cls=0 ht=255
+16:30:16.986 [NOW] rx seq=4408 T=25.1 H=56.3 soil=100 cls=0 ht=255
+16:30:18.991 [NOW] rx seq=4409 T=25.1 H=56.3 soil=100 cls=0 ht=255
+16:30:19.404 [MQTT] telemetry sent: {"fan":0,"pump":0,"auto":true,"rssi":-42,"heap":201772,"uptime":116,"fw_version":"1.0.1","alert_level":0,"espnow_age_s":0}
+16:30:21.007 [NOW] rx seq=4410 T=25.1 H=56.3 soil=100 cls=0 ht=255
+16:30:22.482 [STATS] up=120s heap=202928 minheap=194656 stack_free: control=2088 display=2020 actuator=2056 coreiot=4728 espnow=1724 web=4288
+16:30:23.010 [NOW] stats rx=59 lost=0 loss=0% dup=0 reboot=0 bad_ver=0 bad_src=0 bad_len=0 qfull=0 ack_err=0
+16:30:23.011 [NOW] rx seq=4411 T=25.1 H=56.3 soil=100 cls=0 ht=255
+16:30:25.013 [MQTT] telemetry sent: {"fan":0,"pump":0,"auto":true,"rssi":-42,"heap":201804,"uptime":121,"fw_version":"1.0.1","alert_level":0,"espnow_age_s":1}
+16:30:25.013 [NOW] rx seq=4412 T=25.1 H=56.2 soil=100 cls=0 ht=255
+16:30:27.015 [NOW] rx seq=4413 T=25.1 H=56.2 soil=100 cls=0 ht=255
+16:30:29.018 [NOW] rx seq=4414 T=25.1 H=56.2 soil=100 cls=0 ht=255
+16:30:29.417 [MQTT] telemetry sent: {"fan":0,"pump":0,"auto":true,"rssi":-41,"heap":201804,"uptime":126,"fw_version":"1.0.1","alert_level":0,"espnow_age_s":0}
+16:30:31.021 [NOW] rx seq=4415 T=25.1 H=56.2 soil=100 cls=0 ht=255
+16:30:32.485 [STATS] up=130s heap=202960 minheap=192216 stack_free: control=2088 display=2020 actuator=2056 coreiot=4728 espnow=1724 web=4288
+16:30:33.023 [NOW] stats rx=64 lost=0 loss=0% dup=0 reboot=0 bad_ver=0 bad_src=0 bad_len=0 qfull=0 ack_err=0
+16:30:33.023 [NOW] rx seq=4416 T=25.1 H=56.2 soil=100 cls=0 ht=255
+16:30:34.414 [MQTT] telemetry sent: {"fan":0,"pump":0,"auto":true,"rssi":-41,"heap":201804,"uptime":131,"fw_version":"1.0.1","alert_level":0,"espnow_age_s":1}
+16:30:35.040 [NOW] rx seq=4417 T=25.1 H=56.2 soil=100 cls=0 ht=255
+16:30:37.028 [NOW] rx seq=4418 T=25.1 H=56.2 soil=100 cls=0 ht=255
+16:30:39.046 [NOW] rx seq=4419 T=25.1 H=56.1 soil=100 cls=0 ht=255
+16:30:39.427 [MQTT] telemetry sent: {"fan":0,"pump":0,"auto":true,"rssi":-40,"heap":201804,"uptime":136,"fw_version":"1.0.1","alert_level":0,"espnow_age_s":0}
+16:30:41.047 [NOW] rx seq=4420 T=25.1 H=56.1 soil=100 cls=0 ht=255
+16:30:42.488 [STATS] up=140s heap=202960 minheap=192216 stack_free: control=2088 display=2020 actuator=2056 coreiot=4728 espnow=1724 web=4288
+16:30:43.051 [NOW] stats rx=69 lost=0 loss=0% dup=0 reboot=0 bad_ver=0 bad_src=0 bad_len=0 qfull=0 ack_err=0
+16:30:43.057 [NOW] rx seq=4421 T=25.1 H=56.1 soil=100 cls=0 ht=255
+16:30:44.419 [MQTT] telemetry sent: {"fan":0,"pump":0,"auto":true,"rssi":-41,"heap":201804,"uptime":141,"fw_version":"1.0.1","alert_level":0,"espnow_age_s":1}
+16:30:45.056 [NOW] rx seq=4422 T=25.1 H=56.1 soil=100 cls=0 ht=255
+16:30:47.059 [NOW] rx seq=4423 T=25.1 H=56.1 soil=100 cls=0 ht=255
+16:30:49.061 [NOW] rx seq=4424 T=25.1 H=56.1 soil=100 cls=0 ht=255
+16:30:49.413 [MQTT] telemetry sent: {"fan":0,"pump":0,"auto":true,"rssi":-42,"heap":201804,"uptime":146,"fw_version":"1.0.1","alert_level":0,"espnow_age_s":0}
+16:30:51.061 [NOW] rx seq=4425 T=25.1 H=56.1 soil=100 cls=0 ht=255
+16:30:52.489 [STATS] up=150s heap=202960 minheap=192216 stack_free: control=2088 display=2020 actuator=2056 coreiot=4728 espnow=1724 web=4288
+16:30:53.075 [NOW] stats rx=74 lost=0 loss=0% dup=0 reboot=0 bad_ver=0 bad_src=0 bad_len=0 qfull=0 ack_err=0
+16:30:53.079 [NOW] rx seq=4426 T=25.1 H=56.1 soil=100 cls=0 ht=255
+16:30:54.935 [MQTT] telemetry sent: {"fan":0,"pump":0,"auto":true,"rssi":-42,"heap":201804,"upt
+16:30:55.081 ime":151,"fw_version":"1.0.1","alert_level":0,"espnow_age_s":1}
+16:30:55.085 [NOW] rx seq=4427 T=25.1 H=56.1 soil=100 cls=0 ht=255
+16:30:57.073 [NOW] rx seq=4428 T=25.1 H=56.0 soil=100 cls=0 ht=255
+16:30:59.074 [NOW] rx seq=4429 T=25.1 H=56.0 soil=100 cls=0 ht=255
+16:31:01.082 [MQTT] telemetry sent: {"fan":0,"pump":0,"auto":true,"rssi":-42,"heap":201804,"uptime":156,"fw_version":"1.0.1","alert_level":0,"espnow_age_s":0}
+16:31:01.097 [NOW] rx seq=4430 T=25.1 H=56.1 soil=100 cls=0 ht=255
+16:31:02.490 [STATS] up=160s heap=202960 minheap=192216 stack_free: control=2088 display=2020 actuator=2056 coreiot=4728 espnow=1724 web=4288
+16:31:02.593 [NOW] stats rx=79 lost=0 loss=0% dup=0 reboot=0 bad_ver=0 bad_src=0 bad_len=0 qfull=0 ack_err=0
+16:31:02.990 [NOW] rx seq=4431 T=25.1 H=56.1 soil=100 cls=0 ht=255
+16:31:04.430 [MQTT] telemetry sent: {"fan":0,"pump":0,"auto":true,"rssi":-41,"heap":201804,"uptime":161,"fw_version":"1.0.1","alert_level":0,"espnow_age_s":1}
+16:31:04.988 [NOW] rx seq=4432 T=25.2 H=56.1 soil=100 cls=0 ht=255
+16:31:06.994 [NOW] rx seq=4433 T=25.2 H=56.1 soil=100 cls=0 ht=255
+16:31:08.999 [NOW] rx seq=4434 T=25.2 H=56.0 soil=100 cls=0 ht=255
+16:31:09.431 [MQTT] telemetry sent: {"fan":0,"pump":0,"auto":true,"rssi":-43,"heap":201804,"uptime":166,"fw_version":"1.0.1","alert_level":0,"espnow_age_s":0}
+16:31:11.001 [NOW] rx seq=4435 T=25.2 H=56.0 soil=100 cls=0 ht=255
+16:31:12.495 [STATS] up=170s heap=202960 minheap=192216 stack_free: control=2088 display=2020 actuator=2056 coreiot=4728 espnow=1724 web=4288
+16:31:12.998 [NOW] stats rx=84 lost=0 loss=0% dup=0 reboot=0 bad_ver=0 bad_src=0 bad_len=0 qfull=0 ack_err=0
+16:31:13.013 [NOW] rx seq=4436 T=25.2 H=56.0 soil=100 cls=0 ht=255
+16:31:14.425 [MQTT] telemetry sent: {"fan":0,"pump":0,"auto":true,"rssi":-42,"heap":201804,"uptime":171,"fw_version":"1.0.1","alert_level":0,"espnow_age_s":1}
+16:31:15.002 [NOW] rx seq=4437 T=25.2 H=56.0 soil=100 cls=0 ht=255
+16:31:17.023 [NOW] rx seq=4438 T=25.2 H=56.0 soil=100 cls=0 ht=255
+16:31:19.027 [NOW] rx seq=4439 T=25.2 H=56.0 soil=100 cls=0 ht=255
+16:31:21.030 [MQTT] telemetry sent: {"fan":0,"pump":0,"auto":true,"rssi":-43,"heap":201804,"uptime":176,"fw_version":"1.0.1","alert_level":0,"espnow_age_s":0}
+16:31:21.030 [NOW] rx seq=4440 T=25.2 H=56.0 soil=100 cls=0 ht=255
+16:31:23.036 [STATS] up=180s heap=202960 minheap=192216 stack_free: control=2088 display=2020 actuator=2056 coreiot=4728 espnow=1724 web=4288
+16:31:23.042 [NOW] stats rx=89 lost=0 loss=0% dup=0 reboot=0 bad_ver=0 bad_src=0 bad_len=0 qfull=0 ack_err=0
+16:31:23.046 [NOW] rx seq=4441 T=25.2 H=56.0 soil=100 cls=0 ht=255
+16:31:24.441 [MQTT] telemetry sent: {"fan":0,"pump":0,"auto":true,"rssi":-42,"heap":201804,"uptime":181,"fw_version":"1.0.1","alert_level":0,"espnow_age_s":1}
+16:31:25.032 [NOW] rx seq=4442 T=25.2 H=56.0 soil=100 cls=0 ht=255
+16:31:27.030 [NOW] rx seq=4443 T=25.2 H=55.9 soil=100 cls=0 ht=255
+16:31:29.043 [NOW] rx seq=4444 T=25.2 H=56.0 soil=100 cls=0 ht=255
+16:31:29.441 [MQTT] telemetry sent: {"fan":0,"pump":0,"auto":true,"rssi":-42,"heap":201804,"uptime":187,"fw_version":"1.0.1","alert_level":0,"espnow_age_s":0}
+16:31:31.050 [NOW] rx seq=4445 T=25.2 H=56.0 soil=100 cls=0 ht=255
+16:31:32.490 [STATS] up=190s heap=202960 minheap=192216 stack_free: control=2088 display=2020 actuator=2056 coreiot=4728 espnow=1724 web=4288
+16:31:33.055 [NOW] stats rx=94 lost=0 loss=0% dup=0 reboot=0 bad_ver=0 bad_src=0 bad_len=0 qfull=0 ack_err=0
+16:31:33.055 [NOW] rx seq=4446 T=25.2 H=56.0 soil=100 cls=0 ht=255
+16:31:34.446 [MQTT] telemetry sent: {"fan":0,"pump":0,"auto":true,"rssi":-42,"heap":201804,"uptime":192,"fw_version":"1.0.1","alert_level":0,"espnow_age_s":1}
+16:31:35.051 [NOW] rx seq=4447 T=25.2 H=55.9 soil=100 cls=0 ht=255
+16:31:37.061 [NOW] rx seq=4448 T=25.2 H=56.0 soil=100 cls=0 ht=255
+16:31:39.053 [NOW] rx seq=4449 T=25.2 H=55.9 soil=100 cls=0 ht=255
+16:31:39.441 [MQTT] telemetry sent: {"fan":0,"pump":0,"auto":true,"rssi":-43,"heap":201804,"uptime":197,"fw_version":"1.0.1","alert_level":0,"espnow_age_s":0}
+16:31:41.063 [NOW] rx seq=4450 T=25.2 H=55.9 soil=100 cls=0 ht=255
+16:31:42.484 [STATS] up=200s heap=202960 minheap=192216 stack_free: control=2088 display=2020 actuator=2056 coreiot=4728 espnow=1724 web=4288
+16:31:43.075 [NOW] stats rx=99 lost=0 loss=0% dup=0 reboot=0 bad_ver=0 bad_src=0 bad_len=0 qfull=0 ack_err=0
+16:31:43.075 [NOW] rx seq=4451 T=25.2 H=55.9 soil=100 cls=0 ht=255
+16:31:44.455 [MQTT] telemetry sent: {"fan":0,"pump":0,"auto":true,"rssi":-42,"heap":201804,"uptime":202,"fw_version":"1.0.1","alert_level":0,"espnow_age_s":1}
+16:31:45.066 [NOW] rx seq=4452 T=25.2 H=55.9 soil=100 cls=0 ht=255
+16:31:47.071 [NOW] rx seq=4453 T=25.2 H=55.8 soil=100 cls=0 ht=255
+16:31:49.070 [NOW] rx seq=4454 T=25.2 H=55.8 soil=100 cls=0 ht=255
+16:31:49.453 [MQTT] telemetry sent: {"fan":0,"pump":0,"auto":true,"rssi":-44,"heap":201804,"uptime":207,"fw_version":"1.0.1","alert_level":0,"espnow_age_s":0}
+16:31:51.082 [NOW] rx seq=4455 T=25.2 H=55.8 soil=100 cls=0 ht=255
+16:31:52.482 [STATS] up=210s heap=202960 minheap=192216 stack_free: control=2088 display=2020 actuator=2056 coreiot=4728 espnow=1724 web=4288
+16:31:52.578 [NOW] stats rx=104 lost=0 loss=0% dup=0 reboot=0 bad_ver=0 bad_src=0 bad_len=0 qfull=0 ack_err=0
+16:31:52.987 [NOW] rx seq=4456 T=25.2 H=55.8 soil=100 cls=0 ht=255
+16:31:54.441 [MQTT] telemetry sent: {"fan":0,"pump":0,"auto":true,"rssi":-44,"heap":201804,"uptime":212,"fw_version":"1.0.1","alert_level":0,"espnow_age_s":1}
+16:31:54.992 [NOW] rx seq=4457 T=25.2 H=55.8 soil=100 cls=0 ht=255
+16:31:57.001 [NOW] rx seq=4458 T=25.2 H=55.7 soil=100 cls=0 ht=255
+16:31:58.998 [NOW] rx seq=4459 T=25.3 H=55.7 soil=100 cls=0 ht=255
+16:31:59.448 [MQTT] telemetry sent: {"fan":0,"pump":0,"auto":true,"rssi":-46,"heap":201804,"uptime":217,"fw_version":"1.0.1","alert_level":0,"espnow_age_s":0}
+16:32:01.002 [NOW] rx seq=4460 T=25.2 H=55.7 soil=100 cls=0 ht=255
+16:32:02.496 [STATS] up=220s heap=202960 minheap=192216 stack_free: control=2088 display=2020 actuator=2056 coreiot=4728 espnow=1724 web=4288
+16:32:03.015 [NOW] stats rx=109 lost=0 loss=0% dup=0 reboot=0 bad_ver=0 bad_src=0 bad_len=0 qfull=0 ack_err=0
+16:32:03.018 [NOW] rx seq=4461 T=25.3 H=55.8 soil=100 cls=0 ht=255
+16:32:04.463 [MQTT] telemetry sent: {"fan":0,"pump":0,"auto":true,"rssi":-44,"heap":201804,"uptime":222,"fw_version":"1.0.1","alert_level":0,"espnow_age_s":1}
+16:32:05.018 [NOW] rx seq=4462 T=25.2 H=55.8 soil=100 cls=0 ht=255
+16:32:07.018 [NOW] rx seq=4463 T=25.2 H=55.8 soil=100 cls=0 ht=255
+16:32:09.024 [NOW] rx seq=4464 T=25.3 H=55.8 soil=100 cls=0 ht=255
+16:32:09.465 [MQTT] telemetry sent: {"fan":0,"pump":0,"auto":true,"rssi":-44,"heap":201804,"uptime":227,"fw_version":"1.0.1","alert_level":0,"espnow_age_s":0}
+16:32:11.013 [NOW] rx seq=4465 T=25.3 H=55.7 soil=100 cls=0 ht=255
+16:32:12.494 [STATS] up=230s heap=202960 minheap=192216 stack_free: control=2088 display=2020 actuator=2056 coreiot=4728 espnow=1724 web=4288
+16:32:13.018 [NOW] stats rx=114 lost=0 loss=0% dup=0 reboot=0 bad_ver=0 bad_src=0 bad_len=0 qfull=0 ack_err=0
+16:32:13.035 [NOW] rx seq=4466 T=25.3 H=55.8 soil=100 cls=0 ht=255
+16:32:14.518 [MQTT] telemetry sent: {"fan":0,"pump":0,"auto":true,"rssi":-42,"heap":201804,"uptime":232,"fw_version":"1.0.1","alert_level":0,"espnow_age_s":1}
+16:32:15.041 [NOW] rx seq=4467 T=25.3 H=55.8 soil=100 cls=0 ht=255
+16:32:17.033 [NOW] rx seq=4468 T=25.2 H=55.7 soil=100 cls=0 ht=255
+16:32:19.046 [NOW] rx seq=4469 T=25.2 H=55.7 soil=100 cls=0 ht=255
+16:32:19.566 [MQTT] telemetry sent: {"fan":0,"pump":0,"auto":true,"rssi":-42,"heap":201804,"uptime":237,"fw_version":"1.0.1","alert_level":0,"espnow_age_s":0}
+16:32:21.045 [NOW] rx seq=4470 T=25.3 H=55.8 soil=100 cls=0 ht=255
+16:32:22.488 [STATS] up=240s heap=202960 minheap=192216 stack_free: control=2088 display=2020 actuator=2056 coreiot=4728 espnow=1724 web=4288
+16:32:23.049 [NOW] stats rx=119 lost=0 loss=0% dup=0 reboot=0 bad_ver=0 bad_src=0 bad_len=0 qfull=0 ack_err=0
+16:32:23.049 [NOW] rx seq=4471 T=25.3 H=55.7 soil=100 cls=0 ht=255
+16:32:24.567 [MQTT] telemetry sent: {"fan":0,"pump":0,"auto":true,"rssi":-40,"heap":201804,"uptime":242,"fw_version":"1.0.1","alert_level":0,"espnow_age_s":1}
+16:32:25.042 [NOW] rx seq=4472 T=25.3 H=55.7 soil=100 cls=0 ht=255
+16:32:27.060 [NOW] rx seq=4473 T=25.3 H=55.7 soil=100 cls=0 ht=255
+16:32:29.562 [NOW] rx seq=4474 T=25.3 H=55.8 soil=100 cls=0 ht=255
+16:32:29.577 [MQTT] telemetry sent: {"fan":0,"pump":0,"auto":true,"rssi":-42,"heap":201804,"uptime":247,"fw_version":"1.0.1","alert_level":0,"espnow_age_s":0}
+16:32:31.070 [NOW] rx seq=4475 T=25.3 H=55.7 soil=100 cls=0 ht=255
+16:32:32.479 [STATS] up=250s heap=202948 minheap=192216 stack_free: control=2088 display=2020 actuator=2056 coreiot=4728 espnow=1724 web=4288
+16:32:33.068 [NOW] stats rx=124 lost=0 loss=0% dup=0 reboot=0 bad_ver=0 bad_src=0 bad_len=0 qfull=0 ack_err=0
+16:32:33.068 [NOW] rx seq=4476 T=25.3 H=55.7 soil=100 cls=0 ht=255
+16:32:34.572 [MQTT] telemetry sent: {"fan":0,"pump":0,"auto":true,"rssi":-40,"heap":201788,"uptime":252,"fw_version":"1.0.1","alert_level":0,"espnow_age_s":1}
+16:32:35.072 [NOW] rx seq=4477 T=25.3 H=55.7 soil=100 cls=0 ht=255
+16:32:37.080 [NOW] rx seq=4478 T=25.3 H=55.6 soil=100 cls=0 ht=255
+16:32:39.072 [NOW] rx seq=4479 T=25.3 H=55.6 soil=100 cls=0 ht=255
+16:32:41.094 [MQTT] telemetry sent: {"fan":0,"pump":0,"auto":true,"rssi":-40,"heap":201788,"uptime":257,"fw_version":"1.0.1","alert_level":0,"espnow_age_s":0}
+16:32:41.096 [NOW] rx seq=4480 T=25.3 H=55.6 soil=100 cls=0 ht=255
+16:32:42.491 [STATS] up=260s heap=202948 minheap=192216 stack_free: control=2088 display=2020 actuator=2056 coreiot=4728 espnow=1724 web=4288
+16:32:42.590 [NOW] stats rx=129 lost=0 loss=0% dup=0 reboot=0 bad_ver=0 bad_src=0 bad_len=0 qfull=0 ack_err=0
+16:32:42.986 [NOW] rx seq=4481 T=25.3 H=55.6 soil=100 cls=0 ht=255
+16:32:44.568 [MQTT] telemetry sent: {"fan":0,"pump":0,"auto":true,"rssi":-41,"heap":201788,"uptime":262,"fw_version":"1.0.1","alert_level":0,"espnow_age_s":1}
+16:32:45.000 [NOW] rx seq=4482 T=25.3 H=55.6 soil=100 cls=0 ht=255
+16:32:47.002 [NOW] rx seq=4483 T=25.3 H=55.6 soil=100 cls=0 ht=255
+16:32:49.005 [NOW] rx seq=4484 T=25.3 H=55.6 soil=100 cls=0 ht=255
+16:32:49.571 [MQTT] telemetry sent: {"fan":0,"pump":0,"auto":true,"rssi":-43,"heap":201788,"uptime":267,"fw_version":"1.0.1","alert_level":0,"espnow_age_s":0}
+16:32:51.009 [NOW] rx seq=4485 T=25.3 H=55.6 soil=100 cls=0 ht=255
+16:32:52.495 [STATS] up=270s heap=202948 minheap=192216 stack_free: control=2088 display=2020 actuator=2056 coreiot=4728 espnow=1724 web=4288
+16:32:53.005 [NOW] stats rx=134 lost=0 loss=0% dup=0 reboot=0 bad_ver=0 bad_src=0 bad_len=0 qfull=0 ack_err=0
+16:32:53.005 [NOW] rx seq=4486 T=25.3 H=55.6 soil=100 cls=0 ht=255
+16:32:54.614 [MQTT] telemetry sent: {"fan":0,"pump":0,"auto":true,"rssi":-45,"heap":201788,"uptime":272,"fw_version":"1.0.1","alert_level":0,"espnow_age_s":1}
+16:32:55.015 [NOW] rx seq=4487 T=25.3 H=55.6 soil=100 cls=0 ht=255
+16:32:57.023 [NOW] rx seq=4488 T=25.3 H=55.6 soil=100 cls=0 ht=255
+16:32:59.028 [NOW] rx seq=4489 T=25.3 H=55.6 soil=100 cls=0 ht=255
+16:32:59.630 [MQTT] telemetry sent: {"fan":0,"pump":0,"auto":true,"rssi":-42,"heap":201788,"uptime":277,"fw_version":"1.0.1","alert_level":0,"espnow_age_s":0}
+16:33:01.017 [NOW] rx seq=4490 T=25.3 H=55.6 soil=100 cls=0 ht=255
+16:33:02.495 [STATS] up=280s heap=202948 minheap=192216 stack_free: control=2088 display=2020 actuator=2056 coreiot=4728 espnow=1724 web=4288
+16:33:03.034 [NOW] stats rx=139 lost=0 loss=0% dup=0 reboot=0 bad_ver=0 bad_src=0 bad_len=0 qfull=0 ack_err=0
+16:33:03.037 [NOW] rx seq=4491 T=25.2 H=55.6 soil=100 cls=0 ht=255
+16:33:04.638 [MQTT] telemetry sent: {"fan":0,"pump":0,"auto":true,"rssi":-44,"heap":201788,"uptime":282,"fw_version":"1.0.1","alert_level":0,"espnow_age_s":1}
+16:33:05.038 [NOW] rx seq=4492 T=25.3 H=55.6 soil=100 cls=0 ht=255
+16:33:07.027 [NOW] rx seq=4493 T=25.3 H=55.6 soil=100 cls=0 ht=255
+16:33:09.631 [NOW] rx seq=4494 T=25.3 H=55.6 soil=100 cls=0 ht=255
+16:33:09.631 [MQTT] telemetry sent: {"fan":0,"pump":0,"auto":true,"rssi":-44,"heap":201788,"uptime":287,"fw_version":"1.0.1","alert_level":0,"espnow_age_s":0}
+16:33:11.054 [NOW] rx seq=4495 T=25.3 H=55.5 soil=100 cls=0 ht=255
+16:33:12.501 [STATS] up=290s heap=201372 minheap=192216 stack_free: control=2088 display=2020 actuator=2056 coreiot=4728 espnow=1724 web=4288
+16:33:13.041 [NOW] stats rx=144 lost=0 loss=0% dup=0 reboot=0 bad_ver=0 bad_src=0 bad_len=0 qfull=0 ack_err=0
+16:33:13.057 [NOW] rx seq=4496 T=25.3 H=55.5 soil=100 cls=0 ht=255
+16:33:14.629 [MQTT] telemetry sent: {"fan":0,"pump":0,"auto":true,"rssi":-44,"heap":200212,"uptime":292,"fw_version":"1.0.1","alert_level":0,"espnow_age_s":1}
+16:33:15.061 [NOW] rx seq=4497 T=25.3 H=55.5 soil=100 cls=0 ht=255
+16:33:17.066 [NOW] rx seq=4498 T=25.2 H=55.5 soil=100 cls=0 ht=255
+16:33:19.065 [NOW] rx seq=4499 T=25.3 H=55.5 soil=100 cls=0 ht=255
+16:33:19.643 [MQTT] telemetry sent: {"fan":0,"pump":0,"auto":true,"rssi":-45,"heap":198636,"uptime":297,"fw_version":"1.0.1","alert_level":0,"espnow_age_s":0}
+16:33:21.069 [NOW] rx seq=4500 T=25.3 H=55.5 soil=100 cls=0 ht=255
+16:33:22.497 [STATS] up=300s heap=202948 minheap=192216 stack_free: control=2088 display=2020 actuator=2056 coreiot=4728 espnow=1724 web=4288
+16:33:23.068 [NOW] stats rx=149 lost=0 loss=0% dup=0 reboot=0 bad_ver=0 bad_src=0 bad_len=0 qfull=0 ack_err=0
+16:33:23.077 [NOW] rx seq=4501 T=25.3 H=55.5 soil=100 cls=0 ht=255
+16:33:24.645 [MQTT] telemetry sent: {"fan":0,"pump":0,"auto":true,"rssi":-45,"heap":201788,"uptime":302,"fw_version":"1.0.1","alert_level":0,"espnow_age_s":1}
+16:33:25.077 [NOW] rx seq=4502 T=25.2 H=55.6 soil=100 cls=0 ht=255
+16:33:27.085 [NOW] rx seq=4503 T=25.2 H=55.5 soil=100 cls=0 ht=255
+16:33:29.088 [NOW] rx seq=4504 T=25.3 H=55.6 soil=100 cls=0 ht=255
+16:33:29.634 [MQTT] telemetry sent: {"fan":0,"pump":0,"auto":true,"rssi":-44,"heap":198636,"uptime":307,"fw_version":"1.0.1","alert_level":0,"espnow_age_s":0}
+16:33:31.091 [NOW] rx seq=4505 T=25.3 H=55.6 soil=100 cls=0 ht=255
+16:33:32.505 [STATS] up=310s heap=199648 minheap=192216 stack_free: control=2088 display=2020 actuator=2056 coreiot=4728 espnow=1724 web=4288
+16:33:32.596 [NOW] stats rx=154 lost=0 loss=0% dup=0 reboot=0 bad_ver=0 bad_src=0 bad_len=0 qfull=0 ack_err=0
+16:33:32.985 [NOW] rx seq=4506 T=25.3 H=55.6 soil=100 cls=0 ht=255
+16:33:34.642 [MQTT] telemetry sent: {"fan":0,"pump":0,"auto":true,"rssi":-44,"heap":195332,"uptime":312,"fw_version":"1.0.1","alert_level":0,"espnow_age_s":1}
+16:33:34.997 [NOW] rx seq=4507 T=25.2 H=55.6 soil=100 cls=0 ht=255
+16:33:37.003 [NOW] rx seq=4508 T=25.2 H=55.6 soil=100 cls=0 ht=255
+16:33:39.004 [NOW] rx seq=4509 T=25.3 H=55.6 soil=100 cls=0 ht=255
+16:33:39.649 [MQTT] telemetry sent: {"fan":0,"pump":0,"auto":true,"rssi":-43,"heap":201788,"uptime":317,"fw_version":"1.0.1","alert_level":0,"espnow_age_s":0}
+16:33:41.011 [NOW] rx seq=4510 T=25.3 H=55.6 soil=100 cls=0 ht=255
+16:33:42.505 [STATS] up=320s heap=202948 minheap=184348 stack_free: control=2088 display=2020 actuator=2056 coreiot=4728 espnow=1724 web=4288
+16:33:43.014 [NOW] stats rx=159 lost=0 loss=0% dup=0 reboot=0 bad_ver=0 bad_src=0 bad_len=0 qfull=0 ack_err=0
+16:33:43.017 [NOW] rx seq=4511 T=25.3 H=55.6 soil=100 cls=0 ht=255
+16:33:44.646 [MQTT] telemetry sent: {"fan":0,"pump":0,"auto":true,"rssi":-44,"heap":201788,"uptime":322,"fw_version":"1.0.1","alert_level":0,"espnow_age_s":1}
+16:33:45.017 [NOW] rx seq=4512 T=25.3 H=55.6 soil=100 cls=0 ht=255
+16:33:49.017 [NOW] rx seq=4513 T=25.3 H=55.6 soil=100 cls=0 ht=255
+16:33:49.017 [NOW] rx seq=4514 T=25.3 H=55.6 soil=100 cls=0 ht=255
+16:33:49.654 [MQTT] telemetry sent: {"fan":0,"pump":0,"auto":true,"rssi":-43,"heap":201788,"uptime":327,"fw_version":"1.0.1","alert_level":0,"espnow_age_s":0}
+16:33:52.495 [NOW] rx seq=4515 T=25.3 H=55.6 soil=100 cls=0 ht=255
+16:33:52.495 [STATS] up=330s heap=202948 minheap=184348 stack_free: control=2088 display=2020 actuator=2056 coreiot=4728 espnow=1724 web=4288
+16:33:53.026 [NOW] stats rx=164 lost=0 loss=0% dup=0 reboot=0 bad_ver=0 bad_src=0 bad_len=0 qfull=0 ack_err=0
+16:33:53.026 [NOW] rx seq=4516 T=25.3 H=55.6 soil=100 cls=0 ht=255
+16:33:54.641 [MQTT] telemetry sent: {"fan":0,"pump":0,"auto":true,"rssi":-44,"heap":201788,"uptime":332,"fw_version":"1.0.1","alert_level":0,"espnow_age_s":1}
+16:33:55.038 [NOW] rx seq=4517 T=25.3 H=55.6 soil=100 cls=0 ht=255
+16:33:57.040 [NOW] rx seq=4518 T=25.3 H=55.6 soil=100 cls=0 ht=255
+16:33:59.045 [NOW] rx seq=4519 T=25.3 H=55.5 soil=100 cls=0 ht=255
+16:33:59.659 [MQTT] telemetry sent: {"fan":0,"pump":0,"auto":true,"rssi":-43,"heap":201788,"uptime":337,"fw_version":"1.0.1","alert_level":0,"espnow_age_s":0}
+16:34:01.050 [NOW] rx seq=4520 T=25.3 H=55.5 soil=100 cls=0 ht=255
+16:34:02.502 [STATS] up=340s heap=202948 minheap=184348 stack_free: control=2088 display=2020 actuator=2056 coreiot=4728 espnow=1724 web=4288
+16:34:03.046 [NOW] stats rx=169 lost=0 loss=0% dup=0 reboot=0 bad_ver=0 bad_src=0 bad_len=0 qfull=0 ack_err=0
+16:34:03.046 [NOW] rx seq=4521 T=25.3 H=55.5 soil=100 cls=0 ht=255
+16:34:04.654 [MQTT] telemetry sent: {"fan":0,"pump":0,"auto":true,"rssi":-43,"heap":201788,"uptime":342,"fw_version":"1.0.1","alert_level":0,"espnow_age_s":1}
+16:34:05.047 [NOW] rx seq=4522 T=25.3 H=55.5 soil=100 cls=0 ht=255
+16:34:07.053 [NOW] rx seq=4523 T=25.3 H=55.5 soil=100 cls=0 ht=255
+16:34:09.067 [NOW] rx seq=4524 T=25.3 H=55.5 soil=100 cls=0 ht=255
+16:34:09.656 [MQTT] telemetry sent: {"fan":0,"pump":0,"auto":true,"rssi":-43,"heap":201788,"uptime":347,"fw_version":"1.0.1","alert_level":0,"espnow_age_s":0}
+16:34:11.072 [NOW] rx seq=4525 T=25.3 H=55.5 soil=100 cls=0 ht=255
+16:34:12.502 [STATS] up=350s heap=202948 minheap=184348 stack_free: control=2088 display=2020 actuator=2056 coreiot=4728 espnow=1724 web=4288
+16:34:13.068 [NOW] stats rx=174 lost=0 loss=0% dup=0 reboot=0 bad_ver=0 bad_src=0 bad_len=0 qfull=0 ack_err=0
+16:34:13.068 [NOW] rx seq=4526 T=25.3 H=55.5 soil=100 cls=0 ht=255
+16:34:15.079 [MQTT] telemetry sent: {"fan":0,"pump":0,"auto":true,"rssi":-43,"heap":201788,"uptime":352,"fw_version":"1.0.1","alert_level":0,"espnow_age_s":1}
+16:34:15.079 [NOW] rx seq=4527 T=25.3 H=55.4 soil=100 cls=0 ht=255
+16:34:17.079 [NOW] rx seq=4528 T=25.3 H=55.4 soil=100 cls=0 ht=255
+16:34:19.088 [NOW] rx seq=4529 T=25.3 H=55.4 soil=100 cls=0 ht=255
+16:34:19.715 [MQTT] telemetry sent: {"fan":0,"pump":0,"auto":true,"rssi":-46,"heap":201788,"uptime":357,"fw_version":"1.0.1","alert_level":0,"espnow_age_s":0}
+16:34:20.996 [NOW] rx seq=4530 T=25.3 H=55.4 soil=100 cls=0 ht=255
+16:34:22.490 [STATS] up=360s heap=202948 minheap=184348 stack_free: control=2088 display=2020 actuator=2056 coreiot=4728 espnow=1724 web=4288
+16:34:22.987 [NOW] stats rx=179 lost=0 loss=0% dup=0 reboot=0 bad_ver=0 bad_src=0 bad_len=0 qfull=0 ack_err=0
+16:34:22.987 [NOW] rx seq=4531 T=25.3 H=55.4 soil=100 cls=0 ht=255
+16:34:24.703 [MQTT] telemetry sent: {"fan":0,"pump":0,"auto":true,"rssi":-41,"heap":201788,"uptime":362,"fw_version":"1.0.1","alert_level":0,"espnow_age_s":1}
+16:34:24.988 [NOW] rx seq=4532 T=25.3 H=55.4 soil=100 cls=0 ht=255
+16:34:27.003 [NOW] rx seq=4533 T=25.3 H=55.4 soil=100 cls=0 ht=255
+16:34:29.008 [NOW] rx seq=4534 T=25.3 H=55.4 soil=100 cls=0 ht=255
+16:34:29.715 [MQTT] telemetry sent: {"fan":0,"pump":0,"auto":true,"rssi":-43,"heap":201788,"uptime":367,"fw_version":"1.0.1","alert_level":0,"espnow_age_s":0}
+16:34:31.007 [NOW] rx seq=4535 T=25.3 H=55.4 soil=100 cls=0 ht=255
+16:34:32.498 [STATS] up=370s heap=202948 minheap=184348 stack_free: control=2088 display=2020 actuator=2056 coreiot=4728 espnow=1724 web=4288
+16:34:33.010 [NOW] stats rx=184 lost=0 loss=0% dup=0 reboot=0 bad_ver=0 bad_src=0 bad_len=0 qfull=0 ack_err=0
+16:34:33.010 [NOW] rx seq=4536 T=25.3 H=55.4 soil=100 cls=0 ht=255
+16:34:34.705 [MQTT] telemetry sent: {"fan":0,"pump":0,"auto":true,"rssi":-44,"heap":201788,"uptime":372,"fw_version":"1.0.1","alert_level":0,"espnow_age_s":1}
+16:34:35.008 [NOW] rx seq=4537 T=25.3 H=55.4 soil=100 cls=0 ht=255
+16:34:37.012 [NOW] rx seq=4538 T=25.3 H=55.4 soil=100 cls=0 ht=255
+16:34:39.017 [NOW] rx seq=4539 T=25.3 H=55.4 soil=100 cls=0 ht=255
+16:34:39.719 [MQTT] telemetry sent: {"fan":0,"pump":0,"auto":true,"rssi":-43,"heap":201788,"uptime":377,"fw_version":"1.0.1","alert_level":0,"espnow_age_s":0}
+16:34:41.030 [NOW] rx seq=4540 T=25.3 H=55.4 soil=100 cls=0 ht=255
+16:34:42.496 [STATS] up=380s heap=201372 minheap=184348 stack_free: control=2088 display=2020 actuator=2056 coreiot=4728 espnow=1724 web=4288
+16:34:43.036 [NOW] stats rx=189 lost=0 loss=0% dup=0 reboot=0 bad_ver=0 bad_src=0 bad_len=0 qfull=0 ack_err=0
+16:34:43.043 [NOW] rx seq=4541 T=25.3 H=55.4 soil=100 cls=0 ht=255
+16:34:44.720 [MQTT] telemetry sent: {"fan":0,"pump":0,"auto":true,"rssi":-45,"heap":201788,"uptime":382,"fw_version":"1.0.1","alert_level":0,"espnow_age_s":1}
+16:34:45.039 [NOW] rx seq=4542 T=25.3 H=55.4 soil=100 cls=0 ht=255
+16:34:47.041 [NOW] rx seq=4543 T=25.3 H=55.4 soil=100 cls=0 ht=255
+16:34:49.050 [NOW] rx seq=4544 T=25.3 H=55.4 soil=100 cls=0 ht=255
+16:34:49.726 [MQTT] telemetry sent: {"fan":0,"pump":0,"auto":true,"rssi":-46,"heap":201788,"uptime":387,"fw_version":"1.0.1","alert_level":0,"espnow_age_s":0}
+16:34:51.039 [NOW] rx seq=4545 T=25.3 H=55.4 soil=100 cls=0 ht=255
+16:34:52.504 [STATS] up=390s heap=202948 minheap=184348 stack_free: control=2088 display=2020 actuator=2056 coreiot=4728 espnow=1724 web=4288
+16:34:53.047 [NOW] stats rx=194 lost=0 loss=0% dup=0 reboot=0 bad_ver=0 bad_src=0 bad_len=0 qfull=0 ack_err=0
+16:34:53.047 [NOW] rx seq=4546 T=25.3 H=55.4 soil=100 cls=0 ht=255
+16:34:54.728 [MQTT] telemetry sent: {"fan":0,"pump":0,"auto":true,"rssi":-46,"heap":201788,"uptime":392,"fw_version":"1.0.1","alert_level":0,"espnow_age_s":1}
+16:34:55.046 [NOW] rx seq=4547 T=25.3 H=55.4 soil=100 cls=0 ht=255
+16:34:57.060 [NOW] rx seq=4548 T=25.3 H=55.4 soil=100 cls=0 ht=255
+16:34:59.056 [NOW] rx seq=4549 T=25.3 H=55.5 soil=100 cls=0 ht=255
+16:34:59.732 [MQTT] telemetry sent: {"fan":0,"pump":0,"auto":true,"rssi":-46,"heap":201788,"uptime":397,"fw_version":"1.0.1","alert_level":0,"espnow_age_s":0}
+16:35:01.069 [NOW] rx seq=4550 T=25.3 H=55.4 soil=100 cls=0 ht=255
+16:35:02.506 [STATS] up=400s heap=202948 minheap=184348 stack_free: control=2088 display=2020 actuator=2056 coreiot=4728 espnow=1724 web=4288
+16:35:03.070 [NOW] stats rx=199 lost=0 loss=0% dup=0 reboot=0 bad_ver=0 bad_src=0 bad_len=0 qfull=0 ack_err=0
+16:35:03.077 [NOW] rx seq=4551 T=25.3 H=55.4 soil=100 cls=0 ht=255
+16:35:04.731 [MQTT] telemetry sent: {"fan":0,"pump":0,"auto":true,"rssi":-46,"heap":201788,"uptime":402,"fw_version":"1.0.1","alert_level":0,"espnow_age_s":1}
+16:35:05.072 [NOW] rx seq=4552 T=25.3 H=55.4 soil=100 cls=0 ht=255
+16:35:07.083 [NOW] rx seq=4553 T=25.3 H=55.3 soil=100 cls=0 ht=255
+16:35:09.084 [NOW] rx seq=4554 T=25.4 H=55.3 soil=100 cls=0 ht=255
+16:35:09.729 [MQTT] telemetry sent: {"fan":0,"pump":0,"auto":true,"rssi":-45,"heap":201788,"uptime":407,"fw_version":"1.0.1","alert_level":0,"espnow_age_s":0}
+16:35:11.087 [NOW] rx seq=4555 T=25.3 H=55.3 soil=100 cls=0 ht=255
+16:35:12.503 [STATS] up=410s heap=202948 minheap=184348 stack_free: control=2088 display=2020 actuator=2056 coreiot=4728 espnow=1724 web=4288
+16:35:12.588 [NOW] stats rx=204 lost=0 loss=0% dup=0 reboot=0 bad_ver=0 bad_src=0 bad_len=0 qfull=0 ack_err=0
+16:35:13.081 [NOW] rx seq=4556 T=25.3 H=55.3 soil=100 cls=0 ht=255
+16:35:14.740 [MQTT] telemetry sent: {"fan":0,"pump":0,"auto":true,"rssi":-46,"heap":201788,"uptime":412,"fw_version":"1.0.1","alert_level":0,"espnow_age_s":1}
+16:35:15.003 [NOW] rx seq=4557 T=25.3 H=55.3 soil=100 cls=0 ht=255
+16:35:17.003 [NOW] rx seq=4558 T=25.3 H=55.3 soil=100 cls=0 ht=255
+16:35:19.006 [NOW] rx seq=4559 T=25.3 H=55.3 soil=100 cls=0 ht=255
+16:35:19.780 [MQTT] telemetry sent: {"fan":0,"pump":0,"auto":true,"rssi":-45,"heap":201788,"uptime":417,"fw_version":"1.0.1","alert_level":0,"espnow_age_s":0}
+16:35:22.501 [NOW] rx seq=4560 T=25.3 H=55.3 soil=100 cls=0 ht=255
+16:35:22.502 [STATS] up=420s heap=202948 minheap=184348 stack_free: control=2088 display=2020 actuator=2056 coreiot=4728 espnow=1724 web=4288
+16:35:23.010 [NOW] stats rx=209 lost=0 loss=0% dup=0 reboot=0 bad_ver=0 bad_src=0 bad_len=0 qfull=0 ack_err=0
+16:35:23.011 [NOW] rx seq=4561 T=25.3 H=55.3 soil=100 cls=0 ht=255
+16:35:24.835 [MQTT] telemetry sent: {"fan":0,"pump":0,"auto":true,"rssi":-44,"heap":201788,"uptime":422,"fw_version":"1.0.1","alert_level":0,"espnow_age_s":1}
+16:35:25.015 [NOW] rx seq=4562 T=25.3 H=55.3 soil=100 cls=0 ht=255
+16:35:29.007 [NOW] rx seq=4563 T=25.3 H=55.3 soil=100 cls=0 ht=255
+16:35:29.007 [NOW] rx seq=4564 T=25.3 H=55.3 soil=100 cls=0 ht=255
+16:35:29.837 [MQTT] telemetry sent: {"fan":0,"pump":0,"auto":true,"rssi":-45,"heap":201788,"uptime":427,"fw_version":"1.0.1","alert_level":0,"espnow_age_s":0}
+16:35:31.031 [NOW] rx seq=4565 T=25.3 H=55.3 soil=100 cls=0 ht=255
+16:35:32.503 [STATS] up=430s heap=202736 minheap=184348 stack_free: control=2088 display=2020 actuator=2056 coreiot=4728 espnow=1724 web=4288
+16:35:33.030 [NOW] stats rx=214 lost=0 loss=0% dup=0 reboot=0 bad_ver=0 bad_src=0 bad_len=0 qfull=0 ack_err=0
+16:35:33.032 [NOW] rx seq=4566 T=25.3 H=55.3 soil=100 cls=0 ht=255
+16:35:34.838 [MQTT] telemetry sent: {"fan":0,"pump":0,"auto":true,"rssi":-45,"heap":201576,"uptime":432,"fw_version":"1.0.1","alert_level":0,"espnow_age_s":1}
+16:35:35.036 [NOW] rx seq=4567 T=25.3 H=55.2 soil=100 cls=0 ht=255
+16:35:37.038 [NOW] rx seq=4568 T=25.3 H=55.3 soil=100 cls=0 ht=255
+16:35:39.036 [NOW] rx seq=4569 T=25.3 H=55.3 soil=100 cls=0 ht=255
+16:35:39.834 [MQTT] telemetry sent: {"fan":0,"pump":0,"auto":true,"rssi":-45,"heap":201800,"uptime":437,"fw_version":"1.0.1","alert_level":0,"espnow_age_s":0}
+16:35:41.044 [NOW] rx seq=4570 T=25.3 H=55.2 soil=100 cls=0 ht=255
+16:35:42.502 [STATS] up=440s heap=202960 minheap=184348 stack_free: control=2088 display=2020 actuator=2056 coreiot=4728 espnow=1724 web=4288
+16:35:43.046 [NOW] stats rx=219 lost=0 loss=0% dup=0 reboot=0 bad_ver=0 bad_src=0 bad_len=0 qfull=0 ack_err=0
+16:35:43.050 [NOW] rx seq=4571 T=25.3 H=55.3 soil=100 cls=0 ht=255
+16:35:44.842 [MQTT] telemetry sent: {"fan":0,"pump":0,"auto":true,"rssi":-46,"heap":201800,"uptime":442,"fw_version":"1.0.1","alert_level":0,"espnow_age_s":1}
+16:35:45.057 [NOW] rx seq=4572 T=25.3 H=55.3 soil=100 cls=0 ht=255
+16:35:47.056 [NOW] rx seq=4573 T=25.3 H=55.3 soil=100 cls=0 ht=255
+16:35:49.066 [NOW] rx seq=4574 T=25.3 H=55.3 soil=100 cls=0 ht=255
+16:35:49.846 [MQTT] telemetry sent: {"fan":0,"pump":0,"auto":true,"rssi":-45,"heap":201800,"uptime":447,"fw_version":"1.0.1","alert_level":0,"espnow_age_s":0}
+16:35:51.068 [NOW] rx seq=4575 T=25.3 H=55.3 soil=100 cls=0 ht=255
+16:35:52.505 [STATS] up=450s heap=202960 minheap=184348 stack_free: control=2088 display=2020 actuator=2056 coreiot=4728 espnow=1724 web=4288
+16:35:53.070 [NOW] stats rx=224 lost=0 loss=0% dup=0 reboot=0 bad_ver=0 bad_src=0 bad_len=0 qfull=0 ack_err=0
+16:35:53.071 [NOW] rx seq=4576 T=25.3 H=55.2 soil=100 cls=0 ht=255
+16:35:54.849 [MQTT] telemetry sent: {"fan":0,"pump":0,"auto":true,"rssi":-42,"heap":201800,"uptime":452,"fw_version":"1.0.1","alert_level":0,"espnow_age_s":1}
+16:35:55.073 [NOW] rx seq=4577 T=25.3 H=55.3 soil=100 cls=0 ht=255
+16:35:57.077 [NOW] rx seq=4578 T=25.3 H=55.2 soil=100 cls=0 ht=255
+16:35:59.084 [NOW] rx seq=4579 T=25.3 H=55.3 soil=100 cls=0 ht=255
+16:35:59.848 [MQTT] telemetry sent: {"fan":0,"pump":0,"auto":true,"rssi":-43,"heap":201800,"uptime":457,"fw_version":"1.0.1","alert_level":0,"espnow_age_s":0}
+16:36:01.085 [NOW] rx seq=4580 T=25.3 H=55.3 soil=100 cls=0 ht=255
+16:36:02.507 [STATS] up=460s heap=202960 minheap=184348 stack_free: control=2088 display=2020 actuator=2056 coreiot=4728 espnow=1724 web=4288
+16:36:02.591 [NOW] stats rx=229 lost=0 loss=0% dup=0 reboot=0 bad_ver=0 bad_src=0 bad_len=0 qfull=0 ack_err=0
+16:36:02.994 [NOW] rx seq=4581 T=25.3 H=55.3 soil=100 cls=0 ht=255
+16:36:04.852 [MQTT] telemetry sent: {"fan":0,"pump":0,"auto":true,"rssi":-43,"heap":201800,"uptime":462,"fw_version":"1.0.1","alert_level":0,"espnow_age_s":1}
+16:36:04.998 [NOW] rx seq=4582 T=25.3 H=55.3 soil=100 cls=0 ht=255
+16:36:07.001 [NOW] rx seq=4583 T=25.3 H=55.3 soil=100 cls=0 ht=255
+16:36:09.001 [NOW] rx seq=4584 T=25.3 H=55.3 soil=100 cls=0 ht=255
+16:36:09.854 [MQTT] telemetry sent: {"fan":0,"pump":0,"auto":true,"rssi":-45,"heap":201800,"uptime":467,"fw_version":"1.0.1","alert_level":0,"espnow_age_s":0}
+16:36:11.013 [NOW] rx seq=4585 T=25.3 H=55.3 soil=100 cls=0 ht=255
+16:36:12.501 [STATS] up=470s heap=202960 minheap=184348 stack_free: control=2088 display=2020 actuator=2056 coreiot=4728 espnow=1724 web=4288
+16:36:13.008 [NOW] stats rx=234 lost=0 loss=0% dup=0 reboot=0 bad_ver=0 bad_src=0 bad_len=0 qfull=0 ack_err=0
+16:36:13.015 [NOW] rx seq=4586 T=25.3 H=55.3 soil=100 cls=0 ht=255
+16:36:14.857 [MQTT] telemetry sent: {"fan":0,"pump":0,"auto":true,"rssi":-42,"heap":201800,"uptime":472,"fw_version":"1.0.1","alert_level":0,"espnow_age_s":1}
+16:36:15.018 [NOW] rx seq=4587 T=25.3 H=55.3 soil=100 cls=0 ht=255
+16:36:17.021 [NOW] rx seq=4588 T=25.3 H=55.3 soil=100 cls=0 ht=255
+16:36:19.026 [NOW] rx seq=4589 T=25.3 H=55.3 soil=100 cls=0 ht=255
+16:36:19.908 [MQTT] telemetry sent: {"fan":0,"pump":0,"auto":true,"rssi":-42,"heap":201800,"uptime":477,"fw_version":"1.0.1","alert_level":0,"espnow_age_s":0}
+16:36:21.029 [NOW] rx seq=4590 T=25.3 H=55.2 soil=100 cls=0 ht=255
+16:36:22.508 [STATS] up=480s heap=201384 minheap=184348 stack_free: control=2088 display=2020 actuator=2056 coreiot=4728 espnow=1724 web=4288
+16:36:23.029 [NOW] stats rx=239 lost=0 loss=0% dup=0 reboot=0 bad_ver=0 bad_src=0 bad_len=0 qfull=0 ack_err=0
+16:36:23.029 [NOW] rx seq=4591 T=25.3 H=55.3 soil=100 cls=0 ht=255
+16:36:24.904 [MQTT] telemetry sent: {"fan":0,"pump":0,"auto":true,"rssi":-43,"heap":200232,"uptime":482,"fw_version":"1.0.1","alert_level":0,"espnow_age_s":1}
+16:36:25.029 [NOW] rx seq=4592 T=25.3 H=55.2 soil=100 cls=0 ht=255
+16:36:27.043 [NOW] rx seq=4593 T=25.3 H=55.2 soil=100 cls=0 ht=255
+16:36:29.047 [NOW] rx seq=4594 T=25.3 H=55.2 soil=100 cls=0 ht=255
+16:36:29.911 [MQTT] telemetry sent: {"fan":0,"pump":0,"auto":true,"rssi":-43,"heap":201800,"uptime":487,"fw_version":"1.0.1","alert_level":0,"espnow_age_s":0}
+16:36:31.050 [NOW] rx seq=4595 T=25.3 H=55.2 soil=100 cls=0 ht=255
+16:36:32.508 [STATS] up=490s heap=202940 minheap=184348 stack_free: control=2088 display=2020 actuator=2056 coreiot=4728 espnow=1724 web=4288
+16:36:33.050 [NOW] stats rx=244 lost=0 loss=0% dup=0 reboot=0 bad_ver=0 bad_src=0 bad_len=0 qfull=0 ack_err=0
+16:36:33.052 [NOW] rx seq=4596 T=25.3 H=55.2 soil=100 cls=0 ht=255
+16:36:34.913 [MQTT] telemetry sent: {"fan":0,"pump":0,"auto":true,"rssi":-42,"heap":201784,"uptime":492,"fw_version":"1.0.1","alert_level":0,"espnow_age_s":1}
+16:36:35.049 [NOW] rx seq=4597 T=25.3 H=55.2 soil=100 cls=0 ht=255
+16:36:37.056 [NOW] rx seq=4598 T=25.3 H=55.2 soil=100 cls=0 ht=255
+16:36:39.057 [NOW] rx seq=4599 T=25.3 H=55.2 soil=100 cls=0 ht=255
+16:36:39.910 [MQTT] telemetry sent: {"fan":0,"pump":0,"auto":true,"rssi":-43,"heap":201784,"uptime":497,"fw_version":"1.0.1","alert_level":0,"espnow_age_s":0}
+16:36:41.070 [NOW] rx seq=4600 T=25.3 H=55.2 soil=100 cls=0 ht=255
+16:36:42.510 [STATS] up=500s heap=202940 minheap=184348 stack_free: control=2088 display=2020 actuator=2056 coreiot=4728 espnow=1724 web=4288
+16:36:43.072 [NOW] stats rx=249 lost=0 loss=0% dup=0 reboot=0 bad_ver=0 bad_src=0 bad_len=0 qfull=0 ack_err=0
+16:36:43.074 [NOW] rx seq=4601 T=25.3 H=55.2 soil=100 cls=0 ht=255
+16:36:44.920 [MQTT] telemetry sent: {"fan":0,"pump":0,"auto":true,"rssi":-42,"heap":201784,"uptime":502,"fw_version":"1.0.1","alert_level":0,"espnow_age_s":1}
+16:36:45.077 [NOW] rx seq=4602 T=25.3 H=55.2 soil=100 cls=0 ht=255
+16:36:47.081 [NOW] rx seq=4603 T=25.3 H=55.3 soil=100 cls=0 ht=255
+16:36:49.084 [NOW] rx seq=4604 T=25.3 H=55.2 soil=100 cls=0 ht=255
+16:36:49.922 [MQTT] telemetry sent: {"fan":0,"pump":0,"auto":true,"rssi":-43,"heap":201784,"uptime":507,"fw_version":"1.0.1","alert_level":0,"espnow_age_s":0}
+16:36:51.086 [NOW] rx seq=4605 T=25.3 H=55.2 soil=100 cls=0 ht=255
+16:36:52.512 [STATS] up=510s heap=202940 minheap=184348 stack_free: control=2088 display=2020 actuator=2056 coreiot=4728 espnow=1724 web=4288
+16:36:52.588 [NOW] stats rx=254 lost=0 loss=0% dup=0 reboot=0 bad_ver=0 bad_src=0 bad_len=0 qfull=0 ack_err=0
+16:36:53.090 [NOW] rx seq=4606 T=25.3 H=55.2 soil=100 cls=0 ht=255
+16:36:54.924 [MQTT] telemetry sent: {"fan":0,"pump":0,"auto":true,"rssi":-43,"heap":201784,"uptime":512,"fw_version":"1.0.1","alert_level":0,"espnow_age_s":1}
+16:36:55.001 [NOW] rx seq=4607 T=25.3 H=55.2 soil=100 cls=0 ht=255
+16:36:57.003 [NOW] rx seq=4608 T=25.3 H=55.2 soil=100 cls=0 ht=255
+16:36:59.008 [NOW] rx seq=4609 T=25.3 H=55.2 soil=100 cls=0 ht=255
+16:36:59.925 [MQTT] telemetry sent: {"fan":0,"pump":0,"auto":true,"rssi":-43,"heap":201784,"uptime":517,"fw_version":"1.0.1","alert_level":0,"espnow_age_s":0}
+16:37:01.011 [NOW] rx seq=4610 T=25.3 H=55.2 soil=100 cls=0 ht=255
+16:37:02.503 [STATS] up=520s heap=202940 minheap=184348 stack_free: control=2088 display=2020 actuator=2056 coreiot=4728 espnow=1724 web=4288
+16:37:02.999 [NOW] stats rx=259 lost=0 loss=0% dup=0 reboot=0 bad_ver=0 bad_src=0 bad_len=0 qfull=0 ack_err=0
+16:37:02.999 [NOW] rx seq=4611 T=25.3 H=55.2 soil=100 cls=0 ht=255
+16:37:04.977 [MQTT] telemetry sent: {"fan":0,"pump":0,"auto":true,"rssi":-43,"heap":201784,"uptime":522,"fw_version":"1.0.1","alert_level":0,"espnow_age_s":1}
+16:37:05.016 [NOW] rx seq=4612 T=25.3 H=55.2 soil=100 cls=0 ht=255
+16:37:07.025 [NOW] rx seq=4613 T=25.3 H=55.2 soil=100 cls=0 ht=255
+16:37:09.032 [NOW] rx seq=4614 T=25.3 H=55.2 soil=100 cls=0 ht=255
+16:37:09.977 [MQTT] telemetry sent: {"fan":0,"pump":0,"auto":true,"rssi":-43,"heap":201784,"uptime":527,"fw_version":"1.0.1","alert_level":0,"espnow_age_s":0}
+16:37:11.029 [NOW] rx seq=4615 T=25.3 H=55.2 soil=100 cls=0 ht=255
+16:37:12.509 [STATS] up=530s heap=202940 minheap=184348 stack_free: control=2088 display=2020 actuator=2056 coreiot=4728 espnow=1724 web=4288
+16:37:13.028 [NOW] stats rx=264 lost=0 loss=0% dup=0 reboot=0 bad_ver=0 bad_src=0 bad_len=0 qfull=0 ack_err=0
+16:37:13.028 [NOW] rx seq=4616 T=25.3 H=55.2 soil=100 cls=0 ht=255
+16:37:14.980 [MQTT] telemetry sent: {"fan":0,"pump":0,"auto":true,"rssi":-43,"heap":201784,"uptime":532,"fw_version":"1.0.1","alert_level":0,"espnow_age_s":1}
+16:37:15.039 [NOW] rx seq=4617 T=25.4 H=55.2 soil=100 cls=0 ht=255
+16:37:17.044 [NOW] rx seq=4618 T=25.3 H=55.2 soil=100 cls=0 ht=255
+16:37:19.042 [NOW] rx seq=4619 T=25.3 H=55.2 soil=100 cls=0 ht=255
+16:37:19.981 [MQTT] telemetry sent: {"fan":0,"pump":0,"auto":true,"rssi":-44,"heap":201784,"uptime":537,"fw_version":"1.0.1","alert_level":0,"espnow_age_s":0}
+16:37:21.055 [NOW] rx seq=4620 T=25.3 H=55.2 soil=100 cls=0 ht=255
+16:37:22.514 [STATS] up=540s heap=202940 minheap=184348 stack_free: control=2088 display=2020 actuator=2056 coreiot=4728 espnow=1724 web=4288
+16:37:23.043 [NOW] stats rx=269 lost=0 loss=0% dup=0 reboot=0 bad_ver=0 bad_src=0 bad_len=0 qfull=0 ack_err=0
+16:37:23.058 [NOW] rx seq=4621 T=25.3 H=55.2 soil=100 cls=0 ht=255
+16:37:24.983 [MQTT] telemetry sent: {"fan":0,"pump":0,"auto":true,"rssi":-45,"heap":201784,"uptime":542,"fw_version":"1.0.1","alert_level":0,"espnow_age_s":1}
+16:37:25.059 [NOW] rx seq=4622 T=25.3 H=55.1 soil=100 cls=0 ht=255
+16:37:27.064 [NOW] rx seq=4623 T=25.4 H=55.1 soil=100 cls=0 ht=255
+16:37:29.067 [NOW] rx seq=4624 T=25.4 H=55.1 soil=100 cls=0 ht=255
+16:37:29.987 [MQTT] telemetry sent: {"fan":0,"pump":0,"auto":true,"rssi":-45,"heap":201784,"uptime":547,"fw_version":"1.0.1","alert_level":0,"espnow_age_s":0}
+16:37:31.070 [NOW] rx seq=4625 T=25.3 H=55.1 soil=100 cls=0 ht=255
+16:37:32.517 [STATS] up=550s heap=202936 minheap=184348 stack_free: control=2088 display=2020 actuator=2056 coreiot=4728 espnow=1724 web=4288
+16:37:33.072 [NOW] stats rx=274 lost=0 loss=0% dup=0 reboot=0 bad_ver=0 bad_src=0 bad_len=0 qfull=0 ack_err=0
+16:37:33.074 [NOW] rx seq=4626 T=25.4 H=55.1 soil=100 cls=0 ht=255
+16:37:35.086 [MQTT] telemetry sent: {"fan":0,"pump":0,"auto":true,"rssi":-44,"heap":201780,"uptime":552,"fw_version":"1.0.1","alert_level":0,"espnow_age_s":1}
+16:37:35.086 [NOW] rx seq=4627 T=25.4 H=55.1 soil=100 cls=0 ht=255
+16:37:39.091 [NOW] rx seq=4628 T=25.3 H=55.0 soil=100 cls=0 ht=255
+16:37:39.091 [NOW] rx seq=4629 T=25.3 H=55.0 soil=100 cls=0 ht=255
+16:37:39.990 [MQTT] telemetry sent: {"fan":0,"pump":0,"auto":true,"rssi":-42,"heap":201780,"uptime":557,"fw_version":"1.0.1","alert_level":0,"espnow_age_s":0}
+16:37:41.094 [NOW] rx seq=4630 T=25.3 H=55.1 soil=100 cls=0 ht=255
+16:37:42.516 [STATS] up=560s heap=202936 minheap=184348 stack_free: control=2088 display=2020 actuator=2056 coreiot=4728 espnow=1724 web=4288
+16:37:42.594 [NOW] stats rx=279 lost=0 loss=0% dup=0 reboot=0 bad_ver=0 bad_src=0 bad_len=0 qfull=0 ack_err=0
+16:37:42.994 [NOW] rx seq=4631 T=25.3 H=55.1 soil=100 cls=0 ht=255
+16:37:44.987 [MQTT] telemetry sent: {"fan":0,"pump":0,"auto":true,"rssi":-43,"heap":201780,"uptime":562,"fw_version":"1.0.1","alert_level":0,"espnow_age_s":1}
+16:37:44.994 [NOW] rx seq=4632 T=25.4 H=55.0 soil=100 cls=0 ht=255
+16:37:46.994 [NOW] rx seq=4633 T=25.4 H=55.0 soil=100 cls=0 ht=255
+16:37:49.008 [NOW] rx seq=4634 T=25.4 H=55.0 soil=100 cls=0 ht=255
+16:37:49.993 [MQTT] telemetry sent: {"fan":0,"pump":0,"auto":true,"rssi":-41,"heap":201780,"uptime":567,"fw_version":"1.0.1","alert_level":0,"espnow_age_s":0}
+16:37:51.013 [NOW] rx seq=4635 T=25.4 H=55.0 soil=100 cls=0 ht=255
+16:37:52.503 [STATS] up=570s heap=202936 minheap=184348 stack_free: control=2088 display=2020 actuator=2056 coreiot=4728 espnow=1724 web=4288
+16:37:53.009 [NOW] stats rx=284 lost=0 loss=0% dup=0 reboot=0 bad_ver=0 bad_src=0 bad_len=0 qfull=0 ack_err=0
+16:37:53.009 [NOW] rx seq=4636 T=25.3 H=55.0 soil=100 cls=0 ht=255
+16:37:54.995 [MQTT] telemetry sent: {"fan":0,"pump":0,"auto":true,"rssi":-42,"heap":201780,"uptime":572,"fw_version":"1.0.1","alert_level":0,"espnow_age_s":1}
+16:37:55.015 [NOW] rx seq=4637 T=25.4 H=55.0 soil=100 cls=0 ht=255
+16:37:57.014 [NOW] rx seq=4638 T=25.4 H=55.0 soil=100 cls=0 ht=255
+16:37:59.020 [NOW] rx seq=4639 T=25.4 H=55.0 soil=100 cls=0 ht=255
+16:37:59.992 [MQTT] telemetry sent: {"fan":0,"pump":0,"auto":true,"rssi":-43,"heap":201780,"uptime":577,"fw_version":"1.0.1","alert_level":0,"espnow_age_s":0}
+16:38:01.021 [NOW] rx seq=4640 T=25.4 H=55.0 soil=100 cls=0 ht=255
+16:38:02.502 [STATS] up=580s heap=202936 minheap=184348 stack_free: control=2088 display=2020 actuator=2056 coreiot=4728 espnow=1724 web=4288
+16:38:03.032 [NOW] stats rx=289 lost=0 loss=0% dup=0 reboot=0 bad_ver=0 bad_src=0 bad_len=0 qfull=0 ack_err=0
+16:38:03.039 [NOW] rx seq=4641 T=25.3 H=54.9 soil=100 cls=0 ht=255
+16:38:05.002 [MQTT] telemetry sent: {"fan":0,"pump":0,"auto":true,"rssi":-41,"heap":201780,"uptime":582,"fw_version":"1.0.1","alert_level":0,"espnow_age_s":1}
+16:38:05.041 [NOW] rx seq=4642 T=25.4 H=55.0 soil=0 cls=0 ht=255
+16:38:05.489 [ACT] fan=OFF pump=ON (auto)
+16:38:07.047 [NOW] rx seq=4643 T=25.4 H=55.0 soil=100 cls=0 ht=255
+16:38:07.500 [ACT] fan=OFF pump=OFF (auto)
+16:38:09.049 [NOW] rx seq=4644 T=25.4 H=55.0 soil=100 cls=0 ht=255
+16:38:10.015 [MQTT] telemetry sent: {"fan":0,"pump":0,"auto":true,"rssi":-43,"heap":201780,"uptime":587,"fw_version":"1.0.1","alert_level":0,"espnow_age_s":0}
+16:38:11.057 [NOW] rx seq=4645 T=25.4 H=55.0 soil=100 cls=0 ht=255

@@ -1,0 +1,5 @@
+label=3
+minutes=3.0
+samples=82
+bad_lines=1
+note=rut cap DHT20 (loi that), dau do trong nuoc

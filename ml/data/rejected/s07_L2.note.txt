@@ -1,0 +1,5 @@
+label=2
+minutes=3.0
+samples=90
+bad_lines=1
+note=nong am: coc nuoc am/khan am gan DHT20, dau do am nhu lop 0
