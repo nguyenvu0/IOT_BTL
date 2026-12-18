@@ -1,0 +1,137 @@
+<!doctype html>
+<html lang="vi"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Chụp rồi quay minh chứng</title>
+<style>
+:root{--bg:#fff;--fg:#1d2433;--muted:#5b6475;--line:#dfe3ea;--brand:#1769d6;--soft:#f3f6fb;--warn:#fff7e0;--warnb:#e0a800}
+@media (prefers-color-scheme:dark){:root{--bg:#12161d;--fg:#e6e9ef;--muted:#9aa4b5;--line:#2a3140;--brand:#6aa8ff;--soft:#1a2030;--warn:#2b2410;--warnb:#b58900}}
+body{margin:0 auto;max-width:860px;padding:20px 16px 80px;background:var(--bg);color:var(--fg);font:16px/1.6 system-ui,"Segoe UI",sans-serif}
+h1{font-size:1.7rem}h2{font-size:1.3rem;margin-top:2em;border-top:2px solid var(--line);padding-top:.6em}
+.s{border:1px solid var(--line);border-radius:10px;padding:10px 14px;margin:10px 0}
+.s label{font-weight:700;cursor:pointer}.s input{width:1.15em;height:1.15em;margin-right:8px;vertical-align:-2px}
+.s p{margin:.4em 0}.s ul,.s ol{margin:.3em 0;padding-left:1.4em}
+code{background:var(--soft);padding:.1em .35em;border-radius:4px;font-size:.9em;word-break:break-all}
+.f{color:var(--brand);font-weight:600}
+.w{background:var(--warn);border-left:4px solid var(--warnb);border-radius:6px;padding:8px 12px;margin:12px 0}
+.bar{position:sticky;top:0;background:var(--bg);padding:8px 0;border-bottom:1px solid var(--line);color:var(--muted)}
+</style></head><body>
+<h1>Chụp một lượt, rồi quay một lượt</h1>
+<div class="bar">Đã xong: <b id="d">0</b>/<b id="t">0</b></div>
+
+<div class="w"><b>Trước khi bắt đầu</b>
+<ul>
+<li>Chụp: <code>Win + Shift + S</code> rồi Lưu đúng tên. Thư mục gốc là <code>docs\evidence\</code> (trừ chỗ ghi khác).</li>
+<li><b>Cắt bỏ</b> tên tài khoản, email, mật khẩu, token.</li>
+<li>Hai board cắm USB, có Wi-Fi. Không đổi Wi-Fi cho đến khi xong OTA.</li>
+<li>Không rút/cắm LCD hay DHT20 khi đang có điện.</li>
+<li>Kết quả không đúng: đừng tick, gửi ảnh cho Claude.</li>
+</ul></div>
+
+<h2>ĐỢT 1 — Chỉ chụp ảnh (làm hết trước khi quay)</h2>
+
+<div class="s"><label><input type="checkbox">1. Thay gói OTA rồi chụp</label>
+<ol><li>Tính năng nâng cao → Cập nhật OTA → xóa gói <code>greenhouse-node2 1.0.1</code> cũ (chứa Wi-Fi cũ).</li>
+<li>Bấm +: Tiêu đề <code>greenhouse-node2</code>, Phiên bản <code>1.0.1</code>, Hồ sơ <code>Profile_Node2</code>, Loại Firmware, file <code>build\ota_node2_actuator\node2_actuator.ino.bin</code>.</li>
+<li>Checksum phải bắt đầu <code>122b2500</code>. <b>Chưa gán cho thiết bị.</b></li></ol>
+<p><span class="f">T14\package.png</span></p></div>
+
+<div class="s"><label><input type="checkbox">2. Phiên bản TRƯỚC (bắt buộc chụp trước đợt 2)</label>
+<p>Thiết bị → Node2 → Latest telemetry thấy <code>fw_version = 1.0.0</code>.</p>
+<p><span class="f">T14\before.png</span> và <span class="f">T11\latest_telemetry_node2.png</span></p></div>
+
+<div class="s"><label><input type="checkbox">3. Telemetry Node 1</label>
+<p><span class="f">T11\latest_telemetry_node1.png</span></p></div>
+
+<div class="s"><label><input type="checkbox">4. Thêm gauge, bảng alarm rồi chụp dashboard (đề yêu cầu)</label>
+<ul><li>Analogue gauges → Radial gauge: Node1 <code>temperature</code> (0–50), <code>humidity</code> (0–100), <code>soil</code> (0–100).</li>
+<li>Alarm widgets → Alarms table (Node1, Node2). Bấm Lưu dashboard.</li></ul>
+<p><span class="f">T11\dashboard.png</span></p></div>
+
+<div class="s"><label><input type="checkbox">5. Hồ sơ và quan hệ</label>
+<p>Hồ sơ thiết bị → <span class="f">T12\profiles.png</span><br>
+Node1 → tab Quan hệ (<code>Manages → Node2</code>) → <span class="f">T12\relation.png</span></p></div>
+
+<div class="s"><label><input type="checkbox">6. Rule chain</label>
+<p><span class="f">T12\rulechain_node1.png</span>, <span class="f">T12\rulechain_node2.png</span></p></div>
+
+<div class="s"><label><input type="checkbox">7. Alarm rules và thông báo</label>
+<p><span class="f">T13\alarm_rules_node1.png</span>, <span class="f">T13\alarm_rules_node2.png</span><br>
+Trung tâm thông báo: <span class="f">T13\recipients.png</span>, <span class="f">T13\templates.png</span>, <span class="f">T13\notification_rules.png</span></p></div>
+
+<div class="s"><label><input type="checkbox">8. Xuất JSON (thư mục <code>cloud\</code>)</label>
+<p>Tải dashboard → <span class="f">cloud\dashboard.json</span>. Tải từng rule chain, ghi đè <span class="f">cloud\rulechain_node1.json</span>, <span class="f">cloud\rulechain_node2.json</span></p></div>
+
+<div class="s"><label><input type="checkbox">9. Trang web trên board</label>
+<p>Máy cùng Wi-Fi mở <code>http://192.168.0.94</code> (Node 1), <code>http://192.168.0.23</code> (Node 2). Chụp 4 tab mỗi node, che mật khẩu và token.</p>
+<p><span class="f">T07\node1_home.png, node1_control.png, node1_info.png, node1_settings.png</span> (tương tự node2)</p></div>
+
+<div class="s"><label><input type="checkbox">10. Ảnh phần cứng (điện thoại)</label>
+<p>Toàn cảnh và đấu dây từng node → <span class="f">docs\report\figures\overview.jpg, node1.jpg, node2.jpg</span><br>
+LCD Node 1 lúc bình thường (đầu dò 70–80 %) → <span class="f">T04\lcd_normal.jpg</span><br>
+Bố trí lúc thu dữ liệu → <span class="f">T05\setup.jpg</span> (ghi chú "dựng lại sau khi thu")</p></div>
+
+<h2>ĐỢT 2 — Quay video (ảnh nào phải chụp ngay thì ghi ở đây)</h2>
+
+<div class="s"><label><input type="checkbox">11. Video OTA (T14)</label>
+<ol><li>Nhắn Claude <b>"sẵn sàng gán"</b>, chờ trả lời.</li>
+<li>Điện thoại quay thấy màn hình và board. Quay <code>fw_version = 1.0.0</code> khoảng 10 giây.</li>
+<li>Node2 → Chi tiết → bút chì → Assigned firmware = <code>greenhouse-node2 1.0.1</code> → ✓.</li>
+<li>Về Latest telemetry, không đụng gì, không rút điện.</li>
+<li>Thấy <code>1.0.1</code> và <code>UPDATED</code>, quay thêm 10 giây rồi dừng.</li></ol>
+<p><span class="f">T14\ota_demo.mp4</span>, chụp thêm <span class="f">T14\after.png</span>. Lỗi FAILED hoặc quá 5 phút không đổi: chụp lại, gửi Claude.</p></div>
+
+<div class="s"><label><input type="checkbox">12. Video điều khiển từ xa (T11)</label>
+<p>Tắt Auto N2 → bật/tắt Quạt (LED), bật/tắt Bơm (LCD). Tắt Auto N1 → xoay núm Sưởi. Bật Auto lại.</p>
+<p><span class="f">T11\rpc_demo.mp4</span></p></div>
+
+<div class="s"><label><input type="checkbox">13. Video cảnh báo (T12, T13) — chưa từng kiểm chứng</label>
+<ol><li>Cần: LCD Node 2 hiện chữ; cảm biến đất đúng (khô 0 %, nhúng nước gần 100 %).</li>
+<li>Nhúng đầu dò vào nước. Nhắn Claude <b>"ghi alarm"</b>, chờ trả lời.</li>
+<li>Bấm quay, lau khô đầu dò (dưới 20 %). LCD Node 2 chỉ hiện cảnh báo khoảng 10 giây.</li>
+<li>Chụp ngay: Cảnh báo đang Active → <span class="f">T13\alarm_active.png</span>; chuông → <span class="f">T13\notification.png</span></li>
+<li>Nhúng lại; Cleared → <span class="f">T13\alarm_cleared.png</span>. Dừng quay.</li></ol>
+<p><span class="f">T12\cloudalert_demo.mp4</span></p></div>
+
+<div class="s"><label><input type="checkbox">14. Mất kết nối (T13)</label>
+<p>Rút USB Node 2, chờ chuông báo không hoạt động (có thể vài phút) → <span class="f">T13\device_inactive.png</span>. Cắm lại.</p></div>
+
+<div class="s"><label><input type="checkbox">15. AP cứu hộ và cảm biến lỗi (T07, T04)</label>
+<p>Tắt Wi-Fi/hotspot hơn 60 giây: điện thoại thấy <code>GREENHOUSE-N1-SETUP</code> → <span class="f">T07\ap_list.png</span>, mở <code>192.168.4.1</code> → <span class="f">T07\ap_page.png</span>. Bật Wi-Fi lại.<br>
+Rút USB, rút DHT20, cắm USB: LCD báo lỗi → <span class="f">T04\lcd_fault.jpg</span>, dashboard hiện LỖI → <span class="f">T11\dashboard_sensor_fault.png</span>. Rút USB, cắm DHT20 lại.</p></div>
+
+<div class="s"><label><input type="checkbox">16. Failover tắt router (T06)</label>
+<p><b>Nhắn Claude "chuẩn bị failover" trước.</b> Chạy 1 phút → tắt router 2 phút → bật lại 1 phút.</p>
+<p><span class="f">T06\failover_demo.mp4</span></p></div>
+
+<h2>Bổ sung (theo bảng minh chứng bắt buộc, PROJECT.md mục 10)</h2>
+
+<div class="s"><label><input type="checkbox">17. Video điều khiển qua web của board (T07)</label>
+<ol><li>Máy tính vào cùng Wi-Fi với hai board. Mở <code>http://10.119.137.6</code> (Node 1) và <code>http://10.119.137.11</code> (Node 2); IP đổi thì hỏi Claude.</li>
+<li>Quay thấy cả màn hình và board.</li>
+<li>Node 2: tab Điều khiển → tắt Chế độ tự động → bật/tắt Quạt (LED), bật/tắt Bơm (LCD).</li>
+<li>Node 1: tắt Chế độ tự động → kéo thanh Sưởi (đèn đổi). Bật Auto lại cả hai.</li></ol>
+<p><span class="f">T07\web_control_demo.mp4</span></p></div>
+
+<div class="s"><label><input type="checkbox">18. Video AI đổi lớp (T04)</label>
+<ol><li>Nhắn Claude <b>"ghi AI"</b> để lấy luôn log từng lớp, chờ trả lời.</li>
+<li>Quay LCD Node 1 và dashboard (thẻ AI CLASS).</li>
+<li>Que trong nước 30 giây (bình thường) → nhấc ra, lau khô 30 giây (đất khô).</li>
+<li>Nhúng lại, hà hơi liên tục vào DHT20 30 giây (nóng ẩm). Không dùng nguồn nhiệt mạnh.</li>
+<li>Lớp lỗi đã có ảnh LCD và dashboard, không cần rút cảm biến khi đang cấp điện.</li></ol>
+<p><span class="f">T04\ai_classes_demo.mp4</span>. Mô hình có thể đoán sai: giữ nguyên, ghi vào hạn chế.</p></div>
+
+<div class="s"><label><input type="checkbox">19. Ảnh model.h (T05)</label>
+<p>Mở <code>node1_sensor\model.h</code> trong VS Code, chụp đoạn đầu file thấy <code>MODEL_IS_DEMO 0</code>.</p>
+<p><span class="f">T05\model_h.png</span></p></div>
+
+<h2>ĐỢT 3 — Hoàn tất</h2>
+
+<div class="s"><label><input type="checkbox">20. Video tổng và báo cáo</label>
+<p>Ghép video 5–10 phút có chú thích mã T. Điền tên, MSSV, phân công, link GitHub, link video, ngày truy cập tài liệu, phạm vi dùng AI. Nhắn Claude <b>"kiểm tra ảnh"</b> và <b>"làm git"</b>.</p></div>
+
+<script>
+var k='mc-guide-v3',s={};try{s=JSON.parse(localStorage.getItem(k)||'{}')}catch(e){}
+var b=[].slice.call(document.querySelectorAll('input[type=checkbox]'));
+function u(){document.getElementById('d').textContent=b.filter(function(x){return x.checked}).length;document.getElementById('t').textContent=b.length}
+b.forEach(function(x,i){x.checked=!!s[i];x.onchange=function(){s[i]=x.checked;try{localStorage.setItem(k,JSON.stringify(s))}catch(e){}u()}});u();
+</script>
+</body></html>

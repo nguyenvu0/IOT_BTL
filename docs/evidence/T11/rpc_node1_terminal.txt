@@ -1,0 +1,19 @@
+# Node 1 (COM12) - RPC tu 'RPC debug terminal' CoreIOT, 16/11/2026
+# Kich ban: setMode false -> setHeater 128 -> setHeater 200 -> setMode true
+# Phan hoi terminal: tat ca {"ok":true}. Duoi day la Serial Node 1 (chi giu dong [RPC], [LED], telemetry).
+[MQTT] telemetry sent: {"temperature":30,"humidity":47.5,"soil":0,"ai_class":1,"sensor_fault":false,"heater":80,"auto":true,"rssi":-35,"heap":183224,"uptime":63,"fw_version":"1.0.0"}
+[RPC] id=4 method=setMode -> ok
+[MQTT] telemetry sent: {"temperature":30,"humidity":47.5,"soil":0,"ai_class":1,"sensor_fault":false,"heater":80,"auto":false,"rssi":-36,"heap":183224,"uptime":68,"fw_version":"1.0.0"}
+[MQTT] telemetry sent: {"temperature":30,"humidity":47.5,"soil":0,"ai_class":1,"sensor_fault":false,"heater":80,"auto":false,"rssi":-35,"heap":183224,"uptime":73,"fw_version":"1.0.0"}
+[RPC] id=5 method=setHeater -> ok
+[LED] heater=128 (manual)
+[MQTT] telemetry sent: {"temperature":30,"humidity":47.5,"soil":0,"ai_class":1,"sensor_fault":false,"heater":128,"auto":false,"rssi":-35,"heap":183224,"uptime":78,"fw_version":"1.0.0"}
+[RPC] id=6 method=setHeater -> ok
+[LED] heater=200 (manual)
+[MQTT] telemetry sent: {"temperature":30,"humidity":47.5,"soil":0,"ai_class":1,"sensor_fault":false,"heater":200,"auto":false,"rssi":-39,"heap":181628,"uptime":83,"fw_version":"1.0.0"}
+[MQTT] telemetry sent: {"temperature":30,"humidity":47.4,"soil":0,"ai_class":1,"sensor_fault":false,"heater":200,"auto":false,"rssi":-35,"heap":183224,"uptime":88,"fw_version":"1.0.0"}
+[RPC] id=7 method=setMode -> ok
+[LED] heater=80 (auto)
+[MQTT] telemetry sent: {"temperature":30,"humidity":47.5,"soil":0,"ai_class":1,"sensor_fault":false,"heater":80,"auto":true,"rssi":-37,"heap":183224,"uptime":93,"fw_version":"1.0.0"}
+[MQTT] telemetry sent: {"temperature":30,"humidity":47.4,"soil":0,"ai_class":1,"sensor_fault":false,"heater":80,"auto":true,"rssi":-38,"heap":183224,"uptime":98,"fw_version":"1.0.0"}
+[MQTT] telemetry sent: {"temperature":30,"humidity":47.4,"soil":0,"ai_class":1,"sensor_fault":false,"heater":80,"auto":true,"rssi":-35,"heap":183224,"uptime":103,"fw_version":"1.0.0"}

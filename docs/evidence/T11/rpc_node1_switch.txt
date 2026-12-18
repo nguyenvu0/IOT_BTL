@@ -1,0 +1,5 @@
+# Node 1 (COM12) - RPC tu dashboard CoreIOT (cong tac Che do Auto N1 + nut Suoi), 16/11/2026
+# Kich ban: tat Auto (setMode false), xoay nut Suoi (setHeater 128).
+[RPC] id=12 method=setMode -> ok
+[RPC] id=13 method=setHeater -> ok
+[LED] heater=128 (manual)

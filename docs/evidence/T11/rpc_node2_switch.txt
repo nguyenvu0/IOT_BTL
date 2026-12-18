@@ -1,0 +1,12 @@
+# Node 2 (COM3) - RPC tu cong tac dashboard CoreIOT (Single Switch), 16/11/2026
+# Kich ban: Quat bat/tat (setFan), Bom bat/tat (setPump). Node 2 dang Manual (setMode false truoc do).
+[RPC] id=12 method=setFan -> ok
+[ACT] fan=ON pump=ON (manual)
+[RPC] id=13 method=setFan -> ok
+[ACT] fan=OFF pump=ON (manual)
+[RPC] id=14 method=setPump -> ok
+[ACT] fan=OFF pump=OFF (manual)
+[RPC] id=15 method=setPump -> ok
+[ACT] fan=OFF pump=ON (manual)
+[RPC] id=16 method=setPump -> ok
+[ACT] fan=OFF pump=OFF (manual)
