@@ -1,0 +1,5 @@
+label=2
+minutes=3.0
+samples=91
+bad_lines=0
+note=nong/am gan DHT20 lan 3 (lam lai), dau do am

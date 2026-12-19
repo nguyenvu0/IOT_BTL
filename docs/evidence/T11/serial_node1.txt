@@ -1,0 +1,81 @@
+﻿[CFG] using secrets.h (ssid='<SSID>' host=app.coreiot.io:1883)
+[MAIN] greenhouse-node1 v1.0.0 boot
+[a 8192 B used 984 B
+[AI] WARNING: DEMO model (synthetic data) - retrain with real data before reporting
+[LED] heater=0 (auto)
+[WIFI] connecting to '<SSID>' (attempt 1)
+[NOW] ready, self=80:B5:4E:DE:ED:B8 peer=80:B5:4E:DF:FD:AC ch=1
+ESP-ROM:esp32s3-20210327
+Build:Mar 27 2021
+rst:0x15 (USB_UART_CHIP_RESET),boot:0x2a (SPI_FAST_FLASH_BOOT)
+Saved PC:0x4037b91e
+SPIWP:0xee
+mode:DIO, clock div:1
+load:0x3fce2820,len:0x1188
+load:0x403c8700,len:0x4
+load:0x403c8704,len:0xbf0
+load:0x403cb700,len:0x30e4
+entry 0x403c88ac
+[CFG] using secrets.h (ssid='<SSID>' host=app.coreiot.io:1883)
+[MAIN] greenhouse-node1 v1.0.0 boot
+[LED] heater=0 (auto)
+[AI] model 6620 B float32, arena 8192 B used 984 B
+[AI] WARNING: DEMO model (synthetic data) - retrain with real data before reporting
+[WIFI] connecting to '<SSID>' (attempt 1)
+[NOW] ready, self=80:B5:4E:DE:ED:B8 peer=80:B5:4E:DF:FD:AC ch=1
+[WEB] server on port 80
+[SENSOR] DHT20 read failed rc=-100 streak=1
+[SENSOR] seq=1 T=-40.0 H=0.0 soil=100% raw=1690
+[NOW] RTT seq=2 rtt_us=34008
+[SENSOR] DHT20 recovered after 1 failures
+[SENSOR] seq=2 T=31.6 H=68.6 soil=100% raw=1707
+[WIFI] connected ip=172.20.10.3 rssi=-34 ch=6
+[MQTT] connecting app.coreiot.io:1883 token=****
+[MQTT] connected, subscribe RPC ok
+[MQTT] telemetry sent: {"temperature":31.6,"humidity":68.6,"soil":100,"sensor_fault":false,"heater":0,"auto":true,"rssi":-34,"heap":179944,"uptime":3,"fw_version":"1.0.0"}
+[SENSOR] seq=3 T=31.5 H=68.3 soil=100% raw=1727
+[NOW] RTT seq=3 rtt_us=7540
+[SENSOR] seq=4 T=31.5 H=68.1 soil=100% raw=1737
+[NOW] RTT seq=4 rtt_us=6866
+[SENSOR] seq=5 T=31.5 H=68.0 soil=100% raw=1752
+[AI] class=3 raw=3 p=0.89 t_us=587 seq=5
+[NOW] RTT seq=5 rtt_us=3615
+[MQTT] telemetry sent: {"ai_class":3,"sensor_fault":true,"heater":0,"auto":true,"rssi":-34,"heap":182832,"uptime":8,"fw_version":"1.0.0"}
+[STATS] up=10s heap=184048 minheap=176420 stack_free: sensor=1824 display=2048 led=2084 coreiot=4740 espnow=1960 tinyml=5836 web=6180
+[SENSOR] seq=6 T=31.5 H=68.1 soil=100% raw=1761
+[AI] class=2 raw=2 p=0.98 t_us=299 seq=6
+[NOW] stats sent=5 acked=4 ack_rate=80% rtt_avg_us=13007 rtt_max_us=34008 send_err=1 ack_bad=0 bad_len=0
+[NOW] RTT seq=6 rtt_us=3339
+[SENSOR] seq=7 T=31.5 H=68.2 soil=100% raw=1767
+[AI] class=2 raw=2 p=0.98 t_us=304 seq=7
+[NOW] RTT seq=7 rtt_us=3305
+[MQTT] telemetry sent: {"temperature":31.5,"humidity":68.2,"soil":100,"ai_class":2,"sensor_fault":false,"heater":0,"auto":true,"rssi":-35,"heap":182728,"uptime":13,"fw_version":"1.0.0"}
+[SENSOR] seq=8 T=31.6 H=68.4 soil=100% raw=1772
+[AI] class=2 raw=2 p=0.98 t_us=306 seq=8
+[NOW] RTT seq=8 rtt_us=8393
+[SENSOR] seq=9 T=31.5 H=68.8 soil=100% raw=1776
+[AI] class=2 raw=2 p=0.98 t_us=295 seq=9
+[NOW] RTT seq=9 rtt_us=7151
+[SENSOR] seq=10 T=31.5 H=69.0 soil=100% raw=1781
+[AI] class=2 raw=2 p=0.98 t_us=298 seq=10
+[NOW] RTT seq=10 rtt_us=3667
+[MQTT] telemetry sent: {"temperature":31.5,"humidity":69,"soil":100,"ai_class":2,"sensor_fault":false,"heater":0,"auto":true,"rssi":-34,"heap":182728,"uptime":18,"fw_version":"1.0.0"}
+[STATS] up=20s heap=184048 minheap=176420 stack_free: sensor=1824 display=2048 led=2084 coreiot=4740 espnow=1960 tinyml=5836 web=6180
+[SENSOR] seq=11 T=31.6 H=69.1 soil=100% raw=1783
+[AI] class=2 raw=2 p=0.98 t_us=306 seq=11
+[NOW] stats sent=10 acked=9 ack_rate=90% rtt_avg_us=5171 rtt_max_us=8393 send_err=1 ack_bad=0 bad_len=0
+[NOW] RTT seq=11 rtt_us=3477
+[SENSOR] seq=12 T=31.6 H=69.1 soil=100% raw=1790
+[AI] class=2 raw=2 p=0.98 t_us=306 seq=12
+[NOW] RTT seq=12 rtt_us=3370
+[MQTT] telemetry sent: {"temperature":31.6,"humidity":69.1,"soil":100,"ai_class":2,"sensor_fault":false,"heater":0,"auto":true,"rssi":-34,"heap":182728,"uptime":23,"fw_version":"1.0.0"}
+[SENSOR] seq=13 T=31.5 H=68.7 soil=100% raw=1786
+[AI] class=2 raw=2 p=0.98 t_us=307 seq=13
+[NOW] RTT seq=13 rtt_us=3322
+[SENSOR] seq=14 T=31.5 H=68.3 soil=100% raw=1784
+[AI] class=2 raw=2 p=0.98 t_us=306 seq=14
+[NOW] RTT seq=14 rtt_us=4749
+[SENSOR] seq=15 T=31.6 H=68.0 soil=99% raw=1802
+[AI] class=2 raw=2 p=0.98 t_us=309 seq=15
+[NOW] RTT seq=15 rtt_us=4549
+[MQTT] telemetry sent: {"temperature":31.6,"humidity":68,"soil":99,"ai_class":2,"sensor_fault":false,"heater":0,"auto":true,"rssi":-35,"heap":182728,"uptime":28,"fw_version":"1.0.0"}

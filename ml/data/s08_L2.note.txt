@@ -1,0 +1,5 @@
+label=2
+minutes=3.0
+samples=89
+bad_lines=1
+note=nong: nguon am vua gan DHT20 khong trum kin, dau do am

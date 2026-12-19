@@ -1,0 +1,4 @@
+run,date,node,from,to,bytes,download_ms,total_s_start_to_updated,result,log
+1,2026-12-04,node2,1.0.0,1.0.1,1068400,36956,40.0,UPDATED,docs/evidence/T14/ota_log_run1.txt
+2,2026-12-04,node2,1.0.1,1.0.2,1068400,,,FAILED (mqtt disconnected / chunk timeout x3),docs/evidence/T14/ota_log_run3.txt
+3,2026-12-04,node2,1.0.1,1.0.3,1068400,49839,53.7,UPDATED,docs/evidence/T14/ota_log_run4.txt

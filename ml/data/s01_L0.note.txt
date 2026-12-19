@@ -1,0 +1,5 @@
+label=0
+minutes=3.0
+samples=90
+bad_lines=0
+note=trong phong, dau do trong nuoc/dat am (~78%), DHT20 de yen

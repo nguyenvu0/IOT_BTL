@@ -1,0 +1,12 @@
+# tools/adc_calibrate tren Node 1 (COM12), 12/11/2026, cam bien dat NHUNG NUOC
+raw avg=1807 min=1800 max=1813
+raw avg=1800 min=1750 max=1813
+raw avg=1798 min=1791 max=1807
+raw avg=1795 min=1787 max=1802
+raw avg=1796 min=1788 max=1802
+raw avg=1790 min=1785 max=1800
+raw avg=1795 min=1781 max=1875
+raw avg=1780 min=1773 max=1785
+raw avg=1773 min=1634 max=1789
+raw avg=1783 min=1776 max=1797
+# Ket qua: SOIL_RAW_DRY=4095 (kho, bao hoa), SOIL_RAW_WET=1790. Chieu nguoc (kho cao, uot thap); cong thuc soilPercentFromRaw xu ly dung.
