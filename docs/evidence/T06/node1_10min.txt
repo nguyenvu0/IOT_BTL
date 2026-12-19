@@ -1,0 +1,360 @@
+[NOW] RTT seq=102 rtt_us=3355
+[NOW] RTT seq=103 rtt_us=3343
+[NOW] RTT seq=104 rtt_us=10648
+[NOW] RTT seq=105 rtt_us=3396
+[NOW] stats sent=105 acked=104 ack_rate=99% rtt_avg_us=4791 rtt_max_us=10648 send_err=1 ack_bad=0 bad_len=0
+[NOW] RTT seq=106 rtt_us=3370
+[NOW] RTT seq=107 rtt_us=3445
+[NOW] RTT seq=108 rtt_us=3471
+[NOW] RTT seq=109 rtt_us=3352
+[NOW] RTT seq=110 rtt_us=7741
+[NOW] stats sent=110 acked=109 ack_rate=99% rtt_avg_us=4275 rtt_max_us=7741 send_err=1 ack_bad=0 bad_len=0
+[NOW] RTT seq=111 rtt_us=4629
+[NOW] RTT seq=112 rtt_us=6609
+[NOW] RTT seq=113 rtt_us=18689
+[NOW] RTT seq=114 rtt_us=5585
+[NOW] RTT seq=115 rtt_us=4202
+[NOW] stats sent=115 acked=114 ack_rate=99% rtt_avg_us=7942 rtt_max_us=18689 send_err=1 ack_bad=0 bad_len=0
+[NOW] RTT seq=116 rtt_us=5498
+[NOW] RTT seq=117 rtt_us=3460
+[NOW] RTT seq=118 rtt_us=8310
+[NOW] RTT seq=119 rtt_us=3295
+[NOW] RTT seq=120 rtt_us=3360
+[NOW] stats sent=120 acked=119 ack_rate=99% rtt_avg_us=4784 rtt_max_us=8310 send_err=1 ack_bad=0 bad_len=0
+[NOW] RTT seq=121 rtt_us=4507
+[NOW] RTT seq=122 rtt_us=5844
+[NOW] RTT seq=123 rtt_us=4007
+[NOW] RTT seq=124 rtt_us=4641
+[NOW] RTT seq=125 rtt_us=24525
+[NOW] stats sent=125 acked=124 ack_rate=99% rtt_avg_us=8704 rtt_max_us=24525 send_err=1 ack_bad=0 bad_len=0
+[NOW] RTT seq=126 rtt_us=4645
+[NOW] RTT seq=127 rtt_us=3339
+[NOW] RTT seq=128 rtt_us=3654
+[NOW] RTT seq=129 rtt_us=4636
+[NOW] RTT seq=130 rtt_us=3354
+[NOW] stats sent=130 acked=129 ack_rate=99% rtt_avg_us=3925 rtt_max_us=4645 send_err=1 ack_bad=0 bad_len=0
+[NOW] RTT seq=131 rtt_us=5895
+[NOW] RTT seq=132 rtt_us=12551
+[NOW] RTT seq=133 rtt_us=16485
+[NOW] RTT seq=134 rtt_us=3816
+[NOW] RTT seq=135 rtt_us=3331
+[NOW] stats sent=135 acked=134 ack_rate=99% rtt_avg_us=8415 rtt_max_us=16485 send_err=1 ack_bad=0 bad_len=0
+[NOW] RTT seq=136 rtt_us=3980
+[NOW] RTT seq=137 rtt_us=4056
+[NOW] RTT seq=138 rtt_us=4061
+[NOW] RTT seq=139 rtt_us=3280
+[NOW] RTT seq=140 rtt_us=6988
+[NOW] stats sent=140 acked=139 ack_rate=99% rtt_avg_us=4473 rtt_max_us=6988 send_err=1 ack_bad=0 bad_len=0
+[NOW] RTT seq=141 rtt_us=3323
+[NOW] RTT seq=142 rtt_us=3946
+[NOW] RTT seq=143 rtt_us=5286
+[NOW] RTT seq=144 rtt_us=4096
+[NOW] RTT seq=145 rtt_us=3330
+[NOW] stats sent=145 acked=144 ack_rate=99% rtt_avg_us=3996 rtt_max_us=5286 send_err=1 ack_bad=0 bad_len=0
+[NOW] RTT seq=146 rtt_us=3314
+[NOW] RTT seq=147 rtt_us=6775
+[NOW] RTT seq=148 rtt_us=3645
+[NOW] RTT seq=149 rtt_us=3337
+[NOW] RTT seq=150 rtt_us=3426
+[NOW] stats sent=150 acked=149 ack_rate=99% rtt_avg_us=4099 rtt_max_us=6775 send_err=1 ack_bad=0 bad_len=0
+[NOW] RTT seq=151 rtt_us=6088
+[NOW] RTT seq=152 rtt_us=3358
+[NOW] RTT seq=153 rtt_us=3319
+[NOW] RTT seq=154 rtt_us=7216
+[NOW] RTT seq=155 rtt_us=3387
+[NOW] stats sent=155 acked=154 ack_rate=99% rtt_avg_us=4673 rtt_max_us=7216 send_err=1 ack_bad=0 bad_len=0
+[NOW] RTT seq=156 rtt_us=6970
+[NOW] RTT seq=157 rtt_us=3352
+[NOW] RTT seq=158 rtt_us=4340
+[NOW] RTT seq=159 rtt_us=5167
+[NOW] RTT seq=160 rtt_us=5121
+[NOW] stats sent=160 acked=159 ack_rate=99% rtt_avg_us=4990 rtt_max_us=6970 send_err=1 ack_bad=0 bad_len=0
+[NOW] RTT seq=161 rtt_us=3253
+[NOW] RTT seq=162 rtt_us=4617
+[NOW] RTT seq=163 rtt_us=3741
+[NOW] RTT seq=164 rtt_us=3445
+[NOW] RTT seq=165 rtt_us=3367
+[NOW] stats sent=165 acked=164 ack_rate=99% rtt_avg_us=3684 rtt_max_us=4617 send_err=1 ack_bad=0 bad_len=0
+[NOW] RTT seq=166 rtt_us=4584
+[NOW] RTT seq=167 rtt_us=3320
+[NOW] RTT seq=168 rtt_us=3281
+[NOW] RTT seq=169 rtt_us=3384
+[NOW] RTT seq=170 rtt_us=8273
+[NOW] stats sent=170 acked=169 ack_rate=99% rtt_avg_us=4568 rtt_max_us=8273 send_err=1 ack_bad=0 bad_len=0
+[NOW] RTT seq=171 rtt_us=3713
+[NOW] RTT seq=172 rtt_us=3280
+[NOW] RTT seq=173 rtt_us=3276
+[NOW] RTT seq=174 rtt_us=3348
+[NOW] RTT seq=175 rtt_us=5059
+[NOW] stats sent=175 acked=174 ack_rate=99% rtt_avg_us=3735 rtt_max_us=5059 send_err=1 ack_bad=0 bad_len=0
+[NOW] RTT seq=176 rtt_us=3265
+[NOW] RTT seq=177 rtt_us=8954
+[NOW] RTT seq=178 rtt_us=6859
+[NOW] RTT seq=179 rtt_us=3314
+[NOW] RTT seq=180 rtt_us=3321
+[NOW] stats sent=180 acked=179 ack_rate=99% rtt_avg_us=5142 rtt_max_us=8954 send_err=1 ack_bad=0 bad_len=0
+[NOW] RTT seq=181 rtt_us=3457
+[NOW] RTT seq=182 rtt_us=3416
+[NOW] RTT seq=183 rtt_us=4523
+[NOW] RTT seq=184 rtt_us=3340
+[NOW] RTT seq=185 rtt_us=4960
+[NOW] stats sent=185 acked=184 ack_rate=99% rtt_avg_us=3939 rtt_max_us=4960 send_err=1 ack_bad=0 bad_len=0
+[NOW] RTT seq=186 rtt_us=3535
+[NOW] RTT seq=187 rtt_us=3331
+[NOW] RTT seq=188 rtt_us=3505
+[NOW] RTT seq=189 rtt_us=3292
+[NOW] RTT seq=190 rtt_us=3319
+[NOW] stats sent=190 acked=189 ack_rate=99% rtt_avg_us=3396 rtt_max_us=3535 send_err=1 ack_bad=0 bad_len=0
+[NOW] RTT seq=191 rtt_us=3296
+[NOW] RTT seq=192 rtt_us=3352
+[NOW] RTT seq=193 rtt_us=5994
+[NOW] RTT seq=194 rtt_us=6002
+[NOW] RTT seq=195 rtt_us=3341
+[NOW] stats sent=195 acked=194 ack_rate=99% rtt_avg_us=4397 rtt_max_us=6002 send_err=1 ack_bad=0 bad_len=0
+[NOW] RTT seq=196 rtt_us=3318
+[NOW] RTT seq=197 rtt_us=12318
+[NOW] RTT seq=198 rtt_us=3390
+[NOW] RTT seq=199 rtt_us=4892
+[NOW] RTT seq=200 rtt_us=3309
+[NOW] stats sent=200 acked=199 ack_rate=99% rtt_avg_us=5445 rtt_max_us=12318 send_err=1 ack_bad=0 bad_len=0
+[NOW] RTT seq=201 rtt_us=3711
+[NOW] RTT seq=202 rtt_us=3935
+[NOW] RTT seq=203 rtt_us=3376
+[NOW] RTT seq=204 rtt_us=5134
+[NOW] RTT seq=205 rtt_us=3401
+[NOW] stats sent=205 acked=204 ack_rate=99% rtt_avg_us=3911 rtt_max_us=5134 send_err=1 ack_bad=0 bad_len=0
+[NOW] RTT seq=206 rtt_us=3699
+[NOW] RTT seq=207 rtt_us=3398
+[NOW] RTT seq=208 rtt_us=4867
+[NOW] RTT seq=209 rtt_us=3413
+[NOW] RTT seq=210 rtt_us=3270
+[NOW] stats sent=210 acked=209 ack_rate=99% rtt_avg_us=3729 rtt_max_us=4867 send_err=1 ack_bad=0 bad_len=0
+[NOW] RTT seq=211 rtt_us=5974
+[NOW] RTT seq=212 rtt_us=3266
+[NOW] RTT seq=213 rtt_us=5817
+[NOW] RTT seq=214 rtt_us=3285
+[NOW] RTT seq=215 rtt_us=7082
+[NOW] stats sent=215 acked=214 ack_rate=99% rtt_avg_us=5084 rtt_max_us=7082 send_err=1 ack_bad=0 bad_len=0
+[NOW] RTT seq=216 rtt_us=3277
+[NOW] RTT seq=217 rtt_us=4405
+[NOW] RTT seq=218 rtt_us=3333
+[NOW] RTT seq=219 rtt_us=3337
+[NOW] RTT seq=220 rtt_us=9359
+[NOW] stats sent=220 acked=219 ack_rate=99% rtt_avg_us=4742 rtt_max_us=9359 send_err=1 ack_bad=0 bad_len=0
+[NOW] RTT seq=221 rtt_us=3306
+[NOW] RTT seq=222 rtt_us=7455
+[NOW] RTT seq=223 rtt_us=3355
+[NOW] RTT seq=224 rtt_us=3493
+[NOW] RTT seq=225 rtt_us=3671
+[NOW] stats sent=225 acked=224 ack_rate=99% rtt_avg_us=4256 rtt_max_us=7455 send_err=1 ack_bad=0 bad_len=0
+[NOW] RTT seq=226 rtt_us=3320
+[NOW] RTT seq=227 rtt_us=7449
+[NOW] RTT seq=228 rtt_us=3389
+[NOW] RTT seq=229 rtt_us=7713
+[NOW] RTT seq=230 rtt_us=3321
+[NOW] stats sent=230 acked=229 ack_rate=99% rtt_avg_us=5038 rtt_max_us=7713 send_err=1 ack_bad=0 bad_len=0
+[NOW] RTT seq=231 rtt_us=3847
+[NOW] RTT seq=232 rtt_us=3781
+[NOW] RTT seq=233 rtt_us=4116
+[NOW] RTT seq=234 rtt_us=3513
+[NOW] RTT seq=235 rtt_us=3798
+[NOW] stats sent=235 acked=234 ack_rate=99% rtt_avg_us=3811 rtt_max_us=4116 send_err=1 ack_bad=0 bad_len=0
+[NOW] RTT seq=236 rtt_us=6283
+[NOW] RTT seq=237 rtt_us=3383
+[NOW] RTT seq=238 rtt_us=3338
+[NOW] RTT seq=239 rtt_us=3344
+[NOW] RTT seq=240 rtt_us=4904
+[NOW] stats sent=240 acked=239 ack_rate=99% rtt_avg_us=4250 rtt_max_us=6283 send_err=1 ack_bad=0 bad_len=0
+[NOW] RTT seq=241 rtt_us=3779
+[NOW] RTT seq=242 rtt_us=3301
+[NOW] RTT seq=243 rtt_us=5192
+[NOW] RTT seq=244 rtt_us=7440
+[NOW] RTT seq=245 rtt_us=6096
+[NOW] stats sent=245 acked=244 ack_rate=99% rtt_avg_us=5161 rtt_max_us=7440 send_err=1 ack_bad=0 bad_len=0
+[NOW] RTT seq=246 rtt_us=3451
+[NOW] RTT seq=247 rtt_us=3993
+[NOW] RTT seq=248 rtt_us=3300
+[NOW] RTT seq=249 rtt_us=3271
+[NOW] RTT seq=250 rtt_us=5590
+[NOW] stats sent=250 acked=249 ack_rate=99% rtt_avg_us=3921 rtt_max_us=5590 send_err=1 ack_bad=0 bad_len=0
+[NOW] RTT seq=251 rtt_us=3472
+[NOW] RTT seq=252 rtt_us=5021
+[NOW] RTT seq=253 rtt_us=4671
+[NOW] RTT seq=254 rtt_us=3322
+[NOW] RTT seq=255 rtt_us=3242
+[NOW] stats sent=255 acked=254 ack_rate=99% rtt_avg_us=3945 rtt_max_us=5021 send_err=1 ack_bad=0 bad_len=0
+[NOW] RTT seq=256 rtt_us=3410
+[NOW] RTT seq=257 rtt_us=4747
+[NOW] RTT seq=258 rtt_us=3318
+[NOW] RTT seq=259 rtt_us=3341
+[NOW] RTT seq=260 rtt_us=3562
+[NOW] stats sent=260 acked=259 ack_rate=99% rtt_avg_us=3675 rtt_max_us=4747 send_err=1 ack_bad=0 bad_len=0
+[NOW] RTT seq=261 rtt_us=4395
+[NOW] RTT seq=262 rtt_us=4367
+[NOW] RTT seq=263 rtt_us=3242
+[NOW] RTT seq=264 rtt_us=6589
+[NOW] RTT seq=265 rtt_us=3338
+[NOW] stats sent=265 acked=264 ack_rate=99% rtt_avg_us=4386 rtt_max_us=6589 send_err=1 ack_bad=0 bad_len=0
+[NOW] RTT seq=266 rtt_us=3314
+[NOW] RTT seq=267 rtt_us=3337
+[NOW] RTT seq=268 rtt_us=3318
+[NOW] RTT seq=269 rtt_us=7732
+[NOW] RTT seq=270 rtt_us=3427
+[NOW] stats sent=270 acked=269 ack_rate=99% rtt_avg_us=4225 rtt_max_us=7732 send_err=1 ack_bad=0 bad_len=0
+[NOW] RTT seq=271 rtt_us=7428
+[NOW] RTT seq=272 rtt_us=16384
+[NOW] RTT seq=273 rtt_us=3391
+[NOW] RTT seq=274 rtt_us=8582
+[NOW] RTT seq=275 rtt_us=21317
+[NOW] stats sent=275 acked=274 ack_rate=99% rtt_avg_us=11420 rtt_max_us=21317 send_err=1 ack_bad=0 bad_len=0
+[NOW] RTT seq=276 rtt_us=17264
+[NOW] RTT seq=277 rtt_us=3342
+[NOW] RTT seq=278 rtt_us=3484
+[NOW] RTT seq=279 rtt_us=6241
+[NOW] RTT seq=280 rtt_us=4678
+[NOW] stats sent=280 acked=279 ack_rate=99% rtt_avg_us=7001 rtt_max_us=17264 send_err=1 ack_bad=0 bad_len=0
+[NOW] RTT seq=281 rtt_us=3246
+[NOW] RTT seq=282 rtt_us=3635
+[NOW] RTT seq=283 rtt_us=4465
+[NOW] RTT seq=284 rtt_us=3438
+[NOW] RTT seq=285 rtt_us=4725
+[NOW] stats sent=285 acked=284 ack_rate=99% rtt_avg_us=3901 rtt_max_us=4725 send_err=1 ack_bad=0 bad_len=0
+[NOW] RTT seq=286 rtt_us=5577
+[NOW] RTT seq=287 rtt_us=4407
+[NOW] RTT seq=288 rtt_us=3354
+[NOW] RTT seq=289 rtt_us=3455
+[NOW] RTT seq=290 rtt_us=3858
+[NOW] stats sent=290 acked=289 ack_rate=99% rtt_avg_us=4130 rtt_max_us=5577 send_err=1 ack_bad=0 bad_len=0
+[NOW] RTT seq=291 rtt_us=3274
+[NOW] RTT seq=292 rtt_us=3329
+[NOW] RTT seq=293 rtt_us=6401
+[NOW] RTT seq=294 rtt_us=3592
+[NOW] RTT seq=295 rtt_us=3536
+[NOW] stats sent=295 acked=294 ack_rate=99% rtt_avg_us=4026 rtt_max_us=6401 send_err=1 ack_bad=0 bad_len=0
+[NOW] RTT seq=296 rtt_us=3826
+[NOW] RTT seq=297 rtt_us=3601
+[NOW] RTT seq=298 rtt_us=3538
+[NOW] RTT seq=299 rtt_us=3355
+[NOW] RTT seq=300 rtt_us=3471
+[NOW] stats sent=300 acked=299 ack_rate=99% rtt_avg_us=3558 rtt_max_us=3826 send_err=1 ack_bad=0 bad_len=0
+[NOW] RTT seq=301 rtt_us=3313
+[NOW] RTT seq=302 rtt_us=3317
+[NOW] RTT seq=303 rtt_us=7490
+[NOW] RTT seq=304 rtt_us=3405
+[NOW] RTT seq=305 rtt_us=6283
+[NOW] stats sent=305 acked=304 ack_rate=99% rtt_avg_us=4761 rtt_max_us=7490 send_err=1 ack_bad=0 bad_len=0
+[NOW] RTT seq=306 rtt_us=3313
+[NOW] RTT seq=307 rtt_us=4321
+[NOW] RTT seq=308 rtt_us=3504
+[NOW] RTT seq=309 rtt_us=5457
+[NOW] RTT seq=310 rtt_us=5805
+[NOW] stats sent=310 acked=309 ack_rate=99% rtt_avg_us=4480 rtt_max_us=5805 send_err=1 ack_bad=0 bad_len=0
+[NOW] RTT seq=311 rtt_us=3404
+[NOW] RTT seq=312 rtt_us=5256
+[NOW] RTT seq=313 rtt_us=3314
+[NOW] RTT seq=314 rtt_us=3336
+[NOW] RTT seq=315 rtt_us=3405
+[NOW] stats sent=315 acked=314 ack_rate=99% rtt_avg_us=3743 rtt_max_us=5256 send_err=1 ack_bad=0 bad_len=0
+[NOW] RTT seq=316 rtt_us=3678
+[NOW] RTT seq=317 rtt_us=3318
+[NOW] RTT seq=318 rtt_us=3307
+[NOW] RTT seq=319 rtt_us=4798
+[NOW] RTT seq=320 rtt_us=3347
+[NOW] stats sent=320 acked=319 ack_rate=99% rtt_avg_us=3689 rtt_max_us=4798 send_err=1 ack_bad=0 bad_len=0
+[NOW] RTT seq=321 rtt_us=3479
+[NOW] RTT seq=322 rtt_us=4699
+[NOW] RTT seq=323 rtt_us=3817
+[NOW] RTT seq=324 rtt_us=5133
+[NOW] RTT seq=325 rtt_us=6717
+[NOW] stats sent=325 acked=324 ack_rate=99% rtt_avg_us=4769 rtt_max_us=6717 send_err=1 ack_bad=0 bad_len=0
+[NOW] RTT seq=326 rtt_us=6794
+[NOW] RTT seq=327 rtt_us=4583
+[NOW] RTT seq=328 rtt_us=5434
+[NOW] RTT seq=329 rtt_us=3518
+[NOW] RTT seq=330 rtt_us=3448
+[NOW] stats sent=330 acked=329 ack_rate=99% rtt_avg_us=4755 rtt_max_us=6794 send_err=1 ack_bad=0 bad_len=0
+[NOW] RTT seq=331 rtt_us=3460
+[NOW] RTT seq=332 rtt_us=3513
+[NOW] RTT seq=333 rtt_us=9112
+[NOW] RTT seq=334 rtt_us=3317
+[NOW] RTT seq=335 rtt_us=6284
+[NOW] stats sent=335 acked=334 ack_rate=99% rtt_avg_us=5137 rtt_max_us=9112 send_err=1 ack_bad=0 bad_len=0
+[NOW] RTT seq=336 rtt_us=4232
+[NOW] RTT seq=337 rtt_us=3590
+[NOW] RTT seq=338 rtt_us=3555
+[NOW] RTT seq=339 rtt_us=3361
+[NOW] RTT seq=340 rtt_us=4307
+[NOW] stats sent=340 acked=339 ack_rate=99% rtt_avg_us=3809 rtt_max_us=4307 send_err=1 ack_bad=0 bad_len=0
+[NOW] RTT seq=341 rtt_us=3280
+[NOW] RTT seq=342 rtt_us=4067
+[NOW] RTT seq=343 rtt_us=3254
+[NOW] RTT seq=344 rtt_us=3266
+[NOW] RTT seq=345 rtt_us=3358
+[NOW] stats sent=345 acked=344 ack_rate=99% rtt_avg_us=3445 rtt_max_us=4067 send_err=1 ack_bad=0 bad_len=0
+[NOW] RTT seq=346 rtt_us=3443
+[NOW] RTT seq=347 rtt_us=3606
+[NOW] RTT seq=348 rtt_us=3399
+[NOW] RTT seq=349 rtt_us=11892
+[NOW] RTT seq=350 rtt_us=3480
+[NOW] stats sent=350 acked=349 ack_rate=99% rtt_avg_us=5164 rtt_max_us=11892 send_err=1 ack_bad=0 bad_len=0
+[NOW] RTT seq=351 rtt_us=3324
+[NOW] RTT seq=352 rtt_us=3423
+[NOW] RTT seq=353 rtt_us=3730
+[NOW] RTT seq=354 rtt_us=5261
+[NOW] RTT seq=355 rtt_us=3964
+[NOW] stats sent=355 acked=354 ack_rate=99% rtt_avg_us=3940 rtt_max_us=5261 send_err=1 ack_bad=0 bad_len=0
+[NOW] RTT seq=356 rtt_us=3274
+[NOW] RTT seq=357 rtt_us=3350
+[NOW] RTT seq=358 rtt_us=3324
+[NOW] RTT seq=359 rtt_us=4318
+[NOW] RTT seq=360 rtt_us=3392
+[NOW] stats sent=360 acked=359 ack_rate=99% rtt_avg_us=3531 rtt_max_us=4318 send_err=1 ack_bad=0 bad_len=0
+[NOW] RTT seq=361 rtt_us=6333
+[NOW] RTT seq=362 rtt_us=3439
+[NOW] RTT seq=363 rtt_us=3743
+[NOW] RTT seq=364 rtt_us=3310
+[NOW] RTT seq=365 rtt_us=3388
+[NOW] stats sent=365 acked=364 ack_rate=99% rtt_avg_us=4042 rtt_max_us=6333 send_err=1 ack_bad=0 bad_len=0
+[NOW] RTT seq=366 rtt_us=3282
+[NOW] RTT seq=367 rtt_us=3429
+[NOW] RTT seq=368 rtt_us=3290
+[NOW] RTT seq=369 rtt_us=3292
+[NOW] RTT seq=370 rtt_us=3296
+[NOW] stats sent=370 acked=369 ack_rate=99% rtt_avg_us=3317 rtt_max_us=3429 send_err=1 ack_bad=0 bad_len=0
+[NOW] RTT seq=371 rtt_us=3284
+[NOW] RTT seq=372 rtt_us=5215
+[NOW] RTT seq=373 rtt_us=6554
+[NOW] RTT seq=374 rtt_us=4415
+[NOW] RTT seq=375 rtt_us=4860
+[NOW] stats sent=375 acked=374 ack_rate=99% rtt_avg_us=4865 rtt_max_us=6554 send_err=1 ack_bad=0 bad_len=0
+[NOW] RTT seq=376 rtt_us=3301
+[NOW] RTT seq=377 rtt_us=3321
+[NOW] RTT seq=378 rtt_us=3342
+[NOW] RTT seq=379 rtt_us=4014
+[NOW] RTT seq=380 rtt_us=5181
+[NOW] stats sent=380 acked=379 ack_rate=99% rtt_avg_us=3831 rtt_max_us=5181 send_err=1 ack_bad=0 bad_len=0
+[NOW] RTT seq=381 rtt_us=3305
+[NOW] RTT seq=382 rtt_us=3315
+[NOW] RTT seq=383 rtt_us=3357
+[NOW] RTT seq=384 rtt_us=3935
+[NOW] RTT seq=385 rtt_us=3295
+[NOW] stats sent=385 acked=384 ack_rate=99% rtt_avg_us=3441 rtt_max_us=3935 send_err=1 ack_bad=0 bad_len=0
+[NOW] RTT seq=386 rtt_us=5604
+[NOW] RTT seq=387 rtt_us=5099
+[NOW] RTT seq=388 rtt_us=3380
+[NOW] RTT seq=389 rtt_us=3324
+[NOW] RTT seq=390 rtt_us=3325
+[NOW] stats sent=390 acked=389 ack_rate=99% rtt_avg_us=4146 rtt_max_us=5604 send_err=1 ack_bad=0 bad_len=0
+[NOW] RTT seq=391 rtt_us=4744
+[NOW] RTT seq=392 rtt_us=3504
+[NOW] RTT seq=393 rtt_us=3383
+[NOW] RTT seq=394 rtt_us=3374
+[NOW] RTT seq=395 rtt_us=6156
+[NOW] stats sent=395 acked=394 ack_rate=99% rtt_avg_us=4232 rtt_max_us=6156 send_err=1 ack_bad=0 bad_len=0
+[NOW] RTT seq=396 rtt_us=3356
+[NOW] RTT seq=397 rtt_us=3328
+[NOW] RTT seq=398 rtt_us=6967
+[NOW] RTT seq=399 rtt_us=3356
+[NOW] RTT seq=400 rtt_us=5576
+[NOW] stats sent=400 acked=399 ack_rate=99% rtt_avg_us=4516 rtt_max_us=6967 send_err=1 ack_bad=0 bad_len=0
+[NOW] RTT seq=401 rtt_us=3321

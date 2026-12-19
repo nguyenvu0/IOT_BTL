@@ -1,0 +1,870 @@
+﻿[CFG] using secrets.h (ssid='<SSID>' host=app.coreiot.io:1883)
+[MArtt_us=5097
+[SENSOR] seq=153 T=31.4 H=68.8 soil=78% raw=2284
+[AI] class=2 raw=2 p=0.97 t_us=306 seq=153
+[NOW] RTT seq=153 rtt_us=3674
+[SENSOR] seq=154 T=31.4 H=68.9 soil=78% raw=2288
+[AI] class=2 raw=2 p=0.97 t_us=309 seq=154
+[NOW] RTT seq=154 rtt_us=7662
+ESP-ROM:esp32s3-20210327
+Build:Mar 27 2021
+rst:0x15 (USB_UART_CHIP_RESET),boot:0x2b (SPI_FAST_FLASH_BOOT)
+Saved PC:0x4037b91e
+SPIWP:0xee
+mode:DIO, clock div:1
+load:0x3fce2820,len:0x1188
+load:0x403c8700,len:0x4
+load:0x403c8704,len:0xbf0
+ESP-ROM:esp32s3-20210327
+Build:Mar 27 2021
+rst:0x15 (USB_UART_CHIP_RESET),boot:0x2b (SPI_FAST_FLASH_BOOT)
+Saved PC:0x40045ab7
+SPIWP:0xee
+mode:DIO, clock div:1
+load:0x3fce2820,len:0x1188
+load:0x403c8700,len:0x4
+load:0x403c8704,len:0xbf0
+load:0x403cb700,len:0x30e4
+entry 0x403c88ac
+[CFG] using secrets.h (ssid='<SSID>' host=app.coreiot.io:1883)
+[MAIN] greenhouse-node1 v1.0.0 boot
+[LED] heater=0 (auto)
+[AI] model 6620 B float32, arena 8192 B used 984 B
+[AI] WARNING: DEMO model (synthetic data) - retrain with real data before reporting
+[WIFI] connecting to '<SSID>' (attempt 1)
+[NOW] ready, self=80:B5:4E:DE:ED:B8 peer=80:B5:4E:DF:FD:AC ch=1
+[WEB] server on port 80
+[SENSOR] DHT20 read failed rc=-100 streak=1
+[SENSOR] seq=1 T=-40.0 H=0.0 soil=78% raw=2289
+[NOW] RTT seq=2 rtt_us=29033
+[SENSOR] DHT20 recovered after 1 failures
+[SENSOR] seq=2 T=31.4 H=68.7 soil=79% raw=2272
+[WIFI] connected ip=172.20.10.3 rssi=-60 ch=6
+[MQTT] connected, subscribe RPC ok
+[MQTT] telemetry sent: {"temperature":31.4,"humidity":68.7,"soil":79,"sensor_fault":false,"heater":0,"auto":true,"rssi":-60,"heap":179952,"uptime":3,"fw_version":"1.0.0"}
+[NOW] RTT seq=3 rtt_us=3321
+[SENSOR] seq=3 T=31.4 H=68.6 soil=78% raw=2283
+[SENSOR] seq=4 T=31.4 H=68.5 soil=78% raw=2281
+[NOW] RTT seq=4 rtt_us=3424
+[SENSOR] seq=5 T=31.4 H=68.4 soil=78% raw=2295
+[AI] class=3 raw=3 p=0.99 t_us=603 seq=5
+[NOW] RTT seq=5 rtt_us=3946
+[MQTT] telemetry sent: {"ai_class":3,"sensor_fault":true,"heater":0,"auto":true,"rssi":-60,"heap":182840,"uptime":8,"fw_version":"1.0.0"}
+[STATS] up=10s heap=184056 minheap=177964 stack_free: sensor=1824 display=2048 led=2084 coreiot=4740 espnow=1960 tinyml=5836 web=6188
+[SENSOR] seq=6 T=31.4 H=68.3 soil=77% raw=2298
+[AI] class=2 raw=2 p=0.97 t_us=304 seq=6
+[NOW] stats sent=5 acked=4 ack_rate=80% rtt_avg_us=9931 rtt_max_us=29033 send_err=1 ack_bad=0 bad_len=0
+[NOW] RTT seq=6 rtt_us=4009
+[SENSOR] seq=7 T=31.4 H=68.3 soil=77% raw=2305
+[AI] class=2 raw=2 p=0.97 t_us=303 seq=7
+[NOW] RTT seq=7 rtt_us=3387
+[MQTT] telemetry sent: {"temperature":31.4,"humidity":68.3,"soil":77,"ai_class":2,"sensor_fault":false,"heater":0,"auto":true,"rssi":-63,"heap":182736,"uptime":13,"fw_version":"1.0.0"}
+[SENSOR] seq=8 T=31.4 H=68.2 soil=77% raw=2313
+[AI] class=2 raw=2 p=0.97 t_us=306 seq=8
+[NOW] RTT seq=8 rtt_us=3310
+[SENSOR] seq=9 T=31.4 H=68.2 soil=77% raw=2313
+[AI] class=2 raw=2 p=0.97 t_us=304 seq=9
+[NOW] RTT seq=9 rtt_us=13348
+[SENSOR] seq=10 T=31.4 H=68.2 soil=77% raw=2320
+[AI] class=2 raw=2 p=0.97 t_us=313 seq=10
+[NOW] RTT seq=10 rtt_us=4197
+[MQTT] telemetry sent: {"temperature":31.4,"humidity":68.2,"soil":77,"ai_class":2,"sensor_fault":false,"heater":0,"auto":true,"rssi":-62,"heap":182736,"uptime":18,"fw_version":"1.0.0"}
+[STATS] up=20s heap=184056 minheap=177964 stack_free: sensor=1824 display=2048 led=2084 coreiot=4740 espnow=1960 tinyml=5836 web=6188
+[SENSOR] seq=11 T=31.4 H=68.1 soil=76% raw=2323
+[AI] class=2 raw=2 p=0.97 t_us=307 seq=11
+[NOW] stats sent=10 acked=9 ack_rate=90% rtt_avg_us=5650 rtt_max_us=13348 send_err=1 ack_bad=0 bad_len=0
+[NOW] RTT seq=11 rtt_us=3267
+[AI] class=2 raw=2 p=0.97 t_us=307 seq=12
+[SENSOR] seq=12 T=31.4 H=68.1 soil=77% raw=2306
+[NOW] RTT seq=12 rtt_us=3594
+[MQTT] telemetry sent: {"temperature":31.4,"humidity":68.1,"soil":77,"ai_class":2,"sensor_fault":false,"heater":0,"auto":true,"rssi":-60,"heap":182736,"uptime":23,"fw_version":"1.0.0"}
+[SENSOR] seq=13 T=31.4 H=67.9 soil=76% raw=2324
+[AI] class=2 raw=2 p=0.97 t_us=273 seq=13
+[NOW] RTT seq=13 rtt_us=3349
+[SENSOR] seq=14 T=31.4 H=67.9 soil=76% raw=2330
+[AI] class=2 raw=2 p=0.97 t_us=308 seq=14
+[NOW] RTT seq=14 rtt_us=3741
+[SENSOR] seq=15 T=31.4 H=67.9 soil=76% raw=2334
+[AI] class=2 raw=2 p=0.97 t_us=310 seq=15
+[NOW] RTT seq=15 rtt_us=3277
+[MQTT] telemetry sent: {"temperature":31.4,"humidity":67.9,"soil":76,"ai_class":2,"sensor_fault":false,"heater":0,"auto":true,"rssi":-60,"heap":182736,"uptime":28,"fw_version":"1.0.0"}
+[STATS] up=30s heap=184056 minheap=177964 stack_free: sensor=1824 display=2048 led=2084 coreiot=4740 espnow=1960 tinyml=5836 web=6188
+[SENSOR] seq=16 T=31.4 H=67.9 soil=76% raw=2327
+[AI] class=2 raw=2 p=0.97 t_us=306 seq=16
+[NOW] stats sent=15 acked=14 ack_rate=93% rtt_avg_us=3445 rtt_max_us=3741 send_err=1 ack_bad=0 bad_len=0
+[NOW] RTT seq=16 rtt_us=4437
+[SENSOR] seq=17 T=31.4 H=67.9 soil=76% raw=2322
+[AI] class=2 raw=2 p=0.96 t_us=311 seq=17
+[NOW] RTT seq=17 rtt_us=5095
+[MQTT] telemetry sent: {"temperature":31.4,"humidity":67.9,"soil":76,"ai_class":2,"sensor_fault":false,"heater":0,"auto":true,"rssi":-59,"heap":182736,"uptime":33,"fw_version":"1.0.0"}
+[SENSOR] seq=18 T=31.4 H=67.9 soil=76% raw=2325
+[AI] class=2 raw=2 p=0.96 t_us=307 seq=18
+[NOW] RTT seq=18 rtt_us=5894
+[SENSOR] seq=19 T=31.4 H=67.9 soil=76% raw=2323
+[AI] class=2 raw=2 p=0.96 t_us=307 seq=19
+[NOW] RTT seq=19 rtt_us=4904
+[NOW] RTT seq=20 rtt_us=3310
+[SENSOR] seq=20 T=31.4 H=67.8 soil=76% raw=2325
+[AI] class=2 raw=2 p=0.96 t_us=295 seq=20
+[MQTT] telemetry sent: {"temperature":31.4,"humidity":67.8,"soil":76,"ai_class":2,"sensor_fault":false,"heater":0,"auto":true,"rssi":-61,"heap":182736,"uptime":38,"fw_version":"1.0.0"}
+[STATS] up=40s heap=184056 minheap=177704 stack_free: sensor=1824 display=2048 led=2084 coreiot=4740 espnow=1960 tinyml=5836 web=6188
+[NOW] stats sent=20 acked=19 ack_rate=95% rtt_avg_us=4728 rtt_max_us=5894 send_err=1 ack_bad=0 bad_len=0
+[NOW] RTT seq=21 rtt_us=3355
+[SENSOR] seq=21 T=31.4 H=67.8 soil=76% raw=2322
+[AI] class=2 raw=2 p=0.96 t_us=299 seq=21
+[NOW] RTT seq=22 rtt_us=3247
+[SENSOR] seq=22 T=31.4 H=68.1 soil=77% raw=2298
+[AI] class=2 raw=2 p=0.96 t_us=297 seq=22
+[MQTT] telemetry sent: {"temperature":31.4,"humidity":68.1,"soil":77,"ai_class":2,"sensor_fault":false,"heater":0,"auto":true,"rssi":-65,"heap":182736,"uptime":43,"fw_version":"1.0.0"}
+[NOW] RTT seq=23 rtt_us=9800
+[SENSOR] seq=23 T=31.4 H=68.7 soil=77% raw=2299
+[AI] class=2 raw=2 p=0.97 t_us=296 seq=23
+[NOW] RTT seq=24 rtt_us=3608
+[SENSOR] seq=24 T=31.4 H=68.7 soil=77% raw=2300
+[AI] class=2 raw=2 p=0.97 t_us=298 seq=24
+[SENSOR] seq=25 T=31.4 H=68.5 soil=78% raw=2283
+[AI] class=2 raw=2 p=0.97 t_us=305 seq=25
+[NOW] RTT seq=25 rtt_us=15913
+[MQTT] telemetry sent: {"temperature":31.4,"humidity":68.5,"soil":78,"ai_class":2,"sensor_fault":false,"heater":0,"auto":true,"rssi":-67,"heap":182736,"uptime":48,"fw_version":"1.0.0"}
+[STATS] up=50s heap=184056 minheap=177704 stack_free: sensor=1824 display=2048 led=2084 coreiot=4740 espnow=1960 tinyml=5836 web=6188
+[SENSOR] seq=26 T=31.4 H=68.4 soil=78% raw=2279
+[AI] class=2 raw=2 p=0.97 t_us=308 seq=26
+[NOW] stats sent=25 acked=24 ack_rate=96% rtt_avg_us=7184 rtt_max_us=15913 send_err=1 ack_bad=0 bad_len=0
+[NOW] RTT seq=26 rtt_us=3314
+[SENSOR] seq=27 T=31.4 H=68.3 soil=78% raw=2279
+[AI] class=2 raw=2 p=0.97 t_us=311 seq=27
+[NOW] RTT seq=27 rtt_us=3298
+[MQTT] telemetry sent: {"temperature":31.4,"humidity":68.3,"soil":78,"ai_class":2,"sensor_fault":false,"heater":0,"auto":true,"rssi":-70,"heap":182736,"uptime":53,"fw_version":"1.0.0"}
+[SENSOR] seq=28 T=31.4 H=68.2 soil=78% raw=2277
+[AI] class=2 raw=2 p=0.97 t_us=311 seq=28
+[NOW] RTT seq=28 rtt_us=4877
+[SENSOR] seq=29 T=31.3 H=68.2 soil=78% raw=2284
+[AI] class=2 raw=2 p=0.97 t_us=310 seq=29
+[NOW] RTT seq=29 rtt_us=4609
+[SENSOR] seq=30 T=31.4 H=68.2 soil=77% raw=2298
+[AI] class=2 raw=2 p=0.97 t_us=303 seq=30
+[NOW] RTT seq=30 rtt_us=3603
+[MQTT] telemetry sent: {"temperature":31.4,"humidity":68.2,"soil":77,"ai_class":2,"sensor_fault":false,"heater":0,"auto":true,"rssi":-72,"heap":182736,"uptime":58,"fw_version":"1.0.0"}
+[STATS] up=60s heap=184056 minheap=177704 stack_free: sensor=1824 display=2048 led=2084 coreiot=4740 espnow=1960 tinyml=5836 web=6188
+[SENSOR] seq=31 T=31.4 H=68.1 soil=77% raw=2298
+[AI] class=2 raw=2 p=0.97 t_us=310 seq=31
+[NOW] stats sent=30 acked=29 ack_rate=96% rtt_avg_us=3940 rtt_max_us=4877 send_err=1 ack_bad=0 bad_len=0
+[NOW] RTT seq=31 rtt_us=10616
+[SENSOR] seq=32 T=31.4 H=68.3 soil=77% raw=2298
+[AI] class=2 raw=2 p=0.97 t_us=311 seq=32
+[NOW] RTT seq=32 rtt_us=3385
+[MQTT] telemetry sent: {"temperature":31.4,"humidity":68.3,"soil":77,"ai_class":2,"sensor_fault":false,"heater":0,"auto":true,"rssi":-69,"heap":182736,"uptime":63,"fw_version":"1.0.0"}
+[SENSOR] seq=33 T=31.4 H=68.5 soil=77% raw=2302
+[AI] class=2 raw=2 p=0.97 t_us=312 seq=33
+[NOW] RTT seq=33 rtt_us=3250
+[SENSOR] seq=34 T=31.4 H=68.5 soil=77% raw=2315
+[AI] class=2 raw=2 p=0.97 t_us=307 seq=34
+[NOW] RTT seq=34 rtt_us=4299
+[SENSOR] seq=35 T=31.4 H=68.6 soil=77% raw=2315
+[AI] class=2 raw=2 p=0.97 t_us=309 seq=35
+[NOW] RTT seq=35 rtt_us=8711
+[MQTT] telemetry sent: {"temperature":31.4,"humidity":68.6,"soil":77,"ai_class":2,"sensor_fault":false,"heater":0,"auto":true,"rssi":-73,"heap":182736,"uptime":68,"fw_version":"1.0.0"}
+[STATS] up=70s heap=184056 minheap=177704 stack_free: sensor=1824 display=2048 led=2084 coreiot=4740 espnow=1960 tinyml=5836 web=6188
+[SENSOR] seq=36 T=31.4 H=68.4 soil=76% raw=2329
+[AI] class=2 raw=2 p=0.97 t_us=309 seq=36
+[NOW] stats sent=35 acked=34 ack_rate=97% rtt_avg_us=6052 rtt_max_us=10616 send_err=1 ack_bad=0 bad_len=0
+[NOW] RTT seq=36 rtt_us=5708
+[SENSOR] seq=37 T=31.4 H=68.3 soil=76% raw=2333
+[AI] class=2 raw=2 p=0.97 t_us=311 seq=37
+[NOW] RTT seq=37 rtt_us=4489
+[MQTT] telemetry sent: {"temperature":31.4,"humidity":68.3,"soil":76,"ai_class":2,"sensor_fault":false,"heater":0,"auto":true,"rssi":-66,"heap":182736,"uptime":73,"fw_version":"1.0.0"}
+[SENSOR] seq=38 T=31.4 H=68.4 soil=76% raw=2330
+[AI] class=2 raw=2 p=0.97 t_us=311 seq=38
+[NOW] RTT seq=38 rtt_us=5618
+[NOW] RTT seq=39 rtt_us=7888
+[SENSOR] seq=39 T=31.4 H=68.5 soil=76% raw=2331
+[AI] class=2 raw=2 p=0.97 t_us=294 seq=39
+[NOW] RTT seq=40 rtt_us=3325
+[SENSOR] seq=40 T=31.4 H=68.6 soil=76% raw=2333
+[AI] class=2 raw=2 p=0.97 t_us=296 seq=40
+[MQTT] telemetry sent: {"temperature":31.4,"humidity":68.6,"soil":76,"ai_class":2,"sensor_fault":false,"heater":0,"auto":true,"rssi":-79,"heap":182736,"uptime":78,"fw_version":"1.0.0"}
+[STATS] up=80s heap=184056 minheap=177704 stack_free: sensor=1824 display=2048 led=2084 coreiot=4740 espnow=1960 tinyml=5836 web=6188
+[NOW] stats sent=40 acked=39 ack_rate=97% rtt_avg_us=5405 rtt_max_us=7888 send_err=1 ack_bad=0 bad_len=0
+[NOW] RTT seq=41 rtt_us=3365
+[SENSOR] seq=41 T=31.4 H=68.5 soil=76% raw=2325
+[AI] class=2 raw=2 p=0.97 t_us=300 seq=41
+[NOW] RTT seq=42 rtt_us=4028
+[SENSOR] seq=42 T=31.4 H=68.6 soil=76% raw=2331
+[AI] class=2 raw=2 p=0.97 t_us=297 seq=42
+[MQTT] telemetry sent: {"temperature":31.4,"humidity":68.6,"soil":76,"ai_class":2,"sensor_fault":false,"heater":0,"auto":true,"rssi":-66,"heap":182736,"uptime":83,"fw_version":"1.0.0"}
+[NOW] RTT seq=43 rtt_us=3376
+[SENSOR] seq=43 T=31.4 H=68.7 soil=76% raw=2327
+[AI] class=2 raw=2 p=0.97 t_us=296 seq=43
+[NOW] RTT seq=44 rtt_us=7530
+[SENSOR] seq=44 T=31.4 H=68.6 soil=76% raw=2337
+[AI] class=2 raw=2 p=0.97 t_us=300 seq=44
+[SENSOR] seq=45 T=31.4 H=68.6 soil=76% raw=2338
+[AI] class=2 raw=2 p=0.97 t_us=308 seq=45
+[NOW] RTT seq=45 rtt_us=5409
+[MQTT] telemetry sent: {"temperature":31.4,"humidity":68.6,"soil":76,"ai_class":2,"sensor_fault":false,"heater":0,"auto":true,"rssi":-60,"heap":182736,"uptime":88,"fw_version":"1.0.0"}
+[STATS] up=90s heap=184056 minheap=177704 stack_free: sensor=1824 display=2048 led=2084 coreiot=4740 espnow=1960 tinyml=5836 web=6188
+[SENSOR] seq=46 T=31.4 H=68.4 soil=76% raw=2334
+[AI] class=2 raw=2 p=0.97 t_us=311 seq=46
+[NOW] stats sent=45 acked=44 ack_rate=97% rtt_avg_us=4741 rtt_max_us=7530 send_err=1 ack_bad=0 bad_len=0
+[NOW] RTT seq=46 rtt_us=10575
+[SENSOR] seq=47 T=31.4 H=68.2 soil=76% raw=2325
+[AI] class=2 raw=2 p=0.97 t_us=307 seq=47
+[NOW] RTT seq=47 rtt_us=4560
+[MQTT] telemetry sent: {"temperature":31.4,"humidity":68.2,"soil":76,"ai_class":2,"sensor_fault":false,"heater":0,"auto":true,"rssi":-63,"heap":182736,"uptime":93,"fw_version":"1.0.0"}
+[SENSOR] seq=48 T=31.4 H=68.0 soil=76% raw=2329
+[AI] class=2 raw=2 p=0.97 t_us=307 seq=48
+[NOW] RTT seq=48 rtt_us=4509
+[SENSOR] seq=49 T=31.4 H=68.0 soil=76% raw=2327
+[AI] class=2 raw=2 p=0.97 t_us=312 seq=49
+[NOW] RTT seq=49 rtt_us=6055
+[SENSOR] seq=50 T=31.4 H=67.9 soil=76% raw=2328
+[AI] class=2 raw=2 p=0.97 t_us=311 seq=50
+[NOW] RTT seq=50 rtt_us=3910
+[MQTT] telemetry sent: {"temperature":31.4,"humidity":67.9,"soil":76,"ai_class":2,"sensor_fault":false,"heater":0,"auto":true,"rssi":-63,"heap":182736,"uptime":98,"fw_version":"1.0.0"}
+[STATS] up=100s heap=184056 minheap=177704 stack_free: sensor=1824 display=2048 led=2084 coreiot=4740 espnow=1960 tinyml=5836 web=6188
+[SENSOR] seq=51 T=31.4 H=67.9 soil=76% raw=2323
+[AI] class=2 raw=2 p=0.97 t_us=311 seq=51
+[NOW] stats sent=50 acked=49 ack_rate=98% rtt_avg_us=5921 rtt_max_us=10575 send_err=1 ack_bad=0 bad_len=0
+[NOW] RTT seq=51 rtt_us=3977
+[SENSOR] seq=52 T=31.4 H=67.8 soil=76% raw=2325
+[AI] class=2 raw=2 p=0.96 t_us=314 seq=52
+[NOW] RTT seq=52 rtt_us=5337
+[MQTT] telemetry sent: {"temperature":31.4,"humidity":67.8,"soil":76,"ai_class":2,"sensor_fault":false,"heater":0,"auto":true,"rssi":-63,"heap":182736,"uptime":103,"fw_version":"1.0.0"}
+[SENSOR] seq=53 T=31.4 H=67.8 soil=76% raw=2325
+[AI] class=2 raw=2 p=0.96 t_us=297 seq=53
+[NOW] RTT seq=53 rtt_us=4430
+[SENSOR] seq=54 T=31.4 H=67.8 soil=76% raw=2325
+[AI] class=2 raw=2 p=0.96 t_us=298 seq=54
+[NOW] RTT seq=54 rtt_us=3360
+[SENSOR] seq=55 T=31.4 H=67.8 soil=76% raw=2321
+[AI] class=2 raw=2 p=0.96 t_us=296 seq=55
+[NOW] RTT seq=55 rtt_us=6696
+[MQTT] telemetry sent: {"temperature":31.4,"humidity":67.8,"soil":76,"ai_class":2,"sensor_fault":false,"heater":0,"auto":true,"rssi":-64,"heap":182736,"uptime":108,"fw_version":"1.0.0"}
+[STATS] up=110s heap=184056 minheap=177704 stack_free: sensor=1824 display=2048 led=2084 coreiot=4740 espnow=1960 tinyml=5836 web=6188
+[SENSOR] seq=56 T=31.4 H=67.7 soil=76% raw=2325
+[AI] class=2 raw=2 p=0.96 t_us=174 seq=56
+[NOW] stats sent=55 acked=54 ack_rate=98% rtt_avg_us=4760 rtt_max_us=6696 send_err=1 ack_bad=0 bad_len=0
+[NOW] RTT seq=56 rtt_us=3752
+[SENSOR] seq=57 T=31.4 H=67.8 soil=76% raw=2326
+[AI] class=2 raw=2 p=0.96 t_us=309 seq=57
+[NOW] RTT seq=57 rtt_us=7594
+[MQTT] telemetry sent: {"temperature":31.4,"humidity":67.8,"soil":76,"ai_class":2,"sensor_fault":false,"heater":0,"auto":true,"rssi":-60,"heap":182736,"uptime":113,"fw_version":"1.0.0"}
+[SENSOR] seq=58 T=31.4 H=67.7 soil=76% raw=2327
+[AI] class=2 raw=2 p=0.96 t_us=308 seq=58
+[NOW] RTT seq=58 rtt_us=6798
+[NOW] RTT seq=59 rtt_us=4309
+[SENSOR] seq=59 T=31.4 H=67.7 soil=76% raw=2322
+[AI] class=2 raw=2 p=0.96 t_us=299 seq=59
+[NOW] RTT seq=60 rtt_us=3374
+[SENSOR] seq=60 T=31.4 H=67.7 soil=76% raw=2323
+[AI] class=2 raw=2 p=0.96 t_us=302 seq=60
+[MQTT] telemetry sent: {"temperature":31.4,"humidity":67.7,"soil":76,"ai_class":2,"sensor_fault":false,"heater":0,"auto":true,"rssi":-61,"heap":182736,"uptime":118,"fw_version":"1.0.0"}
+[STATS] up=120s heap=184056 minheap=177704 stack_free: sensor=1824 display=2048 led=2084 coreiot=4740 espnow=1960 tinyml=5836 web=6188
+[NOW] stats sent=60 acked=59 ack_rate=98% rtt_avg_us=5165 rtt_max_us=7594 send_err=1 ack_bad=0 bad_len=0
+[NOW] RTT seq=61 rtt_us=3754
+[SENSOR] seq=61 T=31.4 H=67.6 soil=77% raw=2320
+[AI] class=2 raw=2 p=0.96 t_us=294 seq=61
+[NOW] RTT seq=62 rtt_us=3327
+[SENSOR] seq=62 T=31.4 H=67.6 soil=76% raw=2323
+[AI] class=2 raw=2 p=0.96 t_us=299 seq=62
+[MQTT] telemetry sent: {"temperature":31.4,"humidity":67.6,"soil":76,"ai_class":2,"sensor_fault":false,"heater":0,"auto":true,"rssi":-63,"heap":182760,"uptime":123,"fw_version":"1.0.0"}
+[NOW] RTT seq=63 rtt_us=3292
+[SENSOR] seq=63 T=31.4 H=67.6 soil=76% raw=2324
+[AI] class=2 raw=2 p=0.96 t_us=296 seq=63
+[NOW] RTT seq=64 rtt_us=3308
+[SENSOR] seq=64 T=31.4 H=67.6 soil=77% raw=2320
+[AI] class=2 raw=2 p=0.96 t_us=297 seq=64
+[NOW] RTT seq=65 rtt_us=5026
+[SENSOR] seq=65 T=31.4 H=67.6 soil=76% raw=2327
+[AI] class=2 raw=2 p=0.96 t_us=294 seq=65
+[MQTT] telemetry sent: {"temperature":31.4,"humidity":67.6,"soil":76,"ai_class":2,"sensor_fault":false,"heater":0,"auto":true,"rssi":-63,"heap":182760,"uptime":128,"fw_version":"1.0.0"}
+[STATS] up=130s heap=184088 minheap=177704 stack_free: sensor=1824 display=2048 led=2084 coreiot=4740 espnow=1960 tinyml=5836 web=6188
+[NOW] stats sent=65 acked=64 ack_rate=98% rtt_avg_us=3741 rtt_max_us=5026 send_err=1 ack_bad=0 bad_len=0
+[SENSOR] seq=66 T=31.4 H=67.7 soil=76% raw=2333
+[AI] class=2 raw=2 p=0.96 t_us=303 seq=66
+[NOW] RTT seq=66 rtt_us=7567
+[SENSOR] seq=67 T=31.3 H=67.7 soil=76% raw=2335
+[AI] class=2 raw=2 p=0.96 t_us=310 seq=67
+[NOW] RTT seq=67 rtt_us=3352
+[MQTT] telemetry sent: {"temperature":31.3,"humidity":67.7,"soil":76,"ai_class":2,"sensor_fault":false,"heater":0,"auto":true,"rssi":-62,"heap":182760,"uptime":133,"fw_version":"1.0.0"}
+[SENSOR] seq=68 T=31.4 H=67.7 soil=76% raw=2334
+[AI] class=2 raw=2 p=0.96 t_us=301 seq=68
+[NOW] RTT seq=68 rtt_us=3406
+[SENSOR] seq=69 T=31.4 H=67.7 soil=76% raw=2342
+[AI] class=2 raw=2 p=0.96 t_us=310 seq=69
+[NOW] RTT seq=69 rtt_us=5571
+[SENSOR] seq=70 T=31.3 H=67.7 soil=76% raw=2342
+[AI] class=2 raw=2 p=0.96 t_us=309 seq=70
+[NOW] RTT seq=70 rtt_us=9167
+[MQTT] telemetry sent: {"temperature":31.3,"humidity":67.7,"soil":76,"ai_class":2,"sensor_fault":false,"heater":0,"auto":true,"rssi":-62,"heap":182760,"uptime":138,"fw_version":"1.0.0"}
+[STATS] up=140s heap=184088 minheap=177704 stack_free: sensor=1824 display=2048 led=2084 coreiot=4740 espnow=1960 tinyml=5836 web=6188
+[SENSOR] seq=71 T=31.3 H=67.7 soil=76% raw=2336
+[AI] class=2 raw=2 p=0.96 t_us=307 seq=71
+[NOW] stats sent=70 acked=69 ack_rate=98% rtt_avg_us=5812 rtt_max_us=9167 send_err=1 ack_bad=0 bad_len=0
+[NOW] RTT seq=71 rtt_us=14003
+[SENSOR] seq=72 T=31.3 H=67.8 soil=76% raw=2327
+[AI] class=2 raw=2 p=0.96 t_us=309 seq=72
+[NOW] RTT seq=72 rtt_us=3433
+[MQTT] telemetry sent: {"temperature":31.3,"humidity":67.8,"soil":76,"ai_class":2,"sensor_fault":false,"heater":0,"auto":true,"rssi":-61,"heap":182760,"uptime":143,"fw_version":"1.0.0"}
+[SENSOR] seq=73 T=31.3 H=67.8 soil=76% raw=2327
+[AI] class=2 raw=2 p=0.96 t_us=307 seq=73
+[NOW] RTT seq=73 rtt_us=3455
+[SENSOR] seq=74 T=31.3 H=67.8 soil=76% raw=2325
+[AI] class=2 raw=2 p=0.96 t_us=307 seq=74
+[NOW] RTT seq=74 rtt_us=3735
+[SENSOR] seq=75 T=31.3 H=67.9 soil=76% raw=2325
+[AI] class=2 raw=2 p=0.96 t_us=308 seq=75
+[NOW] RTT seq=75 rtt_us=7076
+[MQTT] telemetry sent: {"temperature":31.3,"humidity":67.9,"soil":76,"ai_class":2,"sensor_fault":false,"heater":0,"auto":true,"rssi":-61,"heap":182760,"uptime":148,"fw_version":"1.0.0"}
+[STATS] up=150s heap=184088 minheap=177704 stack_free: sensor=1824 display=2048 led=2084 coreiot=4740 espnow=1960 tinyml=5836 web=6188
+[SENSOR] seq=76 T=31.3 H=67.9 soil=76% raw=2329
+[AI] class=2 raw=2 p=0.96 t_us=309 seq=76
+[NOW] stats sent=75 acked=74 ack_rate=98% rtt_avg_us=6340 rtt_max_us=14003 send_err=1 ack_bad=0 bad_len=0
+[NOW] RTT seq=76 rtt_us=3383
+[SENSOR] seq=77 T=31.3 H=67.9 soil=76% raw=2336
+[AI] class=2 raw=2 p=0.96 t_us=309 seq=77
+[NOW] RTT seq=77 rtt_us=5010
+[MQTT] telemetry sent: {"temperature":31.3,"humidity":67.9,"soil":76,"ai_class":2,"sensor_fault":false,"heater":0,"auto":true,"rssi":-60,"heap":182760,"uptime":153,"fw_version":"1.0.0"}
+[SENSOR] seq=78 T=31.3 H=68.0 soil=76% raw=2331
+[AI] class=2 raw=2 p=0.96 t_us=309 seq=78
+[NOW] RTT seq=78 rtt_us=3349
+[SENSOR] seq=79 T=31.3 H=67.9 soil=76% raw=2332
+[AI] class=2 raw=2 p=0.96 t_us=307 seq=79
+[NOW] RTT seq=79 rtt_us=5290
+[NOW] RTT seq=80 rtt_us=3376
+[SENSOR] seq=80 T=31.3 H=67.9 soil=76% raw=2336
+[AI] class=2 raw=2 p=0.96 t_us=298 seq=80
+[MQTT] telemetry sent: {"temperature":31.3,"humidity":67.9,"soil":76,"ai_class":2,"sensor_fault":false,"heater":0,"auto":true,"rssi":-61,"heap":182760,"uptime":158,"fw_version":"1.0.0"}
+[STATS] up=160s heap=184088 minheap=177704 stack_free: sensor=1824 display=2048 led=2084 coreiot=4740 espnow=1960 tinyml=5836 web=6188
+[NOW] stats sent=80 acked=79 ack_rate=98% rtt_avg_us=4081 rtt_max_us=5290 send_err=1 ack_bad=0 bad_len=0
+[NOW] RTT seq=81 rtt_us=3712
+[SENSOR] seq=81 T=31.3 H=67.9 soil=76% raw=2331
+[AI] class=2 raw=2 p=0.96 t_us=298 seq=81
+[NOW] RTT seq=82 rtt_us=3312
+[SENSOR] seq=82 T=31.3 H=67.9 soil=76% raw=2325
+[AI] class=2 raw=2 p=0.96 t_us=293 seq=82
+[MQTT] telemetry sent: {"temperature":31.3,"humidity":67.9,"soil":76,"ai_class":2,"sensor_fault":false,"heater":0,"auto":true,"rssi":-60,"heap":182760,"uptime":163,"fw_version":"1.0.0"}
+[NOW] RTT seq=83 rtt_us=3374
+[SENSOR] seq=83 T=31.3 H=67.9 soil=77% raw=2319
+[AI] class=2 raw=2 p=0.96 t_us=302 seq=83
+[NOW] RTT seq=84 rtt_us=4473
+[SENSOR] seq=84 T=31.3 H=68.0 soil=77% raw=2317
+[AI] class=2 raw=2 p=0.96 t_us=301 seq=84
+[NOW] RTT seq=85 rtt_us=3327
+[SENSOR] seq=85 T=31.3 H=68.0 soil=77% raw=2313
+[AI] class=2 raw=2 p=0.96 t_us=300 seq=85
+[MQTT] telemetry sent: {"temperature":31.3,"humidity":68,"soil":77,"ai_class":2,"sensor_fault":false,"heater":0,"auto":true,"rssi":-63,"heap":182760,"uptime":168,"fw_version":"1.0.0"}
+[STATS] up=170s heap=184088 minheap=177704 stack_free: sensor=1824 display=2048 led=2084 coreiot=4740 espnow=1960 tinyml=5836 web=6188
+[NOW] stats sent=85 acked=84 ack_rate=98% rtt_avg_us=3639 rtt_max_us=4473 send_err=1 ack_bad=0 bad_len=0
+[NOW] RTT seq=86 rtt_us=3956
+[SENSOR] seq=86 T=31.3 H=68.0 soil=77% raw=2315
+[AI] class=2 raw=2 p=0.96 t_us=294 seq=86
+[AI] class=2 raw=2 p=0.96 t_us=269 seq=87
+[SENSOR] seq=87 T=31.3 H=68.0 soil=76% raw=2324
+[NOW] RTT seq=87 rtt_us=4543
+[MQTT] telemetry sent: {"temperature":31.3,"humidity":68,"soil":76,"ai_class":2,"sensor_fault":false,"heater":0,"auto":true,"rssi":-62,"heap":182760,"uptime":173,"fw_version":"1.0.0"}
+[SENSOR] seq=88 T=31.3 H=68.0 soil=76% raw=2326
+[AI] class=2 raw=2 p=0.96 t_us=308 seq=88
+[NOW] RTT seq=88 rtt_us=3368
+[SENSOR] seq=89 T=31.3 H=68.0 soil=76% raw=2331
+[AI] class=2 raw=2 p=0.96 t_us=295 seq=89
+[NOW] RTT seq=89 rtt_us=3644
+[SENSOR] seq=90 T=31.3 H=68.0 soil=76% raw=2329
+[AI] class=2 raw=2 p=0.96 t_us=300 seq=90
+[NOW] RTT seq=90 rtt_us=3538
+[MQTT] telemetry sent: {"temperature":31.3,"humidity":68,"soil":76,"ai_class":2,"sensor_fault":false,"heater":0,"auto":true,"rssi":-60,"heap":182760,"uptime":178,"fw_version":"1.0.0"}
+[STATS] up=180s heap=184088 minheap=177704 stack_free: sensor=1824 display=2048 led=2084 coreiot=4740 espnow=1960 tinyml=5836 web=6188
+[SENSOR] seq=91 T=31.3 H=68.0 soil=76% raw=2333
+[AI] class=2 raw=2 p=0.96 t_us=299 seq=91
+[NOW] stats sent=90 acked=89 ack_rate=98% rtt_avg_us=3809 rtt_max_us=4543 send_err=1 ack_bad=0 bad_len=0
+[NOW] RTT seq=91 rtt_us=3382
+[SENSOR] seq=92 T=31.3 H=68.0 soil=76% raw=2334
+[AI] class=2 raw=2 p=0.96 t_us=303 seq=92
+[NOW] RTT seq=92 rtt_us=3506
+[MQTT] telemetry sent: {"temperature":31.3,"humidity":68,"soil":76,"ai_class":2,"sensor_fault":false,"heater":0,"auto":true,"rssi":-58,"heap":182760,"uptime":183,"fw_version":"1.0.0"}
+[SENSOR] seq=93 T=31.3 H=68.1 soil=76% raw=2329
+[AI] class=2 raw=2 p=0.96 t_us=304 seq=93
+[NOW] RTT seq=93 rtt_us=3401
+[SENSOR] seq=94 T=31.3 H=68.1 soil=76% raw=2330
+[AI] class=2 raw=2 p=0.96 t_us=289 seq=94
+[NOW] RTT seq=94 rtt_us=3393
+[SENSOR] seq=95 T=31.3 H=68.1 soil=76% raw=2327
+[AI] class=2 raw=2 p=0.96 t_us=331 seq=95
+[NOW] RTT seq=95 rtt_us=3392
+[MQTT] telemetry sent: {"temperature":31.3,"humidity":68.1,"soil":76,"ai_class":2,"sensor_fault":false,"heater":0,"auto":true,"rssi":-59,"heap":182760,"uptime":188,"fw_version":"1.0.0"}
+[STATS] up=190s heap=184088 minheap=177704 stack_free: sensor=1824 display=2048 led=2084 coreiot=4740 espnow=1960 tinyml=5836 web=6188
+[SENSOR] seq=96 T=31.3 H=68.1 soil=76% raw=2329
+[AI] class=2 raw=2 p=0.96 t_us=296 seq=96
+[NOW] stats sent=95 acked=94 ack_rate=98% rtt_avg_us=3414 rtt_max_us=3506 send_err=1 ack_bad=0 bad_len=0
+[NOW] RTT seq=96 rtt_us=7091
+[SENSOR] seq=97 T=31.3 H=68.1 soil=76% raw=2333
+[AI] class=2 raw=2 p=0.96 t_us=296 seq=97
+[NOW] RTT seq=97 rtt_us=3380
+[MQTT] telemetry sent: {"temperature":31.3,"humidity":68.1,"soil":76,"ai_class":2,"sensor_fault":false,"heater":0,"auto":true,"rssi":-60,"heap":182760,"uptime":193,"fw_version":"1.0.0"}
+[SENSOR] seq=98 T=31.3 H=68.1 soil=76% raw=2337
+[AI] class=2 raw=2 p=0.96 t_us=299 seq=98
+[NOW] RTT seq=98 rtt_us=5982
+[SENSOR] seq=99 T=31.3 H=68.1 soil=75% raw=2345
+[AI] class=2 raw=2 p=0.96 t_us=296 seq=99
+[NOW] RTT seq=99 rtt_us=3586
+[SENSOR] seq=100 T=31.3 H=68.2 soil=75% raw=2351
+[AI] class=2 raw=2 p=0.96 t_us=309 seq=100
+[NOW] RTT seq=100 rtt_us=3719
+[MQTT] telemetry sent: {"temperature":31.3,"humidity":68.2,"soil":75,"ai_class":2,"sensor_fault":false,"heater":0,"auto":true,"rssi":-60,"heap":182760,"uptime":198,"fw_version":"1.0.0"}
+[STATS] up=200s heap=184088 minheap=177704 stack_free: sensor=1824 display=2048 led=2084 coreiot=4740 espnow=1960 tinyml=5836 web=6188
+[SENSOR] seq=101 T=31.3 H=68.1 soil=75% raw=2354
+[AI] class=2 raw=2 p=0.96 t_us=311 seq=101
+[NOW] stats sent=100 acked=99 ack_rate=99% rtt_avg_us=4751 rtt_max_us=7091 send_err=1 ack_bad=0 bad_len=0
+[NOW] RTT seq=101 rtt_us=3305
+[SENSOR] seq=102 T=31.3 H=68.2 soil=75% raw=2354
+[AI] class=2 raw=2 p=0.96 t_us=309 seq=102
+[NOW] RTT seq=102 rtt_us=10183
+[MQTT] telemetry sent: {"temperature":31.3,"humidity":68.2,"soil":75,"ai_class":2,"sensor_fault":false,"heater":0,"auto":true,"rssi":-59,"heap":182760,"uptime":203,"fw_version":"1.0.0"}
+[SENSOR] seq=103 T=31.3 H=68.2 soil=75% raw=2354
+[AI] class=2 raw=2 p=0.96 t_us=307 seq=103
+[NOW] RTT seq=103 rtt_us=8975
+[NOW] RTT seq=104 rtt_us=3322
+[SENSOR] seq=104 T=31.3 H=68.2 soil=75% raw=2360
+[AI] class=2 raw=2 p=0.96 t_us=296 seq=104
+[NOW] RTT seq=105 rtt_us=3626
+[SENSOR] seq=105 T=31.3 H=68.2 soil=75% raw=2354
+[AI] class=2 raw=2 p=0.96 t_us=294 seq=105
+[MQTT] telemetry sent: {"temperature":31.3,"humidity":68.2,"soil":75,"ai_class":2,"sensor_fault":false,"heater":0,"auto":true,"rssi":-57,"heap":182760,"uptime":208,"fw_version":"1.0.0"}
+[STATS] up=210s heap=184088 minheap=177704 stack_free: sensor=1824 display=2048 led=2084 coreiot=4740 espnow=1960 tinyml=5836 web=6188
+[NOW] stats sent=105 acked=104 ack_rate=99% rtt_avg_us=5882 rtt_max_us=10183 send_err=1 ack_bad=0 bad_len=0
+[NOW] RTT seq=106 rtt_us=3440
+[SENSOR] seq=106 T=31.3 H=68.2 soil=75% raw=2350
+[AI] class=2 raw=2 p=0.96 t_us=292 seq=106
+[NOW] RTT seq=107 rtt_us=3578
+[SENSOR] seq=107 T=31.3 H=68.3 soil=75% raw=2349
+[AI] class=2 raw=2 p=0.96 t_us=296 seq=107
+[MQTT] telemetry sent: {"temperature":31.3,"humidity":68.3,"soil":75,"ai_class":2,"sensor_fault":false,"heater":0,"auto":true,"rssi":-59,"heap":182760,"uptime":213,"fw_version":"1.0.0"}
+[NOW] RTT seq=108 rtt_us=3333
+[SENSOR] seq=108 T=31.3 H=68.3 soil=75% raw=2347
+[AI] class=2 raw=2 p=0.96 t_us=262 seq=108
+[NOW] RTT seq=109 rtt_us=4069
+[SENSOR] seq=109 T=31.3 H=68.3 soil=75% raw=2355
+[AI] class=2 raw=2 p=0.97 t_us=299 seq=109
+[NOW] RTT seq=110 rtt_us=3530
+[SENSOR] seq=110 T=31.3 H=68.3 soil=75% raw=2356
+[AI] class=2 raw=2 p=0.97 t_us=293 seq=110
+[MQTT] telemetry sent: {"temperature":31.3,"humidity":68.3,"soil":75,"ai_class":2,"sensor_fault":false,"heater":0,"auto":true,"rssi":-59,"heap":182760,"uptime":218,"fw_version":"1.0.0"}
+[STATS] up=220s heap=184088 minheap=177704 stack_free: sensor=1824 display=2048 led=2084 coreiot=4740 espnow=1960 tinyml=5836 web=6188
+[NOW] stats sent=110 acked=109 ack_rate=99% rtt_avg_us=3590 rtt_max_us=4069 send_err=1 ack_bad=0 bad_len=0
+[NOW] RTT seq=111 rtt_us=5077
+[SENSOR] seq=111 T=31.3 H=68.3 soil=75% raw=2353
+[AI] class=2 raw=2 p=0.97 t_us=300 seq=111
+[NOW] RTT seq=112 rtt_us=3306
+[SENSOR] seq=112 T=31.3 H=68.3 soil=75% raw=2360
+[AI] class=2 raw=2 p=0.97 t_us=288 seq=112
+[MQTT] telemetry sent: {"temperature":31.3,"humidity":68.3,"soil":75,"ai_class":2,"sensor_fault":false,"heater":0,"auto":true,"rssi":-59,"heap":182760,"uptime":223,"fw_version":"1.0.0"}
+[SENSOR] seq=113 T=31.2 H=68.2 soil=75% raw=2363
+[AI] class=2 raw=2 p=0.97 t_us=309 seq=113
+[NOW] RTT seq=113 rtt_us=3525
+[SENSOR] seq=114 T=31.3 H=68.3 soil=75% raw=2358
+[AI] class=2 raw=2 p=0.97 t_us=311 seq=114
+[NOW] RTT seq=114 rtt_us=3885
+[SENSOR] seq=115 T=31.3 H=68.2 soil=74% raw=2368
+[AI] class=2 raw=2 p=0.96 t_us=309 seq=115
+[NOW] RTT seq=115 rtt_us=5040
+[MQTT] telemetry sent: {"temperature":31.3,"humidity":68.2,"soil":74,"ai_class":2,"sensor_fault":false,"heater":0,"auto":true,"rssi":-58,"heap":182760,"uptime":228,"fw_version":"1.0.0"}
+[STATS] up=230s heap=184088 minheap=177704 stack_free: sensor=1824 display=2048 led=2084 coreiot=4740 espnow=1816 tinyml=5836 web=6188
+[SENSOR] seq=116 T=31.3 H=68.3 soil=75% raw=2362
+[AI] class=2 raw=2 p=0.96 t_us=310 seq=116
+[NOW] stats sent=115 acked=114 ack_rate=99% rtt_avg_us=4166 rtt_max_us=5077 send_err=1 ack_bad=0 bad_len=0
+[NOW] RTT seq=116 rtt_us=5281
+[SENSOR] seq=117 T=31.3 H=68.3 soil=75% raw=2363
+[AI] class=2 raw=2 p=0.97 t_us=280 seq=117
+[NOW] RTT seq=117 rtt_us=3310
+[MQTT] telemetry sent: {"temperature":31.3,"humidity":68.3,"soil":75,"ai_class":2,"sensor_fault":false,"heater":0,"auto":true,"rssi":-58,"heap":182760,"uptime":233,"fw_version":"1.0.0"}
+[SENSOR] seq=118 T=31.3 H=68.3 soil=75% raw=2352
+[AI] class=2 raw=2 p=0.97 t_us=315 seq=118
+[NOW] RTT seq=118 rtt_us=3331
+[SENSOR] seq=119 T=31.2 H=68.3 soil=75% raw=2351
+[AI] class=2 raw=2 p=0.96 t_us=300 seq=119
+[NOW] RTT seq=119 rtt_us=3640
+[SENSOR] seq=120 T=31.2 H=68.3 soil=75% raw=2355
+[AI] class=2 raw=2 p=0.97 t_us=306 seq=120
+[NOW] RTT seq=120 rtt_us=3493
+[MQTT] telemetry sent: {"temperature":31.2,"humidity":68.3,"soil":75,"ai_class":2,"sensor_fault":false,"heater":0,"auto":true,"rssi":-60,"heap":182760,"uptime":238,"fw_version":"1.0.0"}
+[STATS] up=240s heap=184088 minheap=177704 stack_free: sensor=1824 display=2048 led=2084 coreiot=4740 espnow=1816 tinyml=5836 web=6188
+[SENSOR] seq=121 T=31.3 H=68.3 soil=75% raw=2350
+[AI] class=2 raw=2 p=0.97 t_us=307 seq=121
+[NOW] stats sent=120 acked=119 ack_rate=99% rtt_avg_us=3811 rtt_max_us=5281 send_err=1 ack_bad=0 bad_len=0
+[NOW] RTT seq=121 rtt_us=5914
+[SENSOR] seq=122 T=31.2 H=68.3 soil=75% raw=2351
+[AI] class=2 raw=2 p=0.97 t_us=307 seq=122
+[NOW] RTT seq=122 rtt_us=4215
+[MQTT] telemetry sent: {"temperature":31.2,"humidity":68.3,"soil":75,"ai_class":2,"sensor_fault":false,"heater":0,"auto":true,"rssi":-60,"heap":182760,"uptime":243,"fw_version":"1.0.0"}
+[SENSOR] seq=123 T=31.2 H=68.3 soil=75% raw=2348
+[AI] class=2 raw=2 p=0.97 t_us=307 seq=123
+[NOW] RTT seq=123 rtt_us=3305
+[SENSOR] seq=124 T=31.3 H=68.3 soil=76% raw=2340
+[AI] class=2 raw=2 p=0.97 t_us=308 seq=124
+[NOW] RTT seq=124 rtt_us=8270
+[SENSOR] seq=125 T=31.3 H=68.3 soil=76% raw=2340
+[AI] class=2 raw=2 p=0.97 t_us=310 seq=125
+[NOW] RTT seq=125 rtt_us=5052
+[MQTT] telemetry sent: {"temperature":31.3,"humidity":68.3,"soil":76,"ai_class":2,"sensor_fault":false,"heater":0,"auto":true,"rssi":-61,"heap":182760,"uptime":248,"fw_version":"1.0.0"}
+[STATS] up=250s heap=184088 minheap=177704 stack_free: sensor=1824 display=2048 led=2084 coreiot=4740 espnow=1816 tinyml=5836 web=6188
+[SENSOR] seq=126 T=31.2 H=68.3 soil=75% raw=2345
+[AI] class=2 raw=2 p=0.97 t_us=306 seq=126
+[NOW] stats sent=125 acked=124 ack_rate=99% rtt_avg_us=5351 rtt_max_us=8270 send_err=1 ack_bad=0 bad_len=0
+[NOW] RTT seq=126 rtt_us=5393
+[SENSOR] seq=127 T=31.2 H=68.3 soil=75% raw=2345
+[AI] class=2 raw=2 p=0.97 t_us=314 seq=127
+[NOW] RTT seq=127 rtt_us=5513
+[MQTT] telemetry sent: {"temperature":31.2,"humidity":68.3,"soil":75,"ai_class":2,"sensor_fault":false,"heater":0,"auto":true,"rssi":-58,"heap":182760,"uptime":253,"fw_version":"1.0.0"}
+[SENSOR] seq=128 T=31.3 H=68.3 soil=76% raw=2339
+[AI] class=2 raw=2 p=0.97 t_us=310 seq=128
+[NOW] RTT seq=128 rtt_us=3339
+[SENSOR] seq=129 T=31.2 H=68.3 soil=76% raw=2330
+[AI] class=2 raw=2 p=0.97 t_us=314 seq=129
+[NOW] RTT seq=129 rtt_us=3113
+[NOW] RTT seq=130 rtt_us=4352
+[SENSOR] seq=130 T=31.2 H=68.4 soil=76% raw=2331
+[AI] class=2 raw=2 p=0.97 t_us=294 seq=130
+[MQTT] telemetry sent: {"temperature":31.2,"humidity":68.4,"soil":76,"ai_class":2,"sensor_fault":false,"heater":0,"auto":true,"rssi":-61,"heap":182760,"uptime":258,"fw_version":"1.0.0"}
+[STATS] up=260s heap=184088 minheap=177704 stack_free: sensor=1824 display=2048 led=2084 coreiot=4740 espnow=1816 tinyml=5836 web=6188
+[NOW] stats sent=130 acked=129 ack_rate=99% rtt_avg_us=4342 rtt_max_us=5513 send_err=1 ack_bad=0 bad_len=0
+[NOW] RTT seq=131 rtt_us=3697
+[SENSOR] seq=131 T=31.2 H=68.4 soil=76% raw=2329
+[AI] class=2 raw=2 p=0.97 t_us=294 seq=131
+[NOW] RTT seq=132 rtt_us=5882
+[SENSOR] seq=132 T=31.2 H=68.4 soil=76% raw=2336
+[AI] class=2 raw=2 p=0.97 t_us=299 seq=132
+[MQTT] telemetry sent: {"temperature":31.2,"humidity":68.4,"soil":76,"ai_class":2,"sensor_fault":false,"heater":0,"auto":true,"rssi":-59,"heap":182760,"uptime":263,"fw_version":"1.0.0"}
+[NOW] RTT seq=133 rtt_us=3959
+[SENSOR] seq=133 T=31.2 H=68.4 soil=76% raw=2337
+[AI] class=2 raw=2 p=0.97 t_us=298 seq=133
+[NOW] RTT seq=134 rtt_us=3361
+[SENSOR] seq=134 T=31.2 H=68.4 soil=76% raw=2333
+[AI] class=2 raw=2 p=0.97 t_us=299 seq=134
+[NOW] RTT seq=135 rtt_us=5315
+[SENSOR] seq=135 T=31.2 H=68.4 soil=76% raw=2333
+[AI] class=2 raw=2 p=0.97 t_us=299 seq=135
+[MQTT] telemetry sent: {"temperature":31.2,"humidity":68.4,"soil":76,"ai_class":2,"sensor_fault":false,"heater":0,"auto":true,"rssi":-59,"heap":182760,"uptime":268,"fw_version":"1.0.0"}
+[STATS] up=270s heap=184088 minheap=177704 stack_free: sensor=1824 display=2048 led=2084 coreiot=4740 espnow=1816 tinyml=5836 web=6188
+[NOW] stats sent=135 acked=134 ack_rate=99% rtt_avg_us=4442 rtt_max_us=5882 send_err=1 ack_bad=0 bad_len=0
+[NOW] RTT seq=136 rtt_us=3741
+[SENSOR] seq=136 T=31.2 H=68.4 soil=76% raw=2335
+[AI] class=2 raw=2 p=0.97 t_us=221 seq=136
+[SENSOR] seq=137 T=31.2 H=68.4 soil=76% raw=2328
+[AI] class=2 raw=2 p=0.97 t_us=308 seq=137
+[NOW] RTT seq=137 rtt_us=3322
+[MQTT] telemetry sent: {"temperature":31.2,"humidity":68.4,"soil":76,"ai_class":2,"sensor_fault":false,"heater":0,"auto":true,"rssi":-59,"heap":182760,"uptime":273,"fw_version":"1.0.0"}
+[SENSOR] seq=138 T=31.2 H=68.4 soil=76% raw=2325
+[AI] class=2 raw=2 p=0.97 t_us=306 seq=138
+[NOW] RTT seq=138 rtt_us=8575
+[SENSOR] seq=139 T=31.2 H=68.4 soil=77% raw=2311
+[AI] class=2 raw=2 p=0.97 t_us=307 seq=139
+[NOW] RTT seq=139 rtt_us=4944
+[SENSOR] seq=140 T=31.2 H=68.4 soil=77% raw=2299
+[AI] class=2 raw=2 p=0.97 t_us=305 seq=140
+[NOW] RTT seq=140 rtt_us=5464
+[MQTT] telemetry sent: {"temperature":31.2,"humidity":68.4,"soil":77,"ai_class":2,"sensor_fault":false,"heater":0,"auto":true,"rssi":-59,"heap":182760,"uptime":278,"fw_version":"1.0.0"}
+[STATS] up=280s heap=184088 minheap=177704 stack_free: sensor=1824 display=2048 led=2084 coreiot=4740 espnow=1816 tinyml=5836 web=6188
+[SENSOR] seq=141 T=31.2 H=68.4 soil=78% raw=2297
+[AI] class=2 raw=2 p=0.97 t_us=306 seq=141
+[NOW] stats sent=140 acked=139 ack_rate=99% rtt_avg_us=5209 rtt_max_us=8575 send_err=1 ack_bad=0 bad_len=0
+[NOW] RTT seq=141 rtt_us=3573
+[AI] class=2 raw=2 p=0.97 t_us=293 seq=142
+[SENSOR] seq=142 T=31.3 H=68.4 soil=78% raw=2295
+[NOW] RTT seq=142 rtt_us=3710
+[MQTT] telemetry sent: {"temperature":31.3,"humidity":68.4,"soil":78,"ai_class":2,"sensor_fault":false,"heater":0,"auto":true,"rssi":-61,"heap":182760,"uptime":283,"fw_version":"1.0.0"}
+[SENSOR] seq=143 T=31.3 H=68.4 soil=78% raw=2295
+[AI] class=2 raw=2 p=0.97 t_us=308 seq=143
+[NOW] RTT seq=143 rtt_us=4357
+[SENSOR] seq=144 T=31.3 H=68.4 soil=77% raw=2307
+[AI] class=2 raw=2 p=0.97 t_us=312 seq=144
+[NOW] RTT seq=144 rtt_us=9004
+[SENSOR] seq=145 T=31.3 H=68.4 soil=77% raw=2302
+[AI] class=2 raw=2 p=0.97 t_us=310 seq=145
+[NOW] RTT seq=145 rtt_us=3410
+[MQTT] telemetry sent: {"temperature":31.3,"humidity":68.4,"soil":77,"ai_class":2,"sensor_fault":false,"heater":0,"auto":true,"rssi":-61,"heap":182760,"uptime":288,"fw_version":"1.0.0"}
+[STATS] up=290s heap=184088 minheap=177704 stack_free: sensor=1824 display=2048 led=2084 coreiot=4740 espnow=1816 tinyml=5836 web=6188
+[SENSOR] seq=146 T=31.2 H=68.4 soil=77% raw=2307
+[AI] class=2 raw=2 p=0.97 t_us=309 seq=146
+[NOW] stats sent=145 acked=144 ack_rate=99% rtt_avg_us=4810 rtt_max_us=9004 send_err=1 ack_bad=0 bad_len=0
+[NOW] RTT seq=146 rtt_us=11378
+[SENSOR] seq=147 T=31.2 H=68.4 soil=77% raw=2318
+[AI] class=2 raw=2 p=0.97 t_us=306 seq=147
+[NOW] RTT seq=147 rtt_us=3593
+[MQTT] telemetry sent: {"temperature":31.2,"humidity":68.4,"soil":77,"ai_class":2,"sensor_fault":false,"heater":0,"auto":true,"rssi":-62,"heap":182760,"uptime":293,"fw_version":"1.0.0"}
+[SENSOR] seq=148 T=31.2 H=68.4 soil=76% raw=2324
+[AI] class=2 raw=2 p=0.97 t_us=313 seq=148
+[NOW] RTT seq=148 rtt_us=5650
+[SENSOR] seq=149 T=31.2 H=68.4 soil=77% raw=2320
+[AI] class=2 raw=2 p=0.97 t_us=308 seq=149
+[NOW] RTT seq=149 rtt_us=3927
+[SENSOR] seq=150 T=31.2 H=68.4 soil=77% raw=2302
+[AI] class=2 raw=2 p=0.97 t_us=309 seq=150
+[NOW] RTT seq=150 rtt_us=15152
+[MQTT] telemetry sent: {"temperature":31.2,"humidity":68.4,"soil":77,"ai_class":2,"sensor_fault":false,"heater":0,"auto":true,"rssi":-59,"heap":182760,"uptime":298,"fw_version":"1.0.0"}
+[STATS] up=300s heap=184088 minheap=177704 stack_free: sensor=1824 display=2048 led=2084 coreiot=4740 espnow=1816 tinyml=5836 web=6188
+[NOW] stats sent=150 acked=149 ack_rate=99% rtt_avg_us=7940 rtt_max_us=15152 send_err=1 ack_bad=0 bad_len=0
+[NOW] RTT seq=151 rtt_us=3339
+[SENSOR] seq=151 T=31.2 H=68.4 soil=77% raw=2299
+[AI] class=2 raw=2 p=0.97 t_us=296 seq=151
+[NOW] RTT seq=152 rtt_us=3900
+[SENSOR] seq=152 T=31.2 H=68.4 soil=78% raw=2295
+[AI] class=2 raw=2 p=0.97 t_us=295 seq=152
+[MQTT] telemetry sent: {"temperature":31.2,"humidity":68.4,"soil":78,"ai_class":2,"sensor_fault":false,"heater":0,"auto":true,"rssi":-62,"heap":182760,"uptime":303,"fw_version":"1.0.0"}
+[NOW] RTT seq=153 rtt_us=3629
+[SENSOR] seq=153 T=31.2 H=68.4 soil=77% raw=2310
+[AI] class=2 raw=2 p=0.97 t_us=293 seq=153
+[NOW] RTT seq=154 rtt_us=5037
+[SENSOR] seq=154 T=31.2 H=68.4 soil=77% raw=2319
+[AI] class=2 raw=2 p=0.97 t_us=292 seq=154
+[SENSOR] seq=155 T=31.2 H=68.4 soil=77% raw=2320
+[AI] class=2 raw=2 p=0.97 t_us=308 seq=155
+[NOW] RTT seq=155 rtt_us=16815
+[MQTT] telemetry sent: {"temperature":31.2,"humidity":68.4,"soil":77,"ai_class":2,"sensor_fault":false,"heater":0,"auto":true,"rssi":-60,"heap":182760,"uptime":308,"fw_version":"1.0.0"}
+[STATS] up=310s heap=184088 minheap=177704 stack_free: sensor=1824 display=2048 led=2084 coreiot=4740 espnow=1816 tinyml=5836 web=6188
+[SENSOR] seq=156 T=31.2 H=68.4 soil=76% raw=2332
+[AI] class=2 raw=2 p=0.97 t_us=307 seq=156
+[NOW] stats sent=155 acked=154 ack_rate=99% rtt_avg_us=6544 rtt_max_us=16815 send_err=1 ack_bad=0 bad_len=0
+[NOW] RTT seq=156 rtt_us=3407
+[SENSOR] seq=157 T=31.2 H=68.4 soil=76% raw=2342
+[AI] class=2 raw=2 p=0.97 t_us=307 seq=157
+[NOW] RTT seq=157 rtt_us=3449
+[MQTT] telemetry sent: {"temperature":31.2,"humidity":68.4,"soil":76,"ai_class":2,"sensor_fault":false,"heater":0,"auto":true,"rssi":-61,"heap":182760,"uptime":313,"fw_version":"1.0.0"}
+[SENSOR] seq=158 T=31.3 H=68.4 soil=75% raw=2345
+[AI] class=2 raw=2 p=0.97 t_us=305 seq=158
+[NOW] RTT seq=158 rtt_us=5550
+[SENSOR] seq=159 T=31.2 H=68.3 soil=75% raw=2346
+[AI] class=2 raw=2 p=0.97 t_us=301 seq=159
+[NOW] RTT seq=159 rtt_us=3312
+[SENSOR] seq=160 T=31.2 H=68.4 soil=75% raw=2351
+[AI] class=2 raw=2 p=0.97 t_us=310 seq=160
+[NOW] RTT seq=160 rtt_us=3519
+[MQTT] telemetry sent: {"temperature":31.2,"humidity":68.4,"soil":75,"ai_class":2,"sensor_fault":false,"heater":0,"auto":true,"rssi":-61,"heap":182760,"uptime":318,"fw_version":"1.0.0"}
+[STATS] up=320s heap=184088 minheap=177704 stack_free: sensor=1824 display=2048 led=2084 coreiot=4740 espnow=1816 tinyml=5836 web=6188
+[SENSOR] seq=161 T=31.2 H=68.3 soil=76% raw=2338
+[AI] class=2 raw=2 p=0.97 t_us=306 seq=161
+[NOW] stats sent=160 acked=159 ack_rate=99% rtt_avg_us=3847 rtt_max_us=5550 send_err=1 ack_bad=0 bad_len=0
+[NOW] RTT seq=161 rtt_us=3324
+[SENSOR] seq=162 T=31.2 H=68.3 soil=76% raw=2323
+[AI] class=2 raw=2 p=0.97 t_us=311 seq=162
+[NOW] RTT seq=162 rtt_us=3388
+[MQTT] telemetry sent: {"temperature":31.2,"humidity":68.3,"soil":76,"ai_class":2,"sensor_fault":false,"heater":0,"auto":true,"rssi":-60,"heap":182760,"uptime":323,"fw_version":"1.0.0"}
+[SENSOR] seq=163 T=31.2 H=68.4 soil=77% raw=2318
+[AI] class=2 raw=2 p=0.97 t_us=308 seq=163
+[NOW] RTT seq=163 rtt_us=5026
+[SENSOR] seq=164 T=31.2 H=68.4 soil=77% raw=2317
+[AI] class=2 raw=2 p=0.97 t_us=307 seq=164
+[NOW] RTT seq=164 rtt_us=3342
+[SENSOR] seq=165 T=31.2 H=68.4 soil=76% raw=2322
+[AI] class=2 raw=2 p=0.97 t_us=314 seq=165
+[NOW] RTT seq=165 rtt_us=5733
+[MQTT] telemetry sent: {"temperature":31.2,"humidity":68.4,"soil":76,"ai_class":2,"sensor_fault":false,"heater":0,"auto":true,"rssi":-60,"heap":182760,"uptime":328,"fw_version":"1.0.0"}
+[STATS] up=330s heap=184088 minheap=177704 stack_free: sensor=1824 display=2048 led=2084 coreiot=4740 espnow=1816 tinyml=5836 web=6188
+[SENSOR] seq=166 T=31.2 H=68.4 soil=76% raw=2326
+[AI] class=2 raw=2 p=0.97 t_us=310 seq=166
+[NOW] stats sent=165 acked=164 ack_rate=99% rtt_avg_us=4162 rtt_max_us=5733 send_err=1 ack_bad=0 bad_len=0
+[NOW] RTT seq=166 rtt_us=3347
+[SENSOR] seq=167 T=31.2 H=68.3 soil=76% raw=2326
+[AI] class=2 raw=2 p=0.97 t_us=306 seq=167
+[NOW] RTT seq=167 rtt_us=3275
+[MQTT] telemetry sent: {"temperature":31.2,"humidity":68.3,"soil":76,"ai_class":2,"sensor_fault":false,"heater":0,"auto":true,"rssi":-63,"heap":182760,"uptime":333,"fw_version":"1.0.0"}
+[SENSOR] seq=168 T=31.3 H=68.4 soil=76% raw=2330
+[AI] class=2 raw=2 p=0.97 t_us=310 seq=168
+[NOW] RTT seq=168 rtt_us=3389
+[SENSOR] seq=169 T=31.2 H=68.3 soil=76% raw=2328
+[AI] class=2 raw=2 p=0.97 t_us=307 seq=169
+[NOW] RTT seq=169 rtt_us=6670
+[SENSOR] seq=170 T=31.3 H=68.4 soil=76% raw=2333
+[AI] class=2 raw=2 p=0.97 t_us=307 seq=170
+[NOW] RTT seq=170 rtt_us=7752
+[MQTT] telemetry sent: {"temperature":31.3,"humidity":68.4,"soil":76,"ai_class":2,"sensor_fault":false,"heater":0,"auto":true,"rssi":-63,"heap":182760,"uptime":338,"fw_version":"1.0.0"}
+[STATS] up=340s heap=184088 minheap=177704 stack_free: sensor=1824 display=2048 led=2084 coreiot=4740 espnow=1816 tinyml=5836 web=6188
+[NOW] stats sent=170 acked=169 ack_rate=99% rtt_avg_us=4886 rtt_max_us=7752 send_err=1 ack_bad=0 bad_len=0
+[NOW] RTT seq=171 rtt_us=3481
+[SENSOR] seq=171 T=31.2 H=68.4 soil=76% raw=2331
+[AI] class=2 raw=2 p=0.97 t_us=300 seq=171
+[NOW] RTT seq=172 rtt_us=3332
+[SENSOR] seq=172 T=31.2 H=68.3 soil=76% raw=2330
+[AI] class=2 raw=2 p=0.97 t_us=293 seq=172
+[MQTT] telemetry sent: {"temperature":31.2,"humidity":68.3,"soil":76,"ai_class":2,"sensor_fault":false,"heater":0,"auto":true,"rssi":-61,"heap":182760,"uptime":343,"fw_version":"1.0.0"}
+[NOW] RTT seq=173 rtt_us=8120
+[SENSOR] seq=173 T=31.2 H=68.3 soil=77% raw=2316
+[AI] class=2 raw=2 p=0.97 t_us=301 seq=173
+[NOW] RTT seq=174 rtt_us=3659
+[SENSOR] seq=174 T=31.2 H=68.3 soil=77% raw=2312
+[AI] class=2 raw=2 p=0.97 t_us=294 seq=174
+[NOW] RTT seq=175 rtt_us=3335
+[SENSOR] seq=175 T=31.2 H=68.3 soil=77% raw=2312
+[AI] class=2 raw=2 p=0.97 t_us=296 seq=175
+[MQTT] telemetry sent: {"temperature":31.2,"humidity":68.3,"soil":77,"ai_class":2,"sensor_fault":false,"heater":0,"auto":true,"rssi":-62,"heap":182760,"uptime":348,"fw_version":"1.0.0"}
+[STATS] up=350s heap=184088 minheap=177704 stack_free: sensor=1824 display=2048 led=2084 coreiot=4740 espnow=1816 tinyml=5836 web=6188
+[NOW] stats sent=175 acked=174 ack_rate=99% rtt_avg_us=4385 rtt_max_us=8120 send_err=1 ack_bad=0 bad_len=0
+[NOW] RTT seq=176 rtt_us=3289
+[SENSOR] seq=176 T=31.3 H=68.3 soil=77% raw=2309
+[AI] class=2 raw=2 p=0.97 t_us=296 seq=176
+[SENSOR] seq=177 T=31.2 H=68.3 soil=77% raw=2308
+[AI] class=2 raw=2 p=0.97 t_us=309 seq=177
+[NOW] RTT seq=177 rtt_us=4675
+[MQTT] telemetry sent: {"temperature":31.2,"humidity":68.3,"soil":77,"ai_class":2,"sensor_fault":false,"heater":0,"auto":true,"rssi":-63,"heap":182760,"uptime":353,"fw_version":"1.0.0"}
+[SENSOR] seq=178 T=31.3 H=68.3 soil=77% raw=2306
+[AI] class=2 raw=2 p=0.97 t_us=311 seq=178
+[NOW] RTT seq=178 rtt_us=4994
+[SENSOR] seq=179 T=31.2 H=68.4 soil=77% raw=2301
+[AI] class=2 raw=2 p=0.97 t_us=309 seq=179
+[NOW] RTT seq=179 rtt_us=4103
+[SENSOR] seq=180 T=31.2 H=68.3 soil=78% raw=2297
+[AI] class=2 raw=2 p=0.97 t_us=310 seq=180
+[NOW] RTT seq=180 rtt_us=3337
+[MQTT] telemetry sent: {"temperature":31.2,"humidity":68.3,"soil":78,"ai_class":2,"sensor_fault":false,"heater":0,"auto":true,"rssi":-62,"heap":182760,"uptime":358,"fw_version":"1.0.0"}
+[STATS] up=360s heap=184088 minheap=177704 stack_free: sensor=1824 display=2048 led=2084 coreiot=4740 espnow=1816 tinyml=5836 web=6188
+[SENSOR] seq=181 T=31.2 H=68.3 soil=77% raw=2299
+[AI] class=2 raw=2 p=0.97 t_us=308 seq=181
+[NOW] stats sent=180 acked=179 ack_rate=99% rtt_avg_us=4079 rtt_max_us=4994 send_err=1 ack_bad=0 bad_len=0
+[NOW] RTT seq=181 rtt_us=7114
+[SENSOR] seq=182 T=31.2 H=68.3 soil=77% raw=2312
+[AI] class=2 raw=2 p=0.97 t_us=305 seq=182
+[NOW] RTT seq=182 rtt_us=7416
+[MQTT] telemetry sent: {"temperature":31.2,"humidity":68.3,"soil":77,"ai_class":2,"sensor_fault":false,"heater":0,"auto":true,"rssi":-60,"heap":182760,"uptime":363,"fw_version":"1.0.0"}
+[SENSOR] seq=183 T=31.2 H=68.3 soil=77% raw=2312
+[AI] class=2 raw=2 p=0.97 t_us=306 seq=183
+[NOW] RTT seq=183 rtt_us=5003
+[SENSOR] seq=184 T=31.2 H=68.3 soil=78% raw=2291
+[AI] class=2 raw=2 p=0.97 t_us=304 seq=184
+[NOW] RTT seq=184 rtt_us=11854
+[SENSOR] seq=185 T=31.2 H=68.3 soil=78% raw=2296
+[AI] class=2 raw=2 p=0.97 t_us=308 seq=185
+[NOW] RTT seq=185 rtt_us=4782
+[MQTT] telemetry sent: {"temperature":31.2,"humidity":68.3,"soil":78,"ai_class":2,"sensor_fault":false,"heater":0,"auto":true,"rssi":-62,"heap":182760,"uptime":368,"fw_version":"1.0.0"}
+[STATS] up=370s heap=184088 minheap=177704 stack_free: sensor=1824 display=2048 led=2084 coreiot=4740 espnow=1816 tinyml=5836 web=6188
+[SENSOR] seq=186 T=31.2 H=68.3 soil=78% raw=2293
+[AI] class=2 raw=2 p=0.97 t_us=305 seq=186
+[NOW] stats sent=185 acked=184 ack_rate=99% rtt_avg_us=7233 rtt_max_us=11854 send_err=1 ack_bad=0 bad_len=0
+[NOW] RTT seq=186 rtt_us=3646
+[SENSOR] seq=187 T=31.2 H=68.4 soil=78% raw=2290
+[AI] class=2 raw=2 p=0.97 t_us=309 seq=187
+[NOW] RTT seq=187 rtt_us=3420
+[MQTT] telemetry sent: {"temperature":31.2,"humidity":68.4,"soil":78,"ai_class":2,"sensor_fault":false,"heater":0,"auto":true,"rssi":-63,"heap":182760,"uptime":373,"fw_version":"1.0.0"}
+[SENSOR] seq=188 T=31.2 H=68.4 soil=78% raw=2291
+[AI] class=2 raw=2 p=0.97 t_us=308 seq=188
+[NOW] RTT seq=188 rtt_us=4709
+[SENSOR] seq=189 T=31.2 H=68.4 soil=78% raw=2293
+[AI] class=2 raw=2 p=0.97 t_us=309 seq=189
+[NOW] RTT seq=189 rtt_us=3336
+[SENSOR] seq=190 T=31.2 H=68.4 soil=78% raw=2292
+[AI] class=2 raw=2 p=0.97 t_us=306 seq=190
+[NOW] RTT seq=190 rtt_us=11964
+[MQTT] telemetry sent: {"temperature":31.2,"humidity":68.4,"soil":78,"ai_class":2,"sensor_fault":false,"heater":0,"auto":true,"rssi":-63,"heap":182760,"uptime":378,"fw_version":"1.0.0"}
+[STATS] up=380s heap=184088 minheap=177704 stack_free: sensor=1824 display=2048 led=2084 coreiot=4740 espnow=1816 tinyml=5836 web=6188
+[NOW] stats sent=190 acked=189 ack_rate=99% rtt_avg_us=5415 rtt_max_us=11964 send_err=1 ack_bad=0 bad_len=0
+[NOW] RTT seq=191 rtt_us=6787
+[SENSOR] seq=191 T=31.3 H=68.4 soil=78% raw=2296
+[AI] class=2 raw=2 p=0.97 t_us=311 seq=191
+[NOW] RTT seq=192 rtt_us=3355
+[SENSOR] seq=192 T=31.2 H=68.4 soil=78% raw=2297
+[AI] class=2 raw=2 p=0.97 t_us=300 seq=192
+[MQTT] telemetry sent: {"temperature":31.2,"humidity":68.4,"soil":78,"ai_class":2,"sensor_fault":false,"heater":0,"auto":true,"rssi":-63,"heap":182760,"uptime":383,"fw_version":"1.0.0"}
+[NOW] RTT seq=193 rtt_us=6697
+[SENSOR] seq=193 T=31.2 H=68.4 soil=78% raw=2292
+[AI] class=2 raw=2 p=0.97 t_us=303 seq=193
+[NOW] RTT seq=194 rtt_us=3502
+[SENSOR] seq=194 T=31.2 H=68.4 soil=78% raw=2290
+[AI] class=2 raw=2 p=0.97 t_us=304 seq=194
+[SENSOR] seq=195 T=31.2 H=68.4 soil=79% raw=2269
+[AI] class=2 raw=2 p=0.97 t_us=308 seq=195
+[NOW] RTT seq=195 rtt_us=4958
+[MQTT] telemetry sent: {"temperature":31.2,"humidity":68.4,"soil":79,"ai_class":2,"sensor_fault":false,"heater":0,"auto":true,"rssi":-62,"heap":182760,"uptime":388,"fw_version":"1.0.0"}
+[STATS] up=390s heap=184088 minheap=177704 stack_free: sensor=1824 display=2048 led=2084 coreiot=4740 espnow=1816 tinyml=5836 web=6188
+[SENSOR] seq=196 T=31.2 H=68.4 soil=80% raw=2241
+[AI] class=2 raw=2 p=0.97 t_us=306 seq=196
+[NOW] stats sent=195 acked=194 ack_rate=99% rtt_avg_us=5059 rtt_max_us=6787 send_err=1 ack_bad=0 bad_len=0
+[NOW] RTT seq=196 rtt_us=3629
+[SENSOR] seq=197 T=31.2 H=68.3 soil=80% raw=2244
+[AI] class=2 raw=2 p=0.97 t_us=308 seq=197
+[NOW] RTT seq=197 rtt_us=4458
+[MQTT] telemetry sent: {"temperature":31.2,"humidity":68.3,"soil":80,"ai_class":2,"sensor_fault":false,"heater":0,"auto":true,"rssi":-61,"heap":182760,"uptime":393,"fw_version":"1.0.0"}
+[SENSOR] seq=198 T=31.2 H=68.4 soil=80% raw=2237
+[AI] class=2 raw=2 p=0.97 t_us=313 seq=198
+[NOW] RTT seq=198 rtt_us=3870
+[SENSOR] seq=199 T=31.2 H=68.4 soil=80% raw=2251
+[AI] class=2 raw=2 p=0.97 t_us=307 seq=199
+[NOW] RTT seq=199 rtt_us=7347
+[SENSOR] seq=200 T=31.2 H=68.4 soil=79% raw=2257
+[AI] class=2 raw=2 p=0.97 t_us=310 seq=200
+[NOW] RTT seq=200 rtt_us=4227
+[MQTT] telemetry sent: {"temperature":31.2,"humidity":68.4,"soil":79,"ai_class":2,"sensor_fault":false,"heater":0,"auto":true,"rssi":-64,"heap":182760,"uptime":398,"fw_version":"1.0.0"}
+[STATS] up=400s heap=184088 minheap=177704 stack_free: sensor=1824 display=2048 led=2084 coreiot=4740 espnow=1816 tinyml=5836 web=6188
+[SENSOR] seq=201 T=31.2 H=68.4 soil=79% raw=2256
+[AI] class=2 raw=2 p=0.97 t_us=307 seq=201
+[NOW] stats sent=200 acked=199 ack_rate=99% rtt_avg_us=4706 rtt_max_us=7347 send_err=1 ack_bad=0 bad_len=0
+[NOW] RTT seq=201 rtt_us=4403
+[SENSOR] seq=202 T=31.3 H=68.4 soil=79% raw=2272
+[AI] class=2 raw=2 p=0.97 t_us=305 seq=202
+[NOW] RTT seq=202 rtt_us=3307
+[MQTT] telemetry sent: {"temperature":31.3,"humidity":68.4,"soil":79,"ai_class":2,"sensor_fault":false,"heater":0,"auto":true,"rssi":-62,"heap":182760,"uptime":403,"fw_version":"1.0.0"}
+[SENSOR] seq=203 T=31.2 H=68.3 soil=78% raw=2277
+[AI] class=2 raw=2 p=0.97 t_us=298 seq=203
+[NOW] RTT seq=203 rtt_us=3434
+[SENSOR] seq=204 T=31.2 H=68.3 soil=78% raw=2286
+[AI] class=2 raw=2 p=0.97 t_us=312 seq=204
+[NOW] RTT seq=204 rtt_us=3435
+[SENSOR] seq=205 T=31.2 H=68.3 soil=78% raw=2293
+[AI] class=2 raw=2 p=0.97 t_us=309 seq=205
+[NOW] RTT seq=205 rtt_us=8042
+[MQTT] telemetry sent: {"temperature":31.2,"humidity":68.3,"soil":78,"ai_class":2,"sensor_fault":false,"heater":0,"auto":true,"rssi":-63,"heap":182760,"uptime":408,"fw_version":"1.0.0"}
+[STATS] up=410s heap=184088 minheap=177704 stack_free: sensor=1824 display=2048 led=2084 coreiot=4740 espnow=1816 tinyml=5836 web=6188
+[SENSOR] seq=206 T=31.3 H=68.3 soil=78% raw=2296
+[AI] class=2 raw=2 p=0.97 t_us=311 seq=206
+[NOW] stats sent=205 acked=204 ack_rate=99% rtt_avg_us=4524 rtt_max_us=8042 send_err=1 ack_bad=0 bad_len=0
+[NOW] RTT seq=206 rtt_us=3539
+[SENSOR] seq=207 T=31.2 H=68.4 soil=78% raw=2291
+[AI] class=2 raw=2 p=0.97 t_us=306 seq=207
+[NOW] RTT seq=207 rtt_us=3836
+[MQTT] telemetry sent: {"temperature":31.2,"humidity":68.4,"soil":78,"ai_class":2,"sensor_fault":false,"heater":0,"auto":true,"rssi":-62,"heap":182760,"uptime":413,"fw_version":"1.0.0"}
+[SENSOR] seq=208 T=31.2 H=68.4 soil=78% raw=2290
+[AI] class=2 raw=2 p=0.97 t_us=267 seq=208
+[NOW] RTT seq=208 rtt_us=5179
+[SENSOR] seq=209 T=31.2 H=68.3 soil=77% raw=2301
+[AI] class=2 raw=2 p=0.97 t_us=310 seq=209
+[NOW] RTT seq=209 rtt_us=3396
+[SENSOR] seq=210 T=31.2 H=68.3 soil=77% raw=2303
+[AI] class=2 raw=2 p=0.97 t_us=308 seq=210
+[NOW] RTT seq=210 rtt_us=5379
+[MQTT] telemetry sent: {"temperature":31.2,"humidity":68.3,"soil":77,"ai_class":2,"sensor_fault":false,"heater":0,"auto":true,"rssi":-63,"heap":182760,"uptime":418,"fw_version":"1.0.0"}
+[STATS] up=420s heap=184088 minheap=177704 stack_free: sensor=1824 display=2048 led=2084 coreiot=4740 espnow=1816 tinyml=5836 web=6188
+[SENSOR] seq=211 T=31.2 H=68.4 soil=77% raw=2316
+[AI] class=2 raw=2 p=0.97 t_us=306 seq=211
+[NOW] stats sent=210 acked=209 ack_rate=99% rtt_avg_us=4265 rtt_max_us=5379 send_err=1 ack_bad=0 bad_len=0
+[NOW] RTT seq=211 rtt_us=4112
+[NOW] RTT seq=212 rtt_us=3426
+[SENSOR] seq=212 T=31.2 H=68.4 soil=76% raw=2331
+[AI] class=2 raw=2 p=0.97 t_us=295 seq=212
+[MQTT] telemetry sent: {"temperature":31.2,"humidity":68.4,"soil":76,"ai_class":2,"sensor_fault":false,"heater":0,"auto":true,"rssi":-63,"heap":182760,"uptime":423,"fw_version":"1.0.0"}
+[NOW] RTT seq=213 rtt_us=7058
+[SENSOR] seq=213 T=31.2 H=68.4 soil=76% raw=2329
+[AI] class=2 raw=2 p=0.97 t_us=299 seq=213
+[NOW] RTT seq=214 rtt_us=3417
+[SENSOR] seq=214 T=31.2 H=68.4 soil=76% raw=2330
+[AI] class=2 raw=2 p=0.97 t_us=297 seq=214
+[NOW] RTT seq=215 rtt_us=3354
+[SENSOR] seq=215 T=31.2 H=68.4 soil=76% raw=2335
+[AI] class=2 raw=2 p=0.97 t_us=296 seq=215
+[MQTT] telemetry sent: {"temperature":31.2,"humidity":68.4,"soil":76,"ai_class":2,"sensor_fault":false,"heater":0,"auto":true,"rssi":-60,"heap":182552,"uptime":428,"fw_version":"1.0.0"}
+[STATS] up=430s heap=184088 minheap=177704 stack_free: sensor=1824 display=2048 led=2084 coreiot=4740 espnow=1816 tinyml=5836 web=6188
+[NOW] stats sent=215 acked=214 ack_rate=99% rtt_avg_us=4273 rtt_max_us=7058 send_err=1 ack_bad=0 bad_len=0
+[NOW] RTT seq=216 rtt_us=3328
+[SENSOR] seq=216 T=31.2 H=68.4 soil=76% raw=2343
+[AI] class=2 raw=2 p=0.97 t_us=301 seq=216
+[NOW] RTT seq=217 rtt_us=4921
+[SENSOR] seq=217 T=31.2 H=68.4 soil=76% raw=2338
+[AI] class=2 raw=2 p=0.97 t_us=298 seq=217
+[MQTT] telemetry sent: {"temperature":31.2,"humidity":68.4,"soil":76,"ai_class":2,"sensor_fault":false,"heater":0,"auto":true,"rssi":-59,"heap":182760,"uptime":433,"fw_version":"1.0.0"}
+[NOW] RTT seq=218 rtt_us=5086
+[SENSOR] seq=218 T=31.2 H=68.4 soil=76% raw=2339
+[AI] class=2 raw=2 p=0.97 t_us=285 seq=218
+[AI] class=2 raw=2 p=0.97 t_us=293 seq=219
+[SENSOR] seq=219 T=31.2 H=68.4 soil=76% raw=2330
+[NOW] RTT seq=219 rtt_us=3723
+[SENSOR] seq=220 T=31.2 H=68.4 soil=76% raw=2336
+[AI] class=2 raw=2 p=0.97 t_us=310 seq=220
+[NOW] RTT seq=220 rtt_us=3491
+[MQTT] telemetry sent: {"temperature":31.2,"humidity":68.4,"soil":76,"ai_class":2,"sensor_fault":false,"heater":0,"auto":true,"rssi":-59,"heap":182760,"uptime":438,"fw_version":"1.0.0"}
+[STATS] up=440s heap=184088 minheap=177704 stack_free: sensor=1824 display=2048 led=2084 coreiot=4740 espnow=1816 tinyml=5836 web=6188

@@ -1,0 +1,360 @@
+[NOW] rx seq=102 T=33.2 H=58.5 soil=0 cls=1 ht=0
+[NOW] rx seq=103 T=33.2 H=58.5 soil=0 cls=1 ht=0
+[NOW] rx seq=104 T=33.2 H=58.5 soil=0 cls=1 ht=0
+[NOW] rx seq=105 T=33.2 H=58.5 soil=0 cls=1 ht=0
+[NOW] stats rx=104 lost=0 loss=0% dup=0 reboot=0 bad_ver=0 bad_src=0 bad_len=0 qfull=0 ack_err=0
+[NOW] rx seq=106 T=33.2 H=58.5 soil=0 cls=1 ht=0
+[NOW] rx seq=107 T=33.2 H=58.5 soil=0 cls=1 ht=0
+[NOW] rx seq=108 T=33.2 H=58.5 soil=0 cls=1 ht=0
+[NOW] rx seq=109 T=33.2 H=58.5 soil=0 cls=1 ht=0
+[NOW] rx seq=110 T=33.2 H=58.5 soil=0 cls=1 ht=0
+[NOW] stats rx=109 lost=0 loss=0% dup=0 reboot=0 bad_ver=0 bad_src=0 bad_len=0 qfull=0 ack_err=0
+[NOW] rx seq=111 T=33.2 H=58.4 soil=0 cls=1 ht=0
+[NOW] rx seq=112 T=33.2 H=58.4 soil=0 cls=1 ht=0
+[NOW] rx seq=113 T=33.2 H=58.4 soil=0 cls=1 ht=0
+[NOW] rx seq=114 T=33.2 H=58.4 soil=0 cls=1 ht=0
+[NOW] rx seq=115 T=33.2 H=58.5 soil=0 cls=1 ht=0
+[NOW] stats rx=114 lost=0 loss=0% dup=0 reboot=0 bad_ver=0 bad_src=0 bad_len=0 qfull=0 ack_err=0
+[NOW] rx seq=116 T=33.2 H=58.5 soil=0 cls=1 ht=0
+[NOW] rx seq=117 T=33.2 H=58.4 soil=0 cls=1 ht=0
+[NOW] rx seq=118 T=33.2 H=58.2 soil=0 cls=1 ht=0
+[NOW] rx seq=119 T=33.2 H=58.2 soil=0 cls=1 ht=0
+[NOW] rx seq=120 T=33.2 H=58.1 soil=0 cls=1 ht=0
+[NOW] rx seq=121 T=33.2 H=58.1 soil=0 cls=1 ht=0
+[NOW] stats rx=120 lost=0 loss=0% dup=0 reboot=0 bad_ver=0 bad_src=0 bad_len=0 qfull=0 ack_err=0
+[NOW] rx seq=122 T=33.2 H=58.1 soil=0 cls=1 ht=0
+[NOW] rx seq=123 T=33.2 H=58.0 soil=0 cls=1 ht=0
+[NOW] rx seq=124 T=33.2 H=58.0 soil=0 cls=1 ht=0
+[NOW] rx seq=125 T=33.2 H=58.0 soil=0 cls=1 ht=0
+[NOW] stats rx=124 lost=0 loss=0% dup=0 reboot=0 bad_ver=0 bad_src=0 bad_len=0 qfull=0 ack_err=0
+[NOW] rx seq=126 T=33.2 H=57.9 soil=0 cls=1 ht=0
+[NOW] rx seq=127 T=33.2 H=57.9 soil=0 cls=1 ht=0
+[NOW] rx seq=128 T=33.2 H=57.9 soil=0 cls=1 ht=0
+[NOW] rx seq=129 T=33.2 H=58.0 soil=0 cls=1 ht=0
+[NOW] rx seq=130 T=33.2 H=58.0 soil=0 cls=1 ht=0
+[NOW] stats rx=129 lost=0 loss=0% dup=0 reboot=0 bad_ver=0 bad_src=0 bad_len=0 qfull=0 ack_err=0
+[NOW] rx seq=131 T=33.2 H=58.0 soil=0 cls=1 ht=0
+[NOW] rx seq=132 T=33.2 H=58.1 soil=0 cls=1 ht=0
+[NOW] rx seq=133 T=33.2 H=58.1 soil=0 cls=1 ht=0
+[NOW] rx seq=134 T=33.2 H=58.2 soil=0 cls=1 ht=0
+[NOW] rx seq=135 T=33.2 H=58.2 soil=0 cls=1 ht=0
+[NOW] stats rx=134 lost=0 loss=0% dup=0 reboot=0 bad_ver=0 bad_src=0 bad_len=0 qfull=0 ack_err=0
+[NOW] rx seq=136 T=33.2 H=58.3 soil=0 cls=1 ht=0
+[NOW] rx seq=137 T=33.2 H=58.3 soil=0 cls=1 ht=0
+[NOW] rx seq=138 T=33.2 H=58.3 soil=0 cls=1 ht=0
+[NOW] rx seq=139 T=33.2 H=58.3 soil=0 cls=1 ht=0
+[NOW] rx seq=140 T=33.2 H=58.3 soil=0 cls=1 ht=0
+[NOW] stats rx=139 lost=0 loss=0% dup=0 reboot=0 bad_ver=0 bad_src=0 bad_len=0 qfull=0 ack_err=0
+[NOW] rx seq=141 T=33.2 H=58.4 soil=0 cls=1 ht=0
+[NOW] rx seq=142 T=33.2 H=58.4 soil=0 cls=1 ht=0
+[NOW] rx seq=143 T=33.2 H=58.4 soil=0 cls=1 ht=0
+[NOW] rx seq=144 T=33.2 H=58.4 soil=0 cls=1 ht=0
+[NOW] rx seq=145 T=33.2 H=58.4 soil=0 cls=1 ht=0
+[NOW] stats rx=144 lost=0 loss=0% dup=0 reboot=0 bad_ver=0 bad_src=0 bad_len=0 qfull=0 ack_err=0
+[NOW] rx seq=146 T=33.2 H=58.2 soil=0 cls=1 ht=0
+[NOW] rx seq=147 T=33.2 H=58.2 soil=0 cls=1 ht=0
+[NOW] rx seq=148 T=33.2 H=58.2 soil=0 cls=1 ht=0
+[NOW] rx seq=149 T=33.2 H=58.2 soil=0 cls=1 ht=0
+[NOW] rx seq=150 T=33.2 H=58.1 soil=0 cls=1 ht=0
+[NOW] stats rx=149 lost=0 loss=0% dup=0 reboot=0 bad_ver=0 bad_src=0 bad_len=0 qfull=0 ack_err=0
+[NOW] rx seq=151 T=33.2 H=58.2 soil=0 cls=1 ht=0
+[NOW] rx seq=152 T=33.2 H=58.2 soil=0 cls=1 ht=0
+[NOW] rx seq=153 T=33.2 H=58.2 soil=0 cls=1 ht=0
+[NOW] rx seq=154 T=33.2 H=58.2 soil=0 cls=1 ht=0
+[NOW] rx seq=155 T=33.2 H=58.2 soil=0 cls=1 ht=0
+[NOW] stats rx=154 lost=0 loss=0% dup=0 reboot=0 bad_ver=0 bad_src=0 bad_len=0 qfull=0 ack_err=0
+[NOW] rx seq=156 T=33.2 H=58.3 soil=0 cls=1 ht=0
+[NOW] rx seq=157 T=33.2 H=58.3 soil=0 cls=1 ht=0
+[NOW] rx seq=158 T=33.2 H=58.3 soil=0 cls=1 ht=0
+[NOW] rx seq=159 T=33.2 H=58.3 soil=0 cls=1 ht=0
+[NOW] rx seq=160 T=33.2 H=58.3 soil=0 cls=1 ht=0
+[NOW] stats rx=159 lost=0 loss=0% dup=0 reboot=0 bad_ver=0 bad_src=0 bad_len=0 qfull=0 ack_err=0
+[NOW] rx seq=161 T=33.2 H=58.3 soil=0 cls=1 ht=0
+[NOW] rx seq=162 T=33.2 H=58.3 soil=0 cls=1 ht=0
+[NOW] rx seq=163 T=33.2 H=58.2 soil=0 cls=1 ht=0
+[NOW] rx seq=164 T=33.2 H=58.2 soil=0 cls=1 ht=0
+[NOW] rx seq=165 T=33.2 H=58.1 soil=0 cls=1 ht=0
+[NOW] stats rx=164 lost=0 loss=0% dup=0 reboot=0 bad_ver=0 bad_src=0 bad_len=0 qfull=0 ack_err=0
+[NOW] rx seq=166 T=33.2 H=58.2 soil=0 cls=1 ht=0
+[NOW] rx seq=167 T=33.2 H=58.2 soil=0 cls=1 ht=0
+[NOW] rx seq=168 T=33.2 H=58.3 soil=0 cls=1 ht=0
+[NOW] rx seq=169 T=33.2 H=58.3 soil=0 cls=1 ht=0
+[NOW] rx seq=170 T=33.2 H=58.3 soil=0 cls=1 ht=0
+[NOW] stats rx=169 lost=0 loss=0% dup=0 reboot=0 bad_ver=0 bad_src=0 bad_len=0 qfull=0 ack_err=0
+[NOW] rx seq=171 T=33.2 H=58.3 soil=0 cls=1 ht=0
+[NOW] rx seq=172 T=33.2 H=58.3 soil=0 cls=1 ht=0
+[NOW] rx seq=173 T=33.2 H=58.3 soil=0 cls=1 ht=0
+[NOW] rx seq=174 T=33.2 H=58.1 soil=0 cls=1 ht=0
+[NOW] rx seq=175 T=33.2 H=58.2 soil=0 cls=1 ht=0
+[NOW] stats rx=174 lost=0 loss=0% dup=0 reboot=0 bad_ver=0 bad_src=0 bad_len=0 qfull=0 ack_err=0
+[NOW] rx seq=176 T=33.2 H=58.2 soil=0 cls=1 ht=0
+[NOW] rx seq=177 T=33.2 H=58.2 soil=0 cls=1 ht=0
+[NOW] rx seq=178 T=33.2 H=58.1 soil=0 cls=1 ht=0
+[NOW] rx seq=179 T=33.2 H=58.1 soil=0 cls=1 ht=0
+[NOW] rx seq=180 T=33.2 H=58.2 soil=0 cls=1 ht=0
+[NOW] stats rx=179 lost=0 loss=0% dup=0 reboot=0 bad_ver=0 bad_src=0 bad_len=0 qfull=0 ack_err=0
+[NOW] rx seq=181 T=33.2 H=58.2 soil=0 cls=1 ht=0
+[NOW] rx seq=182 T=33.2 H=58.3 soil=0 cls=1 ht=0
+[NOW] rx seq=183 T=33.2 H=58.3 soil=0 cls=1 ht=0
+[NOW] rx seq=184 T=33.2 H=58.3 soil=0 cls=1 ht=0
+[NOW] rx seq=185 T=33.2 H=58.3 soil=0 cls=1 ht=0
+[NOW] stats rx=184 lost=0 loss=0% dup=0 reboot=0 bad_ver=0 bad_src=0 bad_len=0 qfull=0 ack_err=0
+[NOW] rx seq=186 T=33.2 H=58.3 soil=0 cls=1 ht=0
+[NOW] rx seq=187 T=33.2 H=58.3 soil=0 cls=1 ht=0
+[NOW] rx seq=188 T=33.2 H=58.3 soil=0 cls=1 ht=0
+[NOW] rx seq=189 T=33.2 H=58.3 soil=0 cls=1 ht=0
+[NOW] rx seq=190 T=33.2 H=58.3 soil=0 cls=1 ht=0
+[NOW] stats rx=189 lost=0 loss=0% dup=0 reboot=0 bad_ver=0 bad_src=0 bad_len=0 qfull=0 ack_err=0
+[NOW] rx seq=191 T=33.2 H=58.3 soil=0 cls=1 ht=0
+[NOW] rx seq=192 T=33.2 H=58.4 soil=0 cls=1 ht=0
+[NOW] rx seq=193 T=33.2 H=58.3 soil=0 cls=1 ht=0
+[NOW] rx seq=194 T=33.2 H=58.3 soil=0 cls=1 ht=0
+[NOW] rx seq=195 T=33.2 H=58.4 soil=0 cls=1 ht=0
+[NOW] stats rx=194 lost=0 loss=0% dup=0 reboot=0 bad_ver=0 bad_src=0 bad_len=0 qfull=0 ack_err=0
+[NOW] rx seq=196 T=33.2 H=58.4 soil=0 cls=1 ht=0
+[NOW] rx seq=197 T=33.2 H=58.4 soil=0 cls=1 ht=0
+[NOW] rx seq=198 T=33.2 H=58.4 soil=0 cls=1 ht=0
+[NOW] rx seq=199 T=33.2 H=58.4 soil=0 cls=1 ht=0
+[NOW] rx seq=200 T=33.2 H=58.4 soil=0 cls=1 ht=0
+[NOW] stats rx=199 lost=0 loss=0% dup=0 reboot=0 bad_ver=0 bad_src=0 bad_len=0 qfull=0 ack_err=0
+[NOW] rx seq=201 T=33.2 H=58.4 soil=0 cls=1 ht=0
+[NOW] rx seq=202 T=33.2 H=58.4 soil=0 cls=1 ht=0
+[NOW] rx seq=203 T=33.2 H=58.4 soil=0 cls=1 ht=0
+[NOW] rx seq=204 T=33.2 H=58.5 soil=0 cls=1 ht=0
+[NOW] rx seq=205 T=33.2 H=58.5 soil=0 cls=1 ht=0
+[NOW] stats rx=204 lost=0 loss=0% dup=0 reboot=0 bad_ver=0 bad_src=0 bad_len=0 qfull=0 ack_err=0
+[NOW] rx seq=206 T=33.2 H=58.4 soil=0 cls=1 ht=0
+[NOW] rx seq=207 T=33.2 H=58.3 soil=0 cls=1 ht=0
+[NOW] rx seq=208 T=33.2 H=58.2 soil=0 cls=1 ht=0
+[NOW] rx seq=209 T=33.2 H=58.2 soil=0 cls=1 ht=0
+[NOW] rx seq=210 T=33.2 H=58.1 soil=0 cls=1 ht=0
+[NOW] stats rx=209 lost=0 loss=0% dup=0 reboot=0 bad_ver=0 bad_src=0 bad_len=0 qfull=0 ack_err=0
+[NOW] rx seq=211 T=33.2 H=58.1 soil=0 cls=1 ht=0
+[NOW] rx seq=212 T=33.2 H=58.1 soil=0 cls=1 ht=0
+[NOW] rx seq=213 T=33.2 H=58.1 soil=0 cls=1 ht=0
+[NOW] rx seq=214 T=33.2 H=58.1 soil=0 cls=1 ht=0
+[NOW] rx seq=215 T=33.2 H=58.1 soil=0 cls=1 ht=0
+[NOW] stats rx=214 lost=0 loss=0% dup=0 reboot=0 bad_ver=0 bad_src=0 bad_len=0 qfull=0 ack_err=0
+[NOW] rx seq=216 T=33.2 H=58.2 soil=0 cls=1 ht=0
+[NOW] rx seq=217 T=33.2 H=58.2 soil=0 cls=1 ht=0
+[NOW] rx seq=218 T=33.2 H=58.2 soil=0 cls=1 ht=0
+[NOW] rx seq=219 T=33.2 H=58.2 soil=0 cls=1 ht=0
+[NOW] rx seq=220 T=33.2 H=58.1 soil=0 cls=1 ht=0
+[NOW] stats rx=219 lost=0 loss=0% dup=0 reboot=0 bad_ver=0 bad_src=0 bad_len=0 qfull=0 ack_err=0
+[NOW] rx seq=221 T=33.2 H=58.1 soil=0 cls=1 ht=0
+[NOW] rx seq=222 T=33.2 H=58.1 soil=0 cls=1 ht=0
+[NOW] rx seq=223 T=33.2 H=58.1 soil=0 cls=1 ht=0
+[NOW] rx seq=224 T=33.2 H=58.1 soil=0 cls=1 ht=0
+[NOW] rx seq=225 T=33.2 H=58.1 soil=0 cls=1 ht=0
+[NOW] stats rx=224 lost=0 loss=0% dup=0 reboot=0 bad_ver=0 bad_src=0 bad_len=0 qfull=0 ack_err=0
+[NOW] rx seq=226 T=33.2 H=58.1 soil=0 cls=1 ht=0
+[NOW] rx seq=227 T=33.2 H=58.1 soil=0 cls=1 ht=0
+[NOW] rx seq=228 T=33.2 H=58.1 soil=0 cls=1 ht=0
+[NOW] rx seq=229 T=33.2 H=58.1 soil=0 cls=1 ht=0
+[NOW] rx seq=230 T=33.2 H=58.2 soil=0 cls=1 ht=0
+[NOW] rx seq=231 T=33.2 H=58.2 soil=0 cls=1 ht=0
+[NOW] stats rx=230 lost=0 loss=0% dup=0 reboot=0 bad_ver=0 bad_src=0 bad_len=0 qfull=0 ack_err=0
+[NOW] rx seq=232 T=33.2 H=58.2 soil=0 cls=1 ht=0
+[NOW] rx seq=233 T=33.2 H=58.2 soil=0 cls=1 ht=0
+[NOW] rx seq=234 T=33.2 H=58.2 soil=0 cls=1 ht=0
+[NOW] rx seq=235 T=33.2 H=58.2 soil=0 cls=1 ht=0
+[NOW] stats rx=234 lost=0 loss=0% dup=0 reboot=0 bad_ver=0 bad_src=0 bad_len=0 qfull=0 ack_err=0
+[NOW] rx seq=236 T=33.2 H=58.3 soil=0 cls=1 ht=0
+[NOW] rx seq=237 T=33.2 H=58.3 soil=0 cls=1 ht=0
+[NOW] rx seq=238 T=33.2 H=58.3 soil=0 cls=1 ht=0
+[NOW] rx seq=239 T=33.2 H=58.3 soil=0 cls=1 ht=0
+[NOW] rx seq=240 T=33.2 H=58.3 soil=0 cls=1 ht=0
+[NOW] stats rx=239 lost=0 loss=0% dup=0 reboot=0 bad_ver=0 bad_src=0 bad_len=0 qfull=0 ack_err=0
+[NOW] rx seq=241 T=33.2 H=58.3 soil=0 cls=1 ht=0
+[NOW] rx seq=242 T=33.2 H=58.3 soil=0 cls=1 ht=0
+[NOW] rx seq=243 T=33.2 H=58.4 soil=0 cls=1 ht=0
+[NOW] rx seq=244 T=33.2 H=58.4 soil=0 cls=1 ht=0
+[NOW] rx seq=245 T=33.2 H=58.3 soil=0 cls=1 ht=0
+[NOW] stats rx=244 lost=0 loss=0% dup=0 reboot=0 bad_ver=0 bad_src=0 bad_len=0 qfull=0 ack_err=0
+[NOW] rx seq=246 T=33.2 H=58.3 soil=0 cls=1 ht=0
+[NOW] rx seq=247 T=33.2 H=58.3 soil=0 cls=1 ht=0
+[NOW] rx seq=248 T=33.2 H=58.3 soil=0 cls=1 ht=0
+[NOW] rx seq=249 T=33.2 H=58.3 soil=0 cls=1 ht=0
+[NOW] rx seq=250 T=33.2 H=58.4 soil=0 cls=1 ht=0
+[NOW] stats rx=249 lost=0 loss=0% dup=0 reboot=0 bad_ver=0 bad_src=0 bad_len=0 qfull=0 ack_err=0
+[NOW] rx seq=251 T=33.2 H=58.4 soil=0 cls=1 ht=0
+[NOW] rx seq=252 T=33.2 H=58.4 soil=0 cls=1 ht=0
+[NOW] rx seq=253 T=33.2 H=58.3 soil=0 cls=1 ht=0
+[NOW] rx seq=254 T=33.2 H=58.3 soil=0 cls=1 ht=0
+[NOW] rx seq=255 T=33.2 H=58.3 soil=0 cls=1 ht=0
+[NOW] rx seq=256 T=33.2 H=58.3 soil=0 cls=1 ht=0
+[NOW] stats rx=255 lost=0 loss=0% dup=0 reboot=0 bad_ver=0 bad_src=0 bad_len=0 qfull=0 ack_err=0
+[NOW] rx seq=257 T=33.2 H=58.2 soil=0 cls=1 ht=0
+[NOW] rx seq=258 T=33.2 H=58.2 soil=0 cls=1 ht=0
+[NOW] rx seq=259 T=33.2 H=58.3 soil=0 cls=1 ht=0
+[NOW] rx seq=260 T=33.2 H=58.3 soil=0 cls=1 ht=0
+[NOW] stats rx=259 lost=0 loss=0% dup=0 reboot=0 bad_ver=0 bad_src=0 bad_len=0 qfull=0 ack_err=0
+[NOW] rx seq=261 T=33.2 H=58.3 soil=0 cls=1 ht=0
+[NOW] rx seq=262 T=33.2 H=58.3 soil=0 cls=1 ht=0
+[NOW] rx seq=263 T=33.2 H=58.2 soil=0 cls=1 ht=0
+[NOW] rx seq=264 T=33.2 H=58.2 soil=0 cls=1 ht=0
+[NOW] rx seq=265 T=33.2 H=58.2 soil=0 cls=1 ht=0
+[NOW] stats rx=264 lost=0 loss=0% dup=0 reboot=0 bad_ver=0 bad_src=0 bad_len=0 qfull=0 ack_err=0
+[NOW] rx seq=266 T=33.2 H=58.2 soil=0 cls=1 ht=0
+[NOW] rx seq=267 T=33.2 H=58.2 soil=0 cls=1 ht=0
+[NOW] rx seq=268 T=33.2 H=58.1 soil=0 cls=1 ht=0
+[NOW] rx seq=269 T=33.2 H=58.2 soil=0 cls=1 ht=0
+[NOW] rx seq=270 T=33.2 H=58.2 soil=0 cls=1 ht=0
+[NOW] stats rx=269 lost=0 loss=0% dup=0 reboot=0 bad_ver=0 bad_src=0 bad_len=0 qfull=0 ack_err=0
+[NOW] rx seq=271 T=33.2 H=58.2 soil=0 cls=1 ht=0
+[NOW] rx seq=272 T=33.2 H=58.2 soil=0 cls=1 ht=0
+[NOW] rx seq=273 T=33.2 H=58.2 soil=0 cls=1 ht=0
+[NOW] rx seq=274 T=33.2 H=58.2 soil=0 cls=1 ht=0
+[NOW] rx seq=275 T=33.2 H=58.2 soil=0 cls=1 ht=0
+[NOW] rx seq=276 T=33.2 H=58.2 soil=0 cls=1 ht=0
+[NOW] stats rx=275 lost=0 loss=0% dup=0 reboot=0 bad_ver=0 bad_src=0 bad_len=0 qfull=0 ack_err=0
+[NOW] rx seq=277 T=33.2 H=58.2 soil=0 cls=1 ht=0
+[NOW] rx seq=278 T=33.2 H=58.2 soil=0 cls=1 ht=0
+[NOW] rx seq=279 T=33.2 H=58.2 soil=0 cls=1 ht=0
+[NOW] rx seq=280 T=33.2 H=58.3 soil=0 cls=1 ht=0
+[NOW] stats rx=279 lost=0 loss=0% dup=0 reboot=0 bad_ver=0 bad_src=0 bad_len=0 qfull=0 ack_err=0
+[NOW] rx seq=281 T=33.2 H=58.2 soil=0 cls=1 ht=0
+[NOW] rx seq=282 T=33.2 H=58.2 soil=0 cls=1 ht=0
+[NOW] rx seq=283 T=33.2 H=58.1 soil=0 cls=1 ht=0
+[NOW] rx seq=284 T=33.2 H=58.1 soil=0 cls=1 ht=0
+[NOW] rx seq=285 T=33.2 H=58.0 soil=0 cls=1 ht=0
+[NOW] stats rx=284 lost=0 loss=0% dup=0 reboot=0 bad_ver=0 bad_src=0 bad_len=0 qfull=0 ack_err=0
+[NOW] rx seq=286 T=33.2 H=57.9 soil=0 cls=1 ht=0
+[NOW] rx seq=287 T=33.2 H=57.9 soil=0 cls=1 ht=0
+[NOW] rx seq=288 T=33.2 H=58.0 soil=0 cls=1 ht=0
+[NOW] rx seq=289 T=33.2 H=58.0 soil=0 cls=1 ht=0
+[NOW] rx seq=290 T=33.2 H=58.0 soil=0 cls=1 ht=0
+[NOW] stats rx=289 lost=0 loss=0% dup=0 reboot=0 bad_ver=0 bad_src=0 bad_len=0 qfull=0 ack_err=0
+[NOW] rx seq=291 T=33.2 H=58.0 soil=0 cls=1 ht=0
+[NOW] rx seq=292 T=33.2 H=58.0 soil=0 cls=1 ht=0
+[NOW] rx seq=293 T=33.2 H=58.0 soil=0 cls=1 ht=0
+[NOW] rx seq=294 T=33.2 H=58.0 soil=0 cls=1 ht=0
+[NOW] rx seq=295 T=33.2 H=58.0 soil=0 cls=1 ht=0
+[NOW] rx seq=296 T=33.2 H=58.0 soil=0 cls=1 ht=0
+[NOW] stats rx=295 lost=0 loss=0% dup=0 reboot=0 bad_ver=0 bad_src=0 bad_len=0 qfull=0 ack_err=0
+[NOW] rx seq=297 T=33.2 H=58.1 soil=0 cls=1 ht=0
+[NOW] rx seq=298 T=33.2 H=58.1 soil=0 cls=1 ht=0
+[NOW] rx seq=299 T=33.2 H=58.2 soil=0 cls=1 ht=0
+[NOW] rx seq=300 T=33.2 H=58.3 soil=0 cls=1 ht=0
+[NOW] stats rx=299 lost=0 loss=0% dup=0 reboot=0 bad_ver=0 bad_src=0 bad_len=0 qfull=0 ack_err=0
+[NOW] rx seq=301 T=33.2 H=58.3 soil=0 cls=1 ht=0
+[NOW] rx seq=302 T=33.2 H=58.3 soil=0 cls=1 ht=0
+[NOW] rx seq=303 T=33.2 H=58.2 soil=0 cls=1 ht=0
+[NOW] rx seq=304 T=33.2 H=58.3 soil=0 cls=1 ht=0
+[NOW] rx seq=305 T=33.2 H=58.2 soil=0 cls=1 ht=0
+[NOW] stats rx=304 lost=0 loss=0% dup=0 reboot=0 bad_ver=0 bad_src=0 bad_len=0 qfull=0 ack_err=0
+[NOW] rx seq=306 T=33.2 H=58.2 soil=0 cls=1 ht=0
+[NOW] rx seq=307 T=33.2 H=58.2 soil=0 cls=1 ht=0
+[NOW] rx seq=308 T=33.2 H=58.2 soil=0 cls=1 ht=0
+[NOW] rx seq=309 T=33.2 H=58.2 soil=0 cls=1 ht=0
+[NOW] rx seq=310 T=33.2 H=58.2 soil=0 cls=1 ht=0
+[NOW] stats rx=309 lost=0 loss=0% dup=0 reboot=0 bad_ver=0 bad_src=0 bad_len=0 qfull=0 ack_err=0
+[NOW] rx seq=311 T=33.2 H=58.2 soil=0 cls=1 ht=0
+[NOW] rx seq=312 T=33.2 H=58.2 soil=0 cls=1 ht=0
+[NOW] rx seq=313 T=33.2 H=58.2 soil=0 cls=1 ht=0
+[NOW] rx seq=314 T=33.2 H=58.2 soil=0 cls=1 ht=0
+[NOW] rx seq=315 T=33.2 H=58.2 soil=0 cls=1 ht=0
+[NOW] stats rx=314 lost=0 loss=0% dup=0 reboot=0 bad_ver=0 bad_src=0 bad_len=0 qfull=0 ack_err=0
+[NOW] rx seq=316 T=33.2 H=58.1 soil=0 cls=1 ht=0
+[NOW] rx seq=317 T=33.2 H=58.1 soil=0 cls=1 ht=0
+[NOW] rx seq=318 T=33.2 H=58.0 soil=0 cls=1 ht=0
+[NOW] rx seq=319 T=33.2 H=58.0 soil=0 cls=1 ht=0
+[NOW] rx seq=320 T=33.2 H=58.0 soil=0 cls=1 ht=0
+[NOW] stats rx=319 lost=0 loss=0% dup=0 reboot=0 bad_ver=0 bad_src=0 bad_len=0 qfull=0 ack_err=0
+[NOW] rx seq=321 T=33.2 H=58.1 soil=0 cls=1 ht=0
+[NOW] rx seq=322 T=33.2 H=58.1 soil=0 cls=1 ht=0
+[NOW] rx seq=323 T=33.2 H=58.1 soil=0 cls=1 ht=0
+[NOW] rx seq=324 T=33.2 H=58.1 soil=0 cls=1 ht=0
+[NOW] rx seq=325 T=33.2 H=58.1 soil=0 cls=1 ht=0
+[NOW] stats rx=324 lost=0 loss=0% dup=0 reboot=0 bad_ver=0 bad_src=0 bad_len=0 qfull=0 ack_err=0
+[NOW] rx seq=326 T=33.2 H=58.1 soil=0 cls=1 ht=0
+[NOW] rx seq=327 T=33.2 H=58.1 soil=0 cls=1 ht=0
+[NOW] rx seq=328 T=33.2 H=58.1 soil=0 cls=1 ht=0
+[NOW] rx seq=329 T=33.2 H=58.1 soil=0 cls=1 ht=0
+[NOW] rx seq=330 T=33.2 H=58.0 soil=0 cls=1 ht=0
+[NOW] stats rx=329 lost=0 loss=0% dup=0 reboot=0 bad_ver=0 bad_src=0 bad_len=0 qfull=0 ack_err=0
+[NOW] rx seq=331 T=33.2 H=58.0 soil=0 cls=1 ht=0
+[NOW] rx seq=332 T=33.2 H=58.0 soil=0 cls=1 ht=0
+[NOW] rx seq=333 T=33.2 H=58.0 soil=0 cls=1 ht=0
+[NOW] rx seq=334 T=33.2 H=58.1 soil=0 cls=1 ht=0
+[NOW] rx seq=335 T=33.2 H=58.2 soil=0 cls=1 ht=0
+[NOW] stats rx=334 lost=0 loss=0% dup=0 reboot=0 bad_ver=0 bad_src=0 bad_len=0 qfull=0 ack_err=0
+[NOW] rx seq=336 T=33.2 H=58.4 soil=0 cls=1 ht=0
+[NOW] rx seq=337 T=33.2 H=58.5 soil=0 cls=1 ht=0
+[NOW] rx seq=338 T=33.2 H=58.4 soil=0 cls=1 ht=0
+[NOW] rx seq=339 T=33.2 H=58.2 soil=0 cls=1 ht=0
+[NOW] rx seq=340 T=33.2 H=58.1 soil=0 cls=1 ht=0
+[NOW] stats rx=339 lost=0 loss=0% dup=0 reboot=0 bad_ver=0 bad_src=0 bad_len=0 qfull=0 ack_err=0
+[NOW] rx seq=341 T=33.2 H=58.0 soil=0 cls=1 ht=0
+[NOW] rx seq=342 T=33.2 H=58.0 soil=0 cls=1 ht=0
+[NOW] rx seq=343 T=33.2 H=57.9 soil=0 cls=1 ht=0
+[NOW] rx seq=344 T=33.2 H=58.0 soil=0 cls=1 ht=0
+[NOW] rx seq=345 T=33.2 H=58.1 soil=0 cls=1 ht=0
+[NOW] stats rx=344 lost=0 loss=0% dup=0 reboot=0 bad_ver=0 bad_src=0 bad_len=0 qfull=0 ack_err=0
+[NOW] rx seq=346 T=33.2 H=58.1 soil=0 cls=1 ht=0
+[NOW] rx seq=347 T=33.2 H=58.1 soil=0 cls=1 ht=0
+[NOW] rx seq=348 T=33.2 H=58.1 soil=0 cls=1 ht=0
+[NOW] rx seq=349 T=33.2 H=58.1 soil=0 cls=1 ht=0
+[NOW] rx seq=350 T=33.2 H=58.1 soil=0 cls=1 ht=0
+[NOW] stats rx=349 lost=0 loss=0% dup=0 reboot=0 bad_ver=0 bad_src=0 bad_len=0 qfull=0 ack_err=0
+[NOW] rx seq=351 T=33.2 H=58.2 soil=0 cls=1 ht=0
+[NOW] rx seq=352 T=33.2 H=58.2 soil=0 cls=1 ht=0
+[NOW] rx seq=353 T=33.2 H=58.2 soil=0 cls=1 ht=0
+[NOW] rx seq=354 T=33.2 H=58.2 soil=0 cls=1 ht=0
+[NOW] rx seq=355 T=33.2 H=58.2 soil=0 cls=1 ht=0
+[NOW] stats rx=354 lost=0 loss=0% dup=0 reboot=0 bad_ver=0 bad_src=0 bad_len=0 qfull=0 ack_err=0
+[NOW] rx seq=356 T=33.2 H=58.3 soil=0 cls=1 ht=0
+[NOW] rx seq=357 T=33.2 H=58.3 soil=0 cls=1 ht=0
+[NOW] rx seq=358 T=33.2 H=58.3 soil=0 cls=1 ht=0
+[NOW] rx seq=359 T=33.2 H=58.3 soil=0 cls=1 ht=0
+[NOW] rx seq=360 T=33.2 H=58.3 soil=0 cls=1 ht=0
+[NOW] stats rx=359 lost=0 loss=0% dup=0 reboot=0 bad_ver=0 bad_src=0 bad_len=0 qfull=0 ack_err=0
+[NOW] rx seq=361 T=33.2 H=58.3 soil=0 cls=1 ht=0
+[NOW] rx seq=362 T=33.2 H=58.3 soil=0 cls=1 ht=0
+[NOW] rx seq=363 T=33.2 H=58.4 soil=0 cls=1 ht=0
+[NOW] rx seq=364 T=33.2 H=58.4 soil=0 cls=1 ht=0
+[NOW] rx seq=365 T=33.2 H=58.3 soil=0 cls=1 ht=0
+[NOW] stats rx=364 lost=0 loss=0% dup=0 reboot=0 bad_ver=0 bad_src=0 bad_len=0 qfull=0 ack_err=0
+[NOW] rx seq=366 T=33.2 H=58.4 soil=0 cls=1 ht=0
+[NOW] rx seq=367 T=33.2 H=58.3 soil=0 cls=1 ht=0
+[NOW] rx seq=368 T=33.2 H=58.3 soil=0 cls=1 ht=0
+[NOW] rx seq=369 T=33.2 H=58.4 soil=0 cls=1 ht=0
+[NOW] rx seq=370 T=33.2 H=58.4 soil=0 cls=1 ht=0
+[NOW] stats rx=369 lost=0 loss=0% dup=0 reboot=0 bad_ver=0 bad_src=0 bad_len=0 qfull=0 ack_err=0
+[NOW] rx seq=371 T=33.2 H=58.4 soil=0 cls=1 ht=0
+[NOW] rx seq=372 T=33.2 H=58.3 soil=0 cls=1 ht=0
+[NOW] rx seq=373 T=33.2 H=58.3 soil=0 cls=1 ht=0
+[NOW] rx seq=374 T=33.2 H=58.3 soil=0 cls=1 ht=0
+[NOW] rx seq=375 T=33.2 H=58.2 soil=0 cls=1 ht=0
+[NOW] stats rx=374 lost=0 loss=0% dup=0 reboot=0 bad_ver=0 bad_src=0 bad_len=0 qfull=0 ack_err=0
+[NOW] rx seq=376 T=33.2 H=58.2 soil=0 cls=1 ht=0
+[NOW] rx seq=377 T=33.2 H=58.2 soil=0 cls=1 ht=0
+[NOW] rx seq=378 T=33.2 H=58.2 soil=0 cls=1 ht=0
+[NOW] rx seq=379 T=33.2 H=58.2 soil=0 cls=1 ht=0
+[NOW] rx seq=380 T=33.2 H=58.2 soil=0 cls=1 ht=0
+[NOW] stats rx=379 lost=0 loss=0% dup=0 reboot=0 bad_ver=0 bad_src=0 bad_len=0 qfull=0 ack_err=0
+[NOW] rx seq=381 T=33.2 H=58.2 soil=0 cls=1 ht=0
+[NOW] rx seq=382 T=33.2 H=58.2 soil=0 cls=1 ht=0
+[NOW] rx seq=383 T=33.2 H=58.1 soil=0 cls=1 ht=0
+[NOW] rx seq=384 T=33.2 H=58.2 soil=0 cls=1 ht=0
+[NOW] rx seq=385 T=33.2 H=58.2 soil=0 cls=1 ht=0
+[NOW] stats rx=384 lost=0 loss=0% dup=0 reboot=0 bad_ver=0 bad_src=0 bad_len=0 qfull=0 ack_err=0
+[NOW] rx seq=386 T=33.2 H=58.2 soil=0 cls=1 ht=0
+[NOW] rx seq=387 T=33.2 H=58.2 soil=0 cls=1 ht=0
+[NOW] rx seq=388 T=33.2 H=58.1 soil=0 cls=1 ht=0
+[NOW] rx seq=389 T=33.2 H=58.2 soil=0 cls=1 ht=0
+[NOW] rx seq=390 T=33.2 H=58.2 soil=0 cls=1 ht=0
+[NOW] stats rx=389 lost=0 loss=0% dup=0 reboot=0 bad_ver=0 bad_src=0 bad_len=0 qfull=0 ack_err=0
+[NOW] rx seq=391 T=33.2 H=58.2 soil=0 cls=1 ht=0
+[NOW] rx seq=392 T=33.2 H=58.2 soil=0 cls=1 ht=0
+[NOW] rx seq=393 T=33.2 H=58.3 soil=0 cls=1 ht=0
+[NOW] rx seq=394 T=33.2 H=58.3 soil=0 cls=1 ht=0
+[NOW] rx seq=395 T=33.2 H=58.3 soil=0 cls=1 ht=0
+[NOW] stats rx=394 lost=0 loss=0% dup=0 reboot=0 bad_ver=0 bad_src=0 bad_len=0 qfull=0 ack_err=0
+[NOW] rx seq=396 T=33.2 H=58.4 soil=0 cls=1 ht=0
+[NOW] rx seq=397 T=33.2 H=58.4 soil=0 cls=1 ht=0
+[NOW] rx seq=398 T=33.2 H=58.4 soil=0 cls=1 ht=0
+[NOW] rx seq=399 T=33.2 H=58.4 soil=0 cls=1 ht=0
+[NOW] rx seq=400 T=33.2 H=58.4 soil=0 cls=1 ht=0
+[NOW] stats rx=399 lost=0 loss=0% dup=0 reboot=0 bad_ver=0 bad_src=0 bad_len=0 qfull=0 ack_err=0
+[NOW] rx seq=401 T=33.2 H=58.4 soil=0 cls=1 ht=0

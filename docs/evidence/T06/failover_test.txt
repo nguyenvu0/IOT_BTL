@@ -1,0 +1,56 @@
+# T06 - Bai thu tat Wi-Fi (diem phat song dien thoai), thuc hien tren kit that
+
+Ngay gio: 04/12/2026, ghi log 22:57:44 - 23:07:44
+Firmware Node 1 / Node 2 (FW_VERSION): 1.0.0 / 1.0.3
+ESPNOW_CHANNEL (ca hai node): 1      Kenh Wi-Fi truoc khi tat: 1
+Khoang cach hai node: cung ban, khong do
+
+Kich ban thuc te:
+- Chay binh thuong khoang 3 phut 45 giay, co mot lan nhac que do dat (22:59:26) lam doi chung.
+- Tat diem phat song: hai node bao "[WIFI] connection lost" luc 23:01:29.97.
+- Trong luc mat Wi-Fi: nhac que do (23:01:48), nhung lai (23:02:22).
+- Bat lai diem phat song trong khoang 23:03:50 - 23:04:20 (khong ghi gio chinh xac; ngan hon 5 phut du kien).
+
+Ket qua trong luc mat Wi-Fi:
+- ESP-NOW (dong "[NOW] stats" Node 1, 23:01:26 -> 23:04:16): gui them 85 goi, nhan 85 Ack (100 %).
+- Node 2 van tu dieu khien theo du lieu Node 1: pump=ON luc 23:01:48.9, pump=OFF luc 23:02:22.9.
+- Truoc va trong luc mat Wi-Fi, Node 2 nhan lien tuc seq 435 -> 632, khong thieu goi nao.
+- Ca hai node bat AP cuu ho luc 23:02:30 (60 s sau khi mat Wi-Fi), kenh 1.
+
+Ket qua sau khi bat lai:
+- Diem phat song tro lai o KENH 11 (truoc do la kenh 1).
+- Node 2 noi lai Wi-Fi luc 23:04:21.9 (kenh 11), MQTT luc 23:04:22.2.
+- Node 1 KHONG noi lai trong thoi gian ghi (den 23:07:44), van o che do AP cuu ho.
+- Hai node khac kenh nen ESP-NOW dut; Node 2 vao safe mode ("data stale") luc 23:04:28.9.
+- ack_rate cong don cua Node 1 giam con 85 % (send_err=101) do giai doan sau khi bat lai.
+
+Kiem tra lai sau khi ket thuc ghi:
+- Ca hai node da gui telemetry tro lai va ESP-NOW co Ack tro lai (Node 1 acked 626 -> 648, Node 2 rx 322 -> 349).
+  Khong ghi duoc thoi diem Node 1 noi lai.
+
+Ket luan:
+- DAT: dieu khien cuc bo va ESP-NOW duy tri khi mat Wi-Fi.
+- KHONG DAT: tu phuc hoi sau khi Wi-Fi tro lai o kenh khac.
+
+Ghi chu:
+- Nguyen nhan Node 1 khong noi lai: nhieu kha nang do co thiet bi dang ket noi vao AP cuu ho (firmware chi thu lai STA
+  khi AP khong co may, AP_IDLE_RETRY_MS). Chua kiem chung rieng.
+- ESPNOW_CHANNEL=1 khong ngan duoc Node 2 noi vao kenh 11.
+- Luc que do bi nhac ra, mo hinh AI bao nham lop 3 (loi cam bien) trong 1 chu ky 2 s, lam Node 2 vao safe mode
+  khoang 2 s (22:59:28 va 23:01:50). Dong [AI] Node 1: class=3 p=0.57 trong khi DHT20 van doc binh thuong.
+
+Log dinh kem: docs/evidence/T06/failover_node1.txt, failover_node2.txt (da an SSID va token)
+
+========================================================================
+LAN 2 (04/12/2026, ghi log 23:25:25 - 23:40:26), cung cau hinh
+Khac lan 1: khong de thiet bi nao bam vao AP cuu ho truoc khi bat lai Wi-Fi.
+- Mat Wi-Fi: 23:27:25.3 (ca hai node). AP cuu ho bat 23:28:25.7 (60,4 s sau), kenh 1.
+- Noi lai: Node 2 luc 23:29:30.8, Node 1 luc 23:29:39.4, ca hai kenh 1.
+- ESP-NOW khi mat Wi-Fi (23:27:25 - 23:29:40): Node 2 nhan 66/67 goi (seq 85 -> 151, thieu seq 130, mat 1,5 %);
+  Node 1 nhan 66 Ack.
+- Dieu khien cuc bo khi mat Wi-Fi: pump=ON 23:27:46.4, pump=OFF 23:28:18.4.
+- Han che: mo hinh AI bao nham lop 3 (loi cam bien) khoang 10 s (23:27:47 - 23:27:57, p = 0,36 - 0,71) trong khi
+  DHT20 khong loi; Node 2 vao safe mode, bom tat trong thoi gian do.
+- Rut USB Node 1 (khoang 23:33:24): Node 2 vao safe mode "data stale" luc 23:33:36.
+Ket luan lan 2: DAT (duy tri dieu khien cuc bo va tu noi lai khi Wi-Fi tro lai cung kenh).
+Log: docs/evidence/T06/failover2_node1.txt, failover2_node2.txt
