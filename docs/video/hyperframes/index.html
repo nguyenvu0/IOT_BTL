@@ -1,0 +1,250 @@
+<!doctype html>
+<html lang="vi" data-resolution="landscape">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=1920, height=1080" />
+<script src="https://cdn.jsdelivr.net/npm/gsap@3.15.0/dist/gsap.min.js"></script>
+<style>
+:root { --ground:#ffffff; --ground2:#e4f2ff; --ink:#0b2e59; --muted:#4f6a8a; --acc:#1e88e5; --on-acc:#ffffff; --line:#c5dcf2; }
+* { margin:0; padding:0; box-sizing:border-box; }
+html, body { width:1920px; height:1080px; overflow:hidden; background:var(--ground); }
+#root { position:relative; width:1920px; height:1080px; font-family:"Segoe UI", Arial, sans-serif; color:var(--ink);
+  background: radial-gradient(1300px 900px at 80% 10%, var(--ground2), var(--ground) 70%); }
+.scene { position:absolute; inset:0; }
+.frame { border:2px solid var(--line); border-radius:18px; overflow:hidden; background:#000; box-shadow:0 14px 40px rgba(30,90,160,.18); }
+.frame img { display:block; width:100%; height:100%; object-fit:contain; background:#fff; }
+.hero { position:absolute; left:120px; top:110px; width:760px; }
+.kicker { color:var(--acc); font-size:28px; font-weight:600; letter-spacing:.04em; }
+.big { font-size:104px; line-height:1.02; font-weight:800; letter-spacing:-.02em; margin:18px 0 14px; }
+.sub { font-size:38px; color:var(--muted); line-height:1.3; }
+.chips { display:flex; flex-wrap:wrap; gap:14px; margin-top:44px; }
+.chip { background:rgba(30,136,229,.10); border:1.5px solid var(--acc); color:var(--acc); padding:10px 22px; border-radius:40px; font-size:26px; font-weight:600; }
+.arch { position:absolute; right:110px; top:150px; width:880px; height:690px; }
+.foot { position:absolute; left:0; right:0; bottom:70px; text-align:center; color:var(--muted); font-size:26px; }
+.h2 { position:absolute; left:0; right:0; top:70px; text-align:center; font-size:64px; font-weight:800; color:var(--acc); }
+.photos { position:absolute; left:110px; right:110px; top:190px; display:flex; gap:60px; }
+.photos figure { flex:1; height:760px; position:relative; }
+.photos figure img { object-fit:cover; background:#000; }
+.photos figcaption { position:absolute; left:0; right:0; bottom:0; padding:18px 24px; font-size:28px; color:#fff; background:linear-gradient(transparent, rgba(0,0,0,.85)); }
+.aglist { position:absolute; left:500px; top:200px; }
+.ag { display:flex; align-items:center; gap:30px; margin-bottom:26px; font-size:40px; }
+.pill { display:inline-block; min-width:190px; text-align:center; background:var(--acc); color:var(--on-acc); font-weight:800; padding:8px 20px; border-radius:12px; font-size:32px; }
+.cc { position:absolute; inset:0; display:flex; flex-direction:column; align-items:center; justify-content:center; gap:26px; }
+.ccn { color:var(--muted); font-size:34px; letter-spacing:.08em; }
+.ccpill { background:var(--acc); color:var(--on-acc); font-size:110px; font-weight:900; padding:10px 60px; border-radius:26px; }
+.cct { font-size:72px; font-weight:800; color:var(--ink); }
+.ccw { font-size:38px; color:var(--acc); max-width:1500px; text-align:center; }
+.vid { position:absolute; left:110px; top:60px; width:540px; height:960px; object-fit:contain; background:#000;
+  border:2px solid var(--line); border-radius:28px; z-index:2; }
+.clipscene .phone { position:absolute; left:110px; top:60px; width:540px; height:960px; z-index:3; }
+.speed { position:absolute; left:18px; top:18px; background:#d93a3a; color:#fff; font-weight:800; font-size:30px; padding:4px 16px; border-radius:10px; }
+.panel { position:absolute; left:720px; top:60px; width:1090px; height:960px; background:rgba(255,255,255,.92); border:1.5px solid var(--line); box-shadow:0 14px 40px rgba(30,90,160,.12);
+  border-radius:28px; padding:44px 52px; display:flex; flex-direction:column; }
+.tag { align-self:flex-start; background:var(--acc); color:var(--on-acc); font-weight:900; font-size:34px; padding:6px 22px; border-radius:12px; }
+.pt { font-size:58px; font-weight:800; margin:18px 0 8px; }
+.watch { font-size:30px; color:var(--acc); margin-bottom:22px; }
+.bl { list-style:none; }
+.bl li { font-size:31px; line-height:1.35; margin:10px 0; padding-left:34px; position:relative; color:var(--ink); }
+.bl li::before { content:""; position:absolute; left:0; top:15px; width:14px; height:14px; border-radius:50%; background:var(--acc); }
+.ev { flex:1; min-height:0; margin-top:22px; }
+.log { margin-top:22px; background:#0b2e59; border:1.5px solid #0b2e59; border-radius:14px; padding:18px 22px;
+  font-family:Consolas, "Courier New", monospace; font-size:28px; line-height:1.5; color:#7ee08f; white-space:pre-wrap; }
+.ln { display:block; }
+.slist { position:absolute; left:250px; right:250px; top:190px; }
+.sr { display:grid; grid-template-columns:200px 440px 1fr; align-items:center; gap:24px; font-size:34px; margin-bottom:22px; }
+.mut { color:var(--muted); font-size:30px; }
+#prog { position:absolute; left:0; right:0; bottom:0; height:12px; background:#d6e8f8; z-index:10; }
+#bar { position:absolute; left:0; top:0; bottom:0; width:100%; background:var(--acc); transform-origin:left center; }
+#prog i { position:absolute; top:0; bottom:0; width:3px; background:var(--ground); }
+</style>
+</head>
+<body>
+<div id="root" data-composition-id="main" data-start="0" data-duration="580.97" data-width="1920" data-height="1080">
+<div id="intro" class="clip scene " data-start="0.00" data-duration="22.14">
+<div class="hero">
+  <div class="kicker">BTL IoT · HK261 · Yolo UNO S3 (ESP32-S3)</div>
+  <h1 class="big">SMART GREENHOUSE</h1>
+  <p class="sub">Giám sát và điều khiển vi khí hậu nhà kính hai nút</p>
+  <div class="chips"><span class="chip">TinyML</span><span class="chip">ESP-NOW</span><span class="chip">Webserver</span><span class="chip">CoreIOT</span><span class="chip">RuleChain</span><span class="chip">OTA</span></div>
+</div>
+<div class="arch frame"><img src="assets/fig_2_1_architecture.png"></div>
+<div class="foot">Chấp hành (quạt, bơm, sưởi) là mô phỏng bằng LED/LCD</div></div>
+<div id="hw" class="clip scene " data-start="22.14" data-duration="14.49">
+<h2 class="h2">Phần cứng</h2>
+<div class="photos"><figure class="frame"><img src="assets/node1.jpg"><figcaption>Node 1 · DHT20, cảm biến đất, LCD 0x21</figcaption></figure>
+<figure class="frame"><img src="assets/node2.jpg"><figcaption>Node 2 · LCD 0x27, LED D13 (quạt), NeoPixel</figcaption></figure></div></div>
+<div id="agenda" class="clip scene " data-start="36.63" data-duration="6.09"><h2 class="h2">Nội dung demo</h2><div class="aglist"><div class="ag"><span class="pill">T11</span><span>Dashboard CoreIOT</span></div><div class="ag"><span class="pill">T07</span><span>Webserver trên board</span></div><div class="ag"><span class="pill">T04</span><span>TinyML chạy trên Node 1</span></div><div class="ag"><span class="pill">T12 + T13</span><span>Alarm và thông báo</span></div><div class="ag"><span class="pill">T12</span><span>RuleChain → cloudAlert</span></div><div class="ag"><span class="pill">T06</span><span>ESP-NOW khi mất Wi-Fi</span></div><div class="ag"><span class="pill">T14</span><span>Cập nhật firmware OTA</span></div></div></div>
+<div id="c1card" class="clip scene " data-start="42.72" data-duration="4.50">
+<div class="cc"><div class="ccn">Phần 1/7</div><div class="ccpill">T11</div>
+<div class="cct">Dashboard CoreIOT</div><div class="ccw">Bấm công tắc trên dashboard → LED và LCD Node 2 đổi theo</div></div></div>
+<video id="c1v" class="clip vid" src="assets/t11.mp4" muted playsinline data-start="47.22" data-duration="67.00"></video>
+<div id="c1" class="clip scene clipscene" data-start="47.22" data-duration="67.00">
+<div class="phone"><span class="speed">x1</span></div>
+<div class="panel"><span class="tag">T11</span><h3 class="pt">Dashboard CoreIOT</h3>
+<p class="watch">Xem: Bấm công tắc trên dashboard → LED và LCD Node 2 đổi theo</p><ul class="bl"><li>Gauge, thẻ giá trị, bảng alarm, công tắc RPC</li><li>Manual: setFan / setPump / setHeater tới board</li><li>Auto: board từ chối lệnh (auto_mode)</li></ul><div class="ev frame"><img src="assets/dashboard.png"></div><pre class='log'><span class="ln">[RPC] id=12 method=setFan -&gt; ok</span><span class="ln">[ACT] fan=ON pump=ON (manual)</span><span class="ln">[ACT] fan=OFF pump=ON (manual)</span></pre></div></div>
+<div id="c2card" class="clip scene " data-start="114.22" data-duration="4.50">
+<div class="cc"><div class="ccn">Phần 2/7</div><div class="ccpill">T07</div>
+<div class="cct">Webserver trên board</div><div class="ccw">Trang web chạy ngay trên ESP32, điều khiển không cần cloud</div></div></div>
+<video id="c2v" class="clip vid" src="assets/t07.mp4" muted playsinline data-start="118.72" data-duration="76.00"></video>
+<div id="c2" class="clip scene clipscene" data-start="118.72" data-duration="76.00">
+<div class="phone"><span class="speed">x2</span></div>
+<div class="panel"><span class="tag">T07</span><h3 class="pt">Webserver trên board</h3>
+<p class="watch">Xem: Trang web chạy ngay trên ESP32, điều khiển không cần cloud</p><ul class="bl"><li>4 tab: Trang chủ · Điều khiển · Thông tin · Cài đặt</li><li>/api/state: 178,8 ms (Node 1) · 62,6 ms (Node 2)</li><li>Mất Wi-Fi → AP cứu hộ 192.168.4.1</li></ul><div class="ev frame"><img src="assets/node2_control.png"></div></div></div>
+<div id="c3card" class="clip scene " data-start="194.72" data-duration="4.50">
+<div class="cc"><div class="ccn">Phần 3/7</div><div class="ccpill">T04</div>
+<div class="cct">TinyML chạy trên Node 1</div><div class="ccw">Số cuối dòng 1 LCD là lớp AI: 0 → 1 → 2</div></div></div>
+<video id="c3v" class="clip vid" src="assets/t04.mp4" muted playsinline data-start="199.22" data-duration="96.80"></video>
+<div id="c3" class="clip scene clipscene" data-start="199.22" data-duration="96.80">
+<div class="phone"><span class="speed">x2</span></div>
+<div class="panel"><span class="tag">T04</span><h3 class="pt">TinyML chạy trên Node 1</h3>
+<p class="watch">Xem: Số cuối dòng 1 LCD là lớp AI: 0 → 1 → 2</p><ul class="bl"><li>MLP 15→32→16→4, suy luận ≈ 0,3 ms</li><li>0 bình thường · 1 đất khô · 2 nóng ẩm · 3 lỗi</li><li>Dữ liệu thật 12 phiên · acc test 93,94 %</li><li>Hạn chế: đôi lúc báo nhầm lớp 3</li></ul><div class="ev frame"><img src="assets/confusion_test_real.png"></div></div></div>
+<div id="c4card" class="clip scene " data-start="296.02" data-duration="4.50">
+<div class="cc"><div class="ccn">Phần 4/7</div><div class="ccpill">T12 + T13</div>
+<div class="cct">Alarm và thông báo</div><div class="ccw">Đất khô → alarm Low soil moisture → thông báo trên chuông</div></div></div>
+<video id="c4v" class="clip vid" src="assets/t13.mp4" muted playsinline data-start="300.52" data-duration="68.80"></video>
+<div id="c4" class="clip scene clipscene" data-start="300.52" data-duration="68.80">
+<div class="phone"><span class="speed">x2</span></div>
+<div class="panel"><span class="tag">T12 + T13</span><h3 class="pt">Alarm và thông báo</h3>
+<p class="watch">Xem: Đất khô → alarm Low soil moisture → thông báo trên chuông</p><ul class="bl"><li>Alarm rule: soil &lt; 20 % tạo, ≥ 25 % đóng</li><li>Notification center gửi lên chuông web</li><li>Có cả thông báo thiết bị mất kết nối</li></ul><div class="ev frame"><img src="assets/device_inactive.png"></div></div></div>
+<div id="c5card" class="clip scene " data-start="369.32" data-duration="4.50">
+<div class="cc"><div class="ccn">Phần 5/7</div><div class="ccpill">T12</div>
+<div class="cct">RuleChain → cloudAlert</div><div class="ccw">Dòng 2 LCD Node 2 đổi thành &#x27;Low soil moistur&#x27;</div></div></div>
+<video id="c5v" class="clip vid" src="assets/t12.mp4" muted playsinline data-start="373.82" data-duration="32.00"></video>
+<div id="c5" class="clip scene clipscene" data-start="373.82" data-duration="32.00">
+<div class="phone"><span class="speed">x1</span></div>
+<div class="panel"><span class="tag">T12</span><h3 class="pt">RuleChain → cloudAlert</h3>
+<p class="watch">Xem: Dòng 2 LCD Node 2 đổi thành &#x27;Low soil moistur&#x27;</p><ul class="bl"><li>Alarm Created → Script → Change Originator</li><li>→ RPC cloudAlert xuống Node 2 (quan hệ Manages)</li><li>LCD hiện cảnh báo, đèn chớp vàng 10 s</li></ul><div class="ev frame"><img src="assets/rulechain_node1_rpc.png"></div><pre class='log'><span class="ln">00:29:21 [RPC] cloudAlert level=1 msg=&#x27;Low soil moistur&#x27;</span><span class="ln">00:29:21 [RPC] method=cloudAlert -&gt; ok</span><span class="ln">00:30:21 [RPC] cloudAlert level=0 msg=&#x27;&#x27;</span></pre></div></div>
+<div id="c6card" class="clip scene " data-start="405.82" data-duration="4.50">
+<div class="cc"><div class="ccn">Phần 6/7</div><div class="ccpill">T06</div>
+<div class="cct">ESP-NOW khi mất Wi-Fi</div><div class="ccw">Tắt Wi-Fi: Node 2 vẫn nhận dữ liệu và tự bật bơm</div></div></div>
+<video id="c6v" class="clip vid" src="assets/t06.mp4" muted playsinline data-start="410.32" data-duration="79.80"></video>
+<div id="c6" class="clip scene clipscene" data-start="410.32" data-duration="79.80">
+<div class="phone"><span class="speed">x3</span></div>
+<div class="panel"><span class="tag">T06</span><h3 class="pt">ESP-NOW khi mất Wi-Fi</h3>
+<p class="watch">Xem: Tắt Wi-Fi: Node 2 vẫn nhận dữ liệu và tự bật bơm</p><ul class="bl"><li>ESPNOW_CHANNEL = 1 giữ kênh khi mất router</li><li>Mất Wi-Fi 2 phút 15 s: nhận 66/67 gói</li><li>AP cứu hộ sau 60 s · tự nối lại</li><li>Đoạn có mật khẩu đã làm mờ</li></ul><pre class='log'><span class="ln">23:27:25 [WIFI] connection lost</span><span class="ln">23:27:46 [ACT] pump=ON (auto)</span><span class="ln">23:28:25 [WIFI] rescue AP up ch=1</span><span class="ln">23:29:30 [WIFI] connected ch=1</span></pre></div></div>
+<div id="c7card" class="clip scene " data-start="490.12" data-duration="4.50">
+<div class="cc"><div class="ccn">Phần 7/7</div><div class="ccpill">T14</div>
+<div class="cct">Cập nhật firmware OTA</div><div class="ccw">fw_version 1.0.1 → 1.0.3 · fw_state = UPDATED</div></div></div>
+<video id="c7v" class="clip vid" src="assets/t14.mp4" muted playsinline data-start="494.62" data-duration="66.80"></video>
+<div id="c7" class="clip scene clipscene" data-start="494.62" data-duration="66.80">
+<div class="phone"><span class="speed">x1.5</span></div>
+<div class="panel"><span class="tag">T14</span><h3 class="pt">Cập nhật firmware OTA</h3>
+<p class="watch">Xem: fw_version 1.0.1 → 1.0.3 · fw_state = UPDATED</p><ul class="bl"><li>Gói 1 068 400 B · SHA-256 · chunk 4 KB qua MQTT</li><li>Tải 49,8 s · UPDATED sau 53,7 s</li><li>Mạng lỗi: thử tối đa 3 lần, giữ bản cũ</li></ul><div class="ev frame"><img src="assets/fig_4_1_espnow_ota.png"></div><pre class='log'><span class="ln">16:45:50 [OTA] start 1.0.1 -&gt; 1.0.3</span><span class="ln">16:46:40 [OTA] downloaded in 49839 ms</span><span class="ln">16:46:41 [MAIN] greenhouse-node2 v1.0.3 boot</span><span class="ln">16:46:43 [OTA] after reboot -&gt; UPDATED</span></pre></div></div>
+<div id="sum" class="clip scene " data-start="561.42" data-duration="19.55"><h2 class="h2">Tổng kết minh chứng</h2><div class="slist"><div class="sr"><span class="pill">T04</span><b>TinyML trên thiết bị</b><span class="mut">acc 93,94 % · video đổi lớp</span></div><div class="sr"><span class="pill">T05</span><b>Thu dữ liệu, huấn luyện</b><span class="mut">12 phiên thật · model.h</span></div><div class="sr"><span class="pill">T06</span><b>ESP-NOW</b><span class="mut">0 % mất gói · 66/67 khi mất Wi-Fi</span></div><div class="sr"><span class="pill">T07</span><b>Webserver</b><span class="mut">4 trang · AP cứu hộ</span></div><div class="sr"><span class="pill">T11</span><b>Dashboard CoreIOT</b><span class="mut">RPC hai chiều có log</span></div><div class="sr"><span class="pill">T12</span><b>RuleChain</b><span class="mut">alarm → cloudAlert tới Node 2</span></div><div class="sr"><span class="pill">T13</span><b>Notification</b><span class="mut">alarm, mất kết nối</span></div><div class="sr"><span class="pill">T14</span><b>OTA</b><span class="mut">UPDATED 40,0 s · 53,7 s</span></div></div>
+<div class="foot">Log, số đo, JSON: docs/evidence · docs/measurements · cloud/</div></div>
+<div id="prog" class="clip" data-start="0" data-duration="580.97"><div id="bar"></div><i style="left:3.812%"></i><i style="left:6.305%"></i><i style="left:7.353%"></i><i style="left:19.660%"></i><i style="left:33.516%"></i><i style="left:50.953%"></i><i style="left:63.569%"></i><i style="left:69.852%"></i><i style="left:84.362%"></i><i style="left:96.635%"></i><i style="left:100.000%"></i></div>
+</div>
+<script>
+window.__timelines = window.__timelines || {};
+const tl = gsap.timeline({ paused: true });
+tl.fromTo("#bar", { scaleX: 0 }, { scaleX: 1, duration: 580.97, ease: "none" }, 0);
+tl.to("#intro",{opacity:0,duration:0.4,ease:"power2.in"},21.74);
+tl.fromTo("#intro .sub, #intro .kicker",{opacity:0.0},{opacity:1,duration:0.6},0.2);
+tl.fromTo("#intro .chip",{opacity:0,y:14},{opacity:1,y:0,duration:0.55,stagger:0.08,ease:"power3.out"},1.20);
+tl.fromTo("#intro .arch",{opacity:0,scale:0.92},{opacity:1,scale:1,duration:0.9,ease:"power3.out"},1.00);
+tl.fromTo("#hw",{opacity:0},{opacity:1,duration:0.45,ease:"power2.out"},22.14);
+tl.to("#hw",{opacity:0,duration:0.4,ease:"power2.in"},36.23);
+tl.fromTo("#hw figure",{opacity:0,y:40},{opacity:1,y:0,duration:0.8,stagger:0.3,ease:"power3.out"},22.54);
+tl.fromTo("#agenda",{opacity:0},{opacity:1,duration:0.45,ease:"power2.out"},36.63);
+tl.to("#agenda",{opacity:0,duration:0.4,ease:"power2.in"},42.32);
+tl.fromTo("#agenda .ag",{opacity:0,y:0},{opacity:1,y:0,duration:0.5,stagger:0.12,ease:"power3.out"},37.03);
+tl.fromTo("#agenda .ag",{x:-40},{x:0,duration:0.5,stagger:0.12,ease:"power3.out"},37.03);
+tl.fromTo("#c1card",{opacity:0},{opacity:1,duration:0.45,ease:"power2.out"},42.72);
+tl.to("#c1card",{opacity:0,duration:0.4,ease:"power2.in"},46.82);
+tl.fromTo("#c1card .ccpill",{scale:0.6,opacity:0},{scale:1,opacity:1,duration:0.6,ease:"back.out(1.8)"},42.87);
+tl.fromTo("#c1card .cct, #c1card .ccw",{opacity:0,y:24},{opacity:1,y:0,duration:0.55,stagger:0.15,ease:"power3.out"},43.17);
+tl.fromTo("#c1",{opacity:0},{opacity:1,duration:0.45,ease:"power2.out"},47.22);
+tl.to("#c1",{opacity:0,duration:0.4,ease:"power2.in"},113.82);
+tl.fromTo("#c1v",{opacity:0},{opacity:1,duration:0.45},47.22);
+tl.to("#c1v",{opacity:0,duration:0.4},113.82);
+tl.fromTo("#c1 .panel",{x:60,opacity:0},{x:0,opacity:1,duration:0.7,ease:"power3.out"},47.42);
+tl.fromTo("#c1 .bl li",{opacity:0,y:0},{opacity:1,y:0,duration:0.5,stagger:0.18,ease:"power3.out"},48.02);
+tl.fromTo("#c1 .bl li",{x:30},{x:0,duration:0.5,stagger:0.18,ease:"power3.out"},48.02);
+tl.fromTo("#c1 .ev",{opacity:0,y:30},{opacity:1,y:0,duration:0.7,ease:"power3.out"},49.02);
+tl.fromTo("#c1 .log",{opacity:0},{opacity:1,duration:0.4},49.62);
+tl.fromTo("#c1 .ln",{opacity:0,x:-12},{opacity:1,x:0,duration:0.3,stagger:0.6},49.82);
+tl.fromTo("#c2card",{opacity:0},{opacity:1,duration:0.45,ease:"power2.out"},114.22);
+tl.to("#c2card",{opacity:0,duration:0.4,ease:"power2.in"},118.32);
+tl.fromTo("#c2card .ccpill",{scale:0.6,opacity:0},{scale:1,opacity:1,duration:0.6,ease:"back.out(1.8)"},114.37);
+tl.fromTo("#c2card .cct, #c2card .ccw",{opacity:0,y:24},{opacity:1,y:0,duration:0.55,stagger:0.15,ease:"power3.out"},114.67);
+tl.fromTo("#c2",{opacity:0},{opacity:1,duration:0.45,ease:"power2.out"},118.72);
+tl.to("#c2",{opacity:0,duration:0.4,ease:"power2.in"},194.32);
+tl.fromTo("#c2v",{opacity:0},{opacity:1,duration:0.45},118.72);
+tl.to("#c2v",{opacity:0,duration:0.4},194.32);
+tl.fromTo("#c2 .panel",{x:60,opacity:0},{x:0,opacity:1,duration:0.7,ease:"power3.out"},118.92);
+tl.fromTo("#c2 .bl li",{opacity:0,y:0},{opacity:1,y:0,duration:0.5,stagger:0.18,ease:"power3.out"},119.52);
+tl.fromTo("#c2 .bl li",{x:30},{x:0,duration:0.5,stagger:0.18,ease:"power3.out"},119.52);
+tl.fromTo("#c2 .ev",{opacity:0,y:30},{opacity:1,y:0,duration:0.7,ease:"power3.out"},120.52);
+tl.fromTo("#c3card",{opacity:0},{opacity:1,duration:0.45,ease:"power2.out"},194.72);
+tl.to("#c3card",{opacity:0,duration:0.4,ease:"power2.in"},198.82);
+tl.fromTo("#c3card .ccpill",{scale:0.6,opacity:0},{scale:1,opacity:1,duration:0.6,ease:"back.out(1.8)"},194.87);
+tl.fromTo("#c3card .cct, #c3card .ccw",{opacity:0,y:24},{opacity:1,y:0,duration:0.55,stagger:0.15,ease:"power3.out"},195.17);
+tl.fromTo("#c3",{opacity:0},{opacity:1,duration:0.45,ease:"power2.out"},199.22);
+tl.to("#c3",{opacity:0,duration:0.4,ease:"power2.in"},295.62);
+tl.fromTo("#c3v",{opacity:0},{opacity:1,duration:0.45},199.22);
+tl.to("#c3v",{opacity:0,duration:0.4},295.62);
+tl.fromTo("#c3 .panel",{x:60,opacity:0},{x:0,opacity:1,duration:0.7,ease:"power3.out"},199.42);
+tl.fromTo("#c3 .bl li",{opacity:0,y:0},{opacity:1,y:0,duration:0.5,stagger:0.18,ease:"power3.out"},200.02);
+tl.fromTo("#c3 .bl li",{x:30},{x:0,duration:0.5,stagger:0.18,ease:"power3.out"},200.02);
+tl.fromTo("#c3 .ev",{opacity:0,y:30},{opacity:1,y:0,duration:0.7,ease:"power3.out"},201.02);
+tl.fromTo("#c4card",{opacity:0},{opacity:1,duration:0.45,ease:"power2.out"},296.02);
+tl.to("#c4card",{opacity:0,duration:0.4,ease:"power2.in"},300.12);
+tl.fromTo("#c4card .ccpill",{scale:0.6,opacity:0},{scale:1,opacity:1,duration:0.6,ease:"back.out(1.8)"},296.17);
+tl.fromTo("#c4card .cct, #c4card .ccw",{opacity:0,y:24},{opacity:1,y:0,duration:0.55,stagger:0.15,ease:"power3.out"},296.47);
+tl.fromTo("#c4",{opacity:0},{opacity:1,duration:0.45,ease:"power2.out"},300.52);
+tl.to("#c4",{opacity:0,duration:0.4,ease:"power2.in"},368.92);
+tl.fromTo("#c4v",{opacity:0},{opacity:1,duration:0.45},300.52);
+tl.to("#c4v",{opacity:0,duration:0.4},368.92);
+tl.fromTo("#c4 .panel",{x:60,opacity:0},{x:0,opacity:1,duration:0.7,ease:"power3.out"},300.72);
+tl.fromTo("#c4 .bl li",{opacity:0,y:0},{opacity:1,y:0,duration:0.5,stagger:0.18,ease:"power3.out"},301.32);
+tl.fromTo("#c4 .bl li",{x:30},{x:0,duration:0.5,stagger:0.18,ease:"power3.out"},301.32);
+tl.fromTo("#c4 .ev",{opacity:0,y:30},{opacity:1,y:0,duration:0.7,ease:"power3.out"},302.32);
+tl.fromTo("#c5card",{opacity:0},{opacity:1,duration:0.45,ease:"power2.out"},369.32);
+tl.to("#c5card",{opacity:0,duration:0.4,ease:"power2.in"},373.42);
+tl.fromTo("#c5card .ccpill",{scale:0.6,opacity:0},{scale:1,opacity:1,duration:0.6,ease:"back.out(1.8)"},369.47);
+tl.fromTo("#c5card .cct, #c5card .ccw",{opacity:0,y:24},{opacity:1,y:0,duration:0.55,stagger:0.15,ease:"power3.out"},369.77);
+tl.fromTo("#c5",{opacity:0},{opacity:1,duration:0.45,ease:"power2.out"},373.82);
+tl.to("#c5",{opacity:0,duration:0.4,ease:"power2.in"},405.42);
+tl.fromTo("#c5v",{opacity:0},{opacity:1,duration:0.45},373.82);
+tl.to("#c5v",{opacity:0,duration:0.4},405.42);
+tl.fromTo("#c5 .panel",{x:60,opacity:0},{x:0,opacity:1,duration:0.7,ease:"power3.out"},374.02);
+tl.fromTo("#c5 .bl li",{opacity:0,y:0},{opacity:1,y:0,duration:0.5,stagger:0.18,ease:"power3.out"},374.62);
+tl.fromTo("#c5 .bl li",{x:30},{x:0,duration:0.5,stagger:0.18,ease:"power3.out"},374.62);
+tl.fromTo("#c5 .ev",{opacity:0,y:30},{opacity:1,y:0,duration:0.7,ease:"power3.out"},375.62);
+tl.fromTo("#c5 .log",{opacity:0},{opacity:1,duration:0.4},376.22);
+tl.fromTo("#c5 .ln",{opacity:0,x:-12},{opacity:1,x:0,duration:0.3,stagger:0.6},376.42);
+tl.fromTo("#c6card",{opacity:0},{opacity:1,duration:0.45,ease:"power2.out"},405.82);
+tl.to("#c6card",{opacity:0,duration:0.4,ease:"power2.in"},409.92);
+tl.fromTo("#c6card .ccpill",{scale:0.6,opacity:0},{scale:1,opacity:1,duration:0.6,ease:"back.out(1.8)"},405.97);
+tl.fromTo("#c6card .cct, #c6card .ccw",{opacity:0,y:24},{opacity:1,y:0,duration:0.55,stagger:0.15,ease:"power3.out"},406.27);
+tl.fromTo("#c6",{opacity:0},{opacity:1,duration:0.45,ease:"power2.out"},410.32);
+tl.to("#c6",{opacity:0,duration:0.4,ease:"power2.in"},489.72);
+tl.fromTo("#c6v",{opacity:0},{opacity:1,duration:0.45},410.32);
+tl.to("#c6v",{opacity:0,duration:0.4},489.72);
+tl.fromTo("#c6 .panel",{x:60,opacity:0},{x:0,opacity:1,duration:0.7,ease:"power3.out"},410.52);
+tl.fromTo("#c6 .bl li",{opacity:0,y:0},{opacity:1,y:0,duration:0.5,stagger:0.18,ease:"power3.out"},411.12);
+tl.fromTo("#c6 .bl li",{x:30},{x:0,duration:0.5,stagger:0.18,ease:"power3.out"},411.12);
+tl.fromTo("#c6 .log",{opacity:0},{opacity:1,duration:0.4},412.72);
+tl.fromTo("#c6 .ln",{opacity:0,x:-12},{opacity:1,x:0,duration:0.3,stagger:0.6},412.92);
+tl.fromTo("#c7card",{opacity:0},{opacity:1,duration:0.45,ease:"power2.out"},490.12);
+tl.to("#c7card",{opacity:0,duration:0.4,ease:"power2.in"},494.22);
+tl.fromTo("#c7card .ccpill",{scale:0.6,opacity:0},{scale:1,opacity:1,duration:0.6,ease:"back.out(1.8)"},490.27);
+tl.fromTo("#c7card .cct, #c7card .ccw",{opacity:0,y:24},{opacity:1,y:0,duration:0.55,stagger:0.15,ease:"power3.out"},490.57);
+tl.fromTo("#c7",{opacity:0},{opacity:1,duration:0.45,ease:"power2.out"},494.62);
+tl.to("#c7",{opacity:0,duration:0.4,ease:"power2.in"},561.02);
+tl.fromTo("#c7v",{opacity:0},{opacity:1,duration:0.45},494.62);
+tl.to("#c7v",{opacity:0,duration:0.4},561.02);
+tl.fromTo("#c7 .panel",{x:60,opacity:0},{x:0,opacity:1,duration:0.7,ease:"power3.out"},494.82);
+tl.fromTo("#c7 .bl li",{opacity:0,y:0},{opacity:1,y:0,duration:0.5,stagger:0.18,ease:"power3.out"},495.42);
+tl.fromTo("#c7 .bl li",{x:30},{x:0,duration:0.5,stagger:0.18,ease:"power3.out"},495.42);
+tl.fromTo("#c7 .ev",{opacity:0,y:30},{opacity:1,y:0,duration:0.7,ease:"power3.out"},496.42);
+tl.fromTo("#c7 .log",{opacity:0},{opacity:1,duration:0.4},497.02);
+tl.fromTo("#c7 .ln",{opacity:0,x:-12},{opacity:1,x:0,duration:0.3,stagger:0.6},497.22);
+tl.fromTo("#sum",{opacity:0},{opacity:1,duration:0.45,ease:"power2.out"},561.42);
+tl.to("#sum",{opacity:0,duration:0.4,ease:"power2.in"},580.57);
+tl.fromTo("#sum .sr",{opacity:0,y:20},{opacity:1,y:0,duration:0.5,stagger:0.12,ease:"power3.out"},561.82);
+window.__timelines["main"] = tl;
+tl.seek(0);
+</script>
+</body>
+</html>

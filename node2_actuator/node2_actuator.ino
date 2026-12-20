@@ -1,0 +1,68 @@
+// node2_actuator/node2_actuator.ino
+// Node 2 (chap hanh): khoi tao va tao task. Logic nam trong task_*.cpp.
+#include <Wire.h>
+#include <app_log.h>
+#include "config.h"
+#include "shared_data.h"
+#include "tasks.h"
+
+namespace {
+struct TaskEntry {
+  const char *name;
+  TaskFunction_t fn;
+  uint32_t stack;
+  UBaseType_t prio;
+  TaskHandle_t handle;
+};
+
+TaskEntry appTasks[] = {
+    {"control", taskControl, STACK_CONTROL, PRIO_CONTROL, nullptr},
+    {"display", taskDisplay, STACK_DISPLAY, PRIO_DISPLAY, nullptr},
+    {"actuator", taskActuator, STACK_ACTUATOR, PRIO_ACTUATOR, nullptr},
+    {"coreiot", taskCoreiot, STACK_COREIOT, PRIO_COREIOT, nullptr},
+    {"espnow", taskEspnowRx, STACK_ESPNOW, PRIO_ESPNOW, nullptr},
+    {"web", taskWeb, STACK_WEB, PRIO_WEB, nullptr},
+};
+
+// Dong STATS dung de ve do thi heap va chot stack (CLAUDE.md 4.1, 4.2).
+void taskStats(void *) {
+  for (;;) {
+    vTaskDelay(pdMS_TO_TICKS(STATS_PERIOD_MS));
+#if DEBUG_LOG
+    char line[192];  // = LOG_LINE_MAX cua app_log; 7 task x ~14 ky tu
+    int n = snprintf(line, sizeof(line), "up=%lus heap=%u minheap=%u stack_free:",
+                     (unsigned long)(millis() / 1000), (unsigned)ESP.getFreeHeap(), (unsigned)ESP.getMinFreeHeap());
+    for (const TaskEntry &t : appTasks) {
+      if (t.handle == nullptr || n < 0 || n >= (int)sizeof(line)) continue;
+      n += snprintf(line + n, sizeof(line) - n, " %s=%u", t.name, (unsigned)uxTaskGetStackHighWaterMark(t.handle));
+    }
+    appLog("STATS", "%s", line);
+#endif
+  }
+}
+}  // namespace
+
+void setup() {
+  Serial.begin(115200);
+#if ARDUINO_USB_CDC_ON_BOOT
+  // KHONG dat 0: HWCDC::write() dung bien dem tries=timeout, tries-- tu 0 tran thanh ~4 ty nen task ghi log bi
+  // chan vo han khi may tinh noi USB nhung khong doc cong. Gia tri duong nho de bo qua log sau ~vai ms.
+  Serial.setTxTimeoutMs(SERIAL_TX_TIMEOUT_MS);
+#endif
+  logInit();
+  sharedInit();
+  coreiotLoadConfig();  // truoc khi tao task: web va coreiot cung doc config_store
+  Wire.begin();  // mot lan duy nhat; chi task display dung I2C o Node 2
+  appLog("MAIN", "%s v%s boot", FW_TITLE, FW_VERSION);
+
+  for (TaskEntry &t : appTasks) {
+    if (xTaskCreate(t.fn, t.name, t.stack, nullptr, t.prio, &t.handle) != pdPASS) {
+      appLog("MAIN", "create task %s FAILED", t.name);
+    }
+  }
+  xTaskCreate(taskStats, "stats", STACK_STATS, nullptr, PRIO_STATS, nullptr);
+}
+
+void loop() {
+  vTaskDelay(portMAX_DELAY);
+}
