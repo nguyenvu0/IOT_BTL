@@ -1,0 +1,853 @@
+<!doctype html>
+<html lang="vi"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Hướng dẫn cấu hình CoreIOT bằng tay</title>
+<style>
+:root{--bg:#fff;--fg:#1d2433;--muted:#5b6475;--line:#dfe3ea;--brand:#1769d6;--soft:#f3f6fb;--code:#0f1b2d;--warn:#fff7e0;--warnb:#e0a800}
+@media (prefers-color-scheme:dark){:root{--bg:#12161d;--fg:#e6e9ef;--muted:#9aa4b5;--line:#2a3140;--brand:#6aa8ff;--soft:#1a2030;--code:#0b0f16;--warn:#2b2410;--warnb:#b58900}}
+*{box-sizing:border-box} html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--fg);font:16px/1.65 system-ui,"Segoe UI",Roboto,sans-serif}
+.wrap{display:grid;grid-template-columns:270px minmax(0,1fr);gap:0;max-width:1200px;margin:0 auto}
+nav{position:sticky;top:0;align-self:start;height:100vh;overflow:auto;padding:20px 14px 40px 20px;border-right:1px solid var(--line);font-size:14px}
+nav .t{font-weight:700;margin-bottom:10px} nav ul{list-style:none;margin:0;padding-left:12px} nav>div>ul{padding-left:0}
+nav a{display:block;padding:3px 8px;border-radius:6px;color:var(--muted);text-decoration:none} nav a:hover{background:var(--soft);color:var(--brand)}
+main{padding:28px 32px 80px;min-width:0}
+h1{font-size:1.9rem;margin:0 0 .6em} h2{font-size:1.45rem;margin:2.2em 0 .6em;padding-top:.6em;border-top:2px solid var(--line);scroll-margin-top:12px}
+h3{font-size:1.15rem;margin:1.6em 0 .4em;color:var(--brand)}
+blockquote{margin:1em 0;padding:.7em 1em;background:var(--warn);border-left:4px solid var(--warnb);border-radius:6px} blockquote p{margin:.3em 0}
+table{border-collapse:collapse;width:100%;margin:1em 0;font-size:14.5px;display:block;overflow-x:auto}
+th,td{border:1px solid var(--line);padding:7px 10px;text-align:left;vertical-align:top} th{background:var(--soft)}
+code{background:var(--soft);padding:.1em .35em;border-radius:4px;font:13.5px/1.4 ui-monospace,Consolas,monospace}
+pre{position:relative;background:var(--code);color:#e8edf5;padding:14px 16px;border-radius:8px;overflow:auto} pre code{background:none;color:inherit;padding:0}
+.cp{position:absolute;top:6px;right:6px;border:1px solid #3a4558;background:#1b2536;color:#cfd8e6;border-radius:6px;padding:2px 9px;font-size:12px;cursor:pointer}
+li{margin:.25em 0} li.task{list-style:none;margin-left:-1.3em} li.task label{cursor:pointer} li.task input{width:1.1em;height:1.1em;margin-right:.4em;vertical-align:-2px}
+li.task input:checked+*{}
+hr{border:0;border-top:1px solid var(--line);margin:2em 0}
+.bar{position:sticky;top:0;z-index:5;background:var(--bg);padding:6px 0 10px;border-bottom:1px solid var(--line);font-size:14px;color:var(--muted)}
+@media (max-width:860px){.wrap{grid-template-columns:1fr} nav{position:static;height:auto;border-right:0;border-bottom:1px solid var(--line)} main{padding:20px 16px 60px}}
+</style></head><body>
+<div class="wrap"><nav><div class="t">Mục lục</div><div class="toc">
+<ul>
+<li><a href="#muc-luc">Mục lục</a></li>
+<li><a href="#bang-ten-co-inh-khong-oi">Bảng tên cố định (không đổi)</a></li>
+<li><a href="#0-chuan-bi-va-kiem-tra-quyen">0. Chuẩn bị và kiểm tra quyền</a></li>
+<li><a href="#1-tao-device-profile">1. Tạo Device profile</a></li>
+<li><a href="#2-tao-device-va-lay-token">2. Tạo Device và lấy token</a></li>
+<li><a href="#3-test-ket-noi-khong-can-board">3. Test kết nối không cần board</a></li>
+<li><a href="#4-nap-board-va-xem-du-lieu-that">4. Nạp board và xem dữ liệu thật</a></li>
+<li><a href="#5-dashboard-smart-greenhouse-t11">5. Dashboard Smart Greenhouse (T11)</a><ul>
+<li><a href="#51-tao-dashboard-va-alias">5.1 Tạo dashboard và alias</a></li>
+<li><a href="#52-them-widget-lap-cho-tung-dong">5.2 Thêm widget (lặp cho từng dòng)</a></li>
+<li><a href="#52b-them-tung-widget-lam-theo-ung-cua-so-ban-ang-thay">5.2b Thêm từng widget: làm theo đúng cửa sổ bạn đang thấy</a></li>
+<li><a href="#53-post-processing-oi-so-thanh-chu">5.3 Post-processing (đổi số thành chữ)</a></li>
+<li><a href="#54-cau-hinh-widget-ieu-khien-rpc">5.4 Cấu hình widget điều khiển RPC</a></li>
+<li><a href="#55-kiem-thu-dashboard">5.5 Kiểm thử dashboard</a></li>
+</ul>
+</li>
+<li><a href="#6-quan-he-node1-node2">6. Quan hệ Node1 → Node2</a></li>
+<li><a href="#7-alarm-rules-tren-device-profile">7. Alarm rules trên Device profile</a><ul>
+<li><a href="#71-profile_node1">7.1 Profile_Node1</a></li>
+<li><a href="#72-profile_node2">7.2 Profile_Node2</a></li>
+<li><a href="#73-test-alarm">7.3 Test alarm</a></li>
+</ul>
+</li>
+<li><a href="#8-rulechain-t12">8. RuleChain (T12)</a><ul>
+<li><a href="#81-cach-nhanh-import-file-co-san">8.1 Cách nhanh: import file có sẵn</a></li>
+<li><a href="#82-so-o-can-co-rc_node1_ingest">8.2 Sơ đồ cần có (RC_Node1_Ingest)</a></li>
+<li><a href="#83-dung-tay">8.3 Dựng tay</a></li>
+<li><a href="#84-gan-chuoi-vao-profile-bat-buoc">8.4 Gắn chuỗi vào profile (bắt buộc)</a></li>
+<li><a href="#85-go-loi">8.5 Gỡ lỗi</a></li>
+<li><a href="#86-kiem-thu-t12">8.6 Kiểm thử T12</a></li>
+</ul>
+</li>
+<li><a href="#9-notification-t13">9. Notification (T13)</a></li>
+<li><a href="#10-ota-t14-lam-sau-cung">10. OTA (T14) – làm sau cùng</a></li>
+<li><a href="#11-xuat-file-va-minh-chung">11. Xuất file và minh chứng</a></li>
+<li><a href="#12-su-co-thuong-gap">12. Sự cố thường gặp</a></li>
+</ul>
+</div>
+</nav>
+<main><div class="bar">Đã tick: <b id="done">0</b>/<b id="total">0</b> mục — tiến độ lưu trong trình duyệt này</div>
+<h1 id="huong-dan-cau-hinh-coreiot-bang-tay-tung-buoc">HƯỚNG DẪN CẤU HÌNH COREIOT BẰNG TAY – TỪNG BƯỚC</h1>
+<blockquote>
+<p>Dành cho người thao tác trực tiếp trên https://app.coreiot.io. Đi đúng thứ tự, xong bước nào tick bước đó.
+<strong>Lưu ý về độ tin cậy:</strong> hướng dẫn viết theo giao diện ThingsBoard (CoreIOT dựa trên nó), <strong>chưa kiểm chứng từng nút trên server CoreIOT của lớp</strong>. Tên menu/nút có thể khác một chút: tìm mục tương đương và chụp lại ảnh cho báo cáo.
+<strong>Bảo mật:</strong> Access Token chỉ nằm trong <code>secrets.h</code>. Không dán vào chat, GitHub, báo cáo; che token trong ảnh chụp.
+Tên khóa telemetry và tên RPC phải <strong>đúng y</strong> như bảng dưới (khớp <code>common/protocol.h</code>).</p>
+</blockquote>
+<h2 id="muc-luc">Mục lục</h2>
+<ol start="0">
+<li>Chuẩn bị và kiểm tra quyền</li>
+<li>Tạo Device profile</li>
+<li>Tạo Device và lấy token</li>
+<li>Test kết nối không cần board</li>
+<li>Nạp board, xem dữ liệu thật</li>
+<li>Dashboard</li>
+<li>Quan hệ Node1 → Node2</li>
+<li>Alarm rules</li>
+<li>RuleChain</li>
+<li>Notification</li>
+<li>OTA</li>
+<li>Xuất file, minh chứng</li>
+<li>Sự cố thường gặp</li>
+</ol>
+<hr />
+<h2 id="bang-ten-co-inh-khong-oi">Bảng tên cố định (không đổi)</h2>
+<table>
+<thead>
+<tr>
+<th>Đối tượng</th>
+<th>Tên</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Device</td>
+<td><code>Node1</code>, <code>Node2</code></td>
+</tr>
+<tr>
+<td>Device profile</td>
+<td><code>Profile_Node1</code>, <code>Profile_Node2</code></td>
+</tr>
+<tr>
+<td>Rule chain</td>
+<td><code>RC_Node1_Ingest</code>, <code>RC_Node2_Command</code></td>
+</tr>
+<tr>
+<td>Dashboard</td>
+<td><code>Smart Greenhouse</code></td>
+</tr>
+<tr>
+<td>Nhóm nhận thông báo</td>
+<td><code>Nhóm Greenhouse</code></td>
+</tr>
+</tbody>
+</table>
+<p><strong>Khóa telemetry Node 1:</strong> <code>temperature, humidity, soil, ai_class, sensor_fault, heater, auto, rssi, heap, uptime, fw_version</code></p>
+<p><strong>Khóa telemetry Node 2:</strong> <code>fan, pump, auto, rssi, heap, uptime, fw_version, espnow_age_s, alert_level</code></p>
+<p><strong>RPC:</strong> <code>setMode</code> (true=Auto, false=Manual), <code>setHeater</code> (0–255, Node 1), <code>setFan</code> / <code>setPump</code> (true/false, Node 2), <code>cloudAlert</code> (<code>{"level":0|1|2,"msg":"≤16 ký tự"}</code>, Node 2). Ba lệnh <code>setHeater/setFan/setPump</code> chỉ nhận khi đang <strong>Manual</strong>.</p>
+<hr />
+<h2 id="0-chuan-bi-va-kiem-tra-quyen">0. Chuẩn bị và kiểm tra quyền</h2>
+<ol>
+<li>Mở https://app.coreiot.io, đăng nhập bằng tài khoản của lớp. Chưa có tài khoản: hỏi thầy Lê Trọng Nhân (trongnhanle@hcmut.edu.vn) hoặc diễn đàn LMS.</li>
+<li>Nhìn menu bên trái, xác nhận có đủ các mục:
+   - <strong>Device profiles</strong> (hoặc Profiles → Device profiles)
+   - <strong>Devices</strong> (Entities → Devices)
+   - <strong>Dashboards</strong>
+   - <strong>Rule chains</strong>
+   - <strong>Notification center</strong>
+   - <strong>OTA updates</strong></li>
+<li>Ghi lại mục nào <strong>không có</strong>: ______________________
+   - Thiếu <em>Rule chains</em> → không làm được T12. Thiếu <em>Notification center</em> → không làm được T13. Thiếu <em>OTA updates</em> → không làm được T14.
+   - Nếu thiếu: nhắn thầy xin cấp quyền <strong>trước khi</strong> làm tiếp. Phương án dự phòng cuối cùng là tự chạy ThingsBoard local bằng Docker (N07, <code>local_tb/docker-compose.yml</code>).</li>
+<li>Mở sẵn 2 thư mục: <code>docs/evidence/T11</code>, <code>T12</code>, <code>T13</code>, <code>T14</code> (lưu ảnh) và một trình soạn thảo để ghi chú.</li>
+<li>Cài một MQTT client để test không cần board (tùy chọn): <strong>MQTTX</strong> (có giao diện) hoặc <strong>Mosquitto</strong> (<code>mosquitto_pub</code>).</li>
+</ol>
+<hr />
+<h2 id="1-tao-device-profile">1. Tạo Device profile</h2>
+<p>Device profile gom cấu hình chung cho một loại thiết bị (kiểu kết nối, alarm, rule chain, firmware OTA). Tạo <strong>trước</strong> để gắn khi tạo device.</p>
+<p><strong>Profile 1</strong>
+1. Menu <strong>Device profiles</strong> → bấm <strong>+</strong> (Add device profile).
+2. <strong>Name</strong>: <code>Profile_Node1</code>.
+3. <strong>Transport type</strong>: <strong>MQTT</strong> (thường là mặc định). Các tab còn lại giữ mặc định.
+4. Bấm <strong>Add</strong>.</p>
+<p><strong>Profile 2</strong>: lặp lại với <strong>Name</strong> = <code>Profile_Node2</code>.</p>
+<ul>
+<li class="task"><label><input type="checkbox" data-i="1"> Danh sách có 2 profile → chụp ảnh <code>docs/evidence/T12/profiles.png</code></li>
+</ul>
+<p><em>(Alarm rules và Default rule chain sẽ gắn vào profile ở bước 7 và 8.)</em></p>
+<hr />
+<h2 id="2-tao-device-va-lay-token">2. Tạo Device và lấy token</h2>
+<p><strong>Tạo device</strong>
+1. Menu <strong>Devices</strong> → <strong>+</strong> → <em>Add new device</em>.
+2. Node 1: <strong>Name</strong> <code>Node1</code>, <strong>Device profile</strong> <code>Profile_Node1</code>, <strong>Label</strong> (nếu có) <code>Node 1 - Cảm biến</code> → <strong>Add</strong>.
+3. Node 2: <strong>Name</strong> <code>Node2</code>, <strong>Device profile</strong> <code>Profile_Node2</code>, <strong>Label</strong> <code>Node 2 - Chấp hành</code> → <strong>Add</strong>.</p>
+<p><strong>Lấy Access Token</strong> (làm riêng cho từng device)
+1. Bấm vào tên device (ví dụ <code>Node1</code>) → tab <strong>Details</strong>.
+2. Bấm <strong>Copy access token</strong> (hoặc <strong>Manage credentials</strong>, loại <em>Access token</em>).
+3. Mở file <strong><code>node1_sensor/secrets.h</code></strong> (copy từ <code>secrets.h.example</code> nếu chưa có) và dán token vào <code>DEVICE_TOKEN</code>. Làm tương tự cho Node 2 với <code>node2_actuator/secrets.h</code>.
+4. <strong>Hai board dùng hai token khác nhau.</strong> Dùng chung một token thì CoreIOT sẽ đá kết nối của hai board liên tục.</p>
+<p><strong>Lấy host và cổng MQTT thật</strong>
+1. Trong trang chi tiết device, bấm <strong>Check connectivity</strong> (có thể tên <em>Connectivity check</em>).
+2. Chọn giao thức <strong>MQTT</strong>. Hộp thoại hiện lệnh <code>mosquitto_pub</code> có <strong>host</strong> và <strong>cổng</strong> thật.
+3. Chép vào <code>secrets.h</code>: <code>MQTT_HOST</code> và <code>MQTT_PORT</code>. Thông thường host là <code>app.coreiot.io</code>, cổng <code>1883</code>; <strong>luôn lấy theo hộp thoại này</strong>.</p>
+<p><strong>Điền nốt <code>secrets.h</code>:</strong> <code>WIFI_SSID</code> và <code>WIFI_PASS</code> (Wi-Fi <strong>2.4 GHz</strong>; ESP32-S3 không dùng 5 GHz) và <code>AP_PASS</code> (mật khẩu AP cứu hộ, ≥ 8 ký tự). Cả hai node phải kết nối <strong>cùng một router</strong> để ESP-NOW cùng kênh.</p>
+<ul>
+<li class="task"><label><input type="checkbox" data-i="2"> 2 device tồn tại, mỗi cái có token riêng đã ghi vào <code>secrets.h</code></li>
+</ul>
+<hr />
+<h2 id="3-test-ket-noi-khong-can-board">3. Test kết nối không cần board</h2>
+<p>Mục đích: chắc chắn server, token, topic đúng <strong>trước khi</strong> nghi ngờ firmware.</p>
+<p><strong>Gửi telemetry giả</strong> (thay <code>HOST</code>, <code>PORT</code>, <code>TOKEN_NODE1</code>):</p>
+<pre><code>mosquitto_pub -d -q 1 -h HOST -p PORT -t &quot;v1/devices/me/telemetry&quot; -u &quot;TOKEN_NODE1&quot; -m &quot;{\&quot;temperature\&quot;:27.5,\&quot;humidity\&quot;:65,\&quot;soil\&quot;:40,\&quot;ai_class\&quot;:0,\&quot;heater\&quot;:80,\&quot;auto\&quot;:true}&quot;
+</code></pre>
+<p>(Nếu dùng MQTTX: New connection, Host/Port như trên, Username = token, Password để trống, Client ID bất kỳ → Connect → Publish vào topic <code>v1/devices/me/telemetry</code> với JSON ở trên.)</p>
+<p><strong>Kiểm tra:</strong> device <code>Node1</code> → tab <strong>Latest telemetry</strong> thấy 6 khóa; trạng thái device chuyển <strong>Active</strong>. (MQTTX phải <strong>giữ kết nối mở</strong>, nếu ngắt thì device quay lại Inactive.)</p>
+<p><strong>Nhận RPC giả</strong> (đóng vai Node 2): mở terminal 1:</p>
+<pre><code>mosquitto_sub -d -h HOST -p PORT -u &quot;TOKEN_NODE2&quot; -t &quot;v1/devices/me/rpc/request/+&quot;
+</code></pre>
+<p>Rồi trên CoreIOT gửi lệnh (bước 5 hoặc tab RPC của device <code>Node2</code>): terminal phải in <code>v1/devices/me/rpc/request/&lt;số&gt;</code> kèm <code>{"method":"setMode","params":true}</code>.</p>
+<table>
+<thead>
+<tr>
+<th>Lỗi</th>
+<th>Nguyên nhân</th>
+<th>Cách xử lý</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>not authorised</code></td>
+<td>Token sai/thừa khoảng trắng; sai host</td>
+<td>Copy lại token; dùng host từ Check connectivity</td>
+</tr>
+<tr>
+<td>Gửi được nhưng không thấy dữ liệu</td>
+<td>JSON dùng nháy đơn; sai topic</td>
+<td>Dùng nháy kép; topic đúng <code>v1/devices/me/telemetry</code></td>
+</tr>
+<tr>
+<td>Không kết nối được cổng 1883</td>
+<td>Mạng chặn</td>
+<td>Thử mạng khác (điện thoại phát Wi-Fi) hoặc cổng 8883 (TLS)</td>
+</tr>
+</tbody>
+</table>
+<ul>
+<li class="task"><label><input type="checkbox" data-i="3"> Ảnh Latest telemetry → <code>docs/evidence/T11/latest_telemetry_node1.png</code></li>
+</ul>
+<hr />
+<h2 id="4-nap-board-va-xem-du-lieu-that">4. Nạp board và xem dữ liệu thật</h2>
+<ol>
+<li>Xác nhận <code>secrets.h</code> của cả hai node đã điền thật. Xác nhận <code>NODE2_MAC</code> (Node 1) và <code>NODE1_MAC</code> (Node 2) trong <code>config.h</code>.</li>
+<li>Nạp Node 2 trước, rồi Node 1 (lệnh nạp ở Chương 6 báo cáo hoặc <code>README.md</code>). Mở Serial Monitor 115200.</li>
+<li>Serial Node 1 phải có theo thứ tự: <code>[WIFI] connected</code>, <code>[MQTT] connected</code>, <code>[SENSOR] ...</code>, <code>[MQTT] telemetry sent</code>.</li>
+<li>Trên CoreIOT: <code>Node1</code> và <code>Node2</code> đều <strong>Active</strong>; tab <strong>Latest telemetry</strong> có đủ khóa như bảng đầu file. Thiếu khóa nào thì <strong>sửa firmware</strong>, không sửa dashboard cho khớp.</li>
+<li>Lỗi MQTT trong Serial: <code>state=5</code> token sai · <code>state=-4</code> sai host/cổng hoặc timeout · <code>state=-2</code> host/cổng sai.</li>
+</ol>
+<ul>
+<li class="task"><label><input type="checkbox" data-i="4"> Ảnh <code>latest_telemetry_node1.png</code>, <code>latest_telemetry_node2.png</code>; lưu log Serial vào <code>docs/evidence/T11/serial_node1.txt</code>, <code>serial_node2.txt</code></li>
+</ul>
+<hr />
+<h2 id="5-dashboard-smart-greenhouse-t11">5. Dashboard <code>Smart Greenhouse</code> (T11)</h2>
+<h3 id="51-tao-dashboard-va-alias">5.1 Tạo dashboard và alias</h3>
+<ol>
+<li>Menu <strong>Dashboards</strong> → <strong>+</strong> → <em>Create new dashboard</em> → <strong>Title</strong> <code>Smart Greenhouse</code> → <strong>Add</strong>.</li>
+<li>Mở dashboard → bấm biểu tượng <strong>Edit mode</strong> (bút).</li>
+<li>Bấm <strong>Entity aliases</strong> → <strong>Add alias</strong>:
+   - Alias name <code>Node1</code>; Filter type <strong>Single entity</strong>; Type <strong>Device</strong>; chọn device <code>Node1</code>.
+   - Alias name <code>Node2</code>; tương tự, chọn device <code>Node2</code>.</li>
+<li><strong>Save</strong> alias → <strong>Apply changes</strong>.</li>
+</ol>
+<h3 id="52-them-widget-lap-cho-tung-dong">5.2 Thêm widget (lặp cho từng dòng)</h3>
+<p>Cách thêm một widget: ở Edit mode bấm <strong>Add new widget</strong> → chọn bundle → chọn loại widget → (nếu có) bấm <em>Add</em>.
+Trong cửa sổ cấu hình, tab <strong>Data</strong>: chọn <strong>Entity alias</strong>, bấm <strong>Add data key</strong>, chọn khóa, đặt <strong>Label</strong>. Tên bundle có thể khác; chọn loại tương đương.</p>
+<table>
+<thead>
+<tr>
+<th>#</th>
+<th>Loại widget (gợi ý bundle)</th>
+<th>Alias</th>
+<th>Data key / RPC</th>
+<th>Cấu hình</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>1</td>
+<td>Gauge (Analogue gauges / Charts)</td>
+<td>Node1</td>
+<td><code>temperature</code></td>
+<td>Min 0, Max 50, đơn vị °C; xanh &lt;31, vàng 31–35, đỏ &gt;35</td>
+</tr>
+<tr>
+<td>2</td>
+<td>Gauge</td>
+<td>Node1</td>
+<td><code>humidity</code></td>
+<td>Min 0, Max 100, đơn vị %</td>
+</tr>
+<tr>
+<td>3</td>
+<td>Gauge</td>
+<td>Node1</td>
+<td><code>soil</code></td>
+<td>Min 0, Max 100, đơn vị %</td>
+</tr>
+<tr>
+<td>4</td>
+<td>Timeseries line chart</td>
+<td>Node1</td>
+<td><code>temperature</code>, <code>humidity</code>, <code>soil</code></td>
+<td>Timewindow: Realtime, last 10 minutes</td>
+</tr>
+<tr>
+<td>5</td>
+<td>Value card / Latest values</td>
+<td>Node1</td>
+<td><code>ai_class</code></td>
+<td>Post-processing function (xem 5.3)</td>
+</tr>
+<tr>
+<td>6</td>
+<td>Value card</td>
+<td>Node1</td>
+<td><code>heater</code>, <code>sensor_fault</code></td>
+<td>–</td>
+</tr>
+<tr>
+<td>7</td>
+<td>Value card</td>
+<td>Node2</td>
+<td><code>fan</code>, <code>pump</code></td>
+<td>Post-processing ON/OFF (xem 5.3)</td>
+</tr>
+<tr>
+<td>8</td>
+<td>Value card</td>
+<td>Node2</td>
+<td><code>espnow_age_s</code>, <code>alert_level</code></td>
+<td>–</td>
+</tr>
+<tr>
+<td>9</td>
+<td>Alarms table (Alarm widgets)</td>
+<td>Node1 và Node2</td>
+<td>–</td>
+<td>Hiện alarm đang hoạt động</td>
+</tr>
+<tr>
+<td>10</td>
+<td>Switch control (Control widgets)</td>
+<td>Node1</td>
+<td>RPC <code>setMode</code></td>
+<td>Xem 5.4</td>
+</tr>
+<tr>
+<td>11</td>
+<td>Switch control</td>
+<td>Node2</td>
+<td>RPC <code>setMode</code></td>
+<td>Xem 5.4</td>
+</tr>
+<tr>
+<td>12</td>
+<td>Knob control hoặc Slider</td>
+<td>Node1</td>
+<td>RPC <code>setHeater</code></td>
+<td>Min 0, Max 255</td>
+</tr>
+<tr>
+<td>13</td>
+<td>Switch control</td>
+<td>Node2</td>
+<td>RPC <code>setFan</code></td>
+<td>true/false</td>
+</tr>
+<tr>
+<td>14</td>
+<td>Switch control</td>
+<td>Node2</td>
+<td>RPC <code>setPump</code></td>
+<td>true/false</td>
+</tr>
+<tr>
+<td>15</td>
+<td>Latest values</td>
+<td>Node1, Node2</td>
+<td><code>rssi, heap, uptime, fw_version</code></td>
+<td>Để đo đạc và theo dõi OTA</td>
+</tr>
+</tbody>
+</table>
+<p>Kéo thả để sắp xếp: hàng 1 gauge (1–3), hàng 2 biểu đồ (4), hàng 3 ai_class/heater/fan/pump, cuối cùng nhóm nút điều khiển và bảng alarm.</p>
+<h3 id="52b-them-tung-widget-lam-theo-ung-cua-so-ban-ang-thay">5.2b Thêm từng widget: làm theo đúng cửa sổ bạn đang thấy</h3>
+<blockquote>
+<p>Tên bundle dưới đây lấy từ màn hình <strong>Select widgets bundle</strong> của CoreIOT: <em>Charts, Cards, Alarm widgets, Analogue gauges, Digital gauges, Control widgets, Buttons…</em>. Tên widget bên trong mỗi bundle và tên các ô cấu hình có thể khác chút tùy phiên bản: nếu không thấy đúng tên thì chọn widget có hình dạng tương tự và chụp lại để báo cáo.</p>
+</blockquote>
+<p><strong>Quy trình chung cho mọi widget (làm 1 lần để quen)</strong></p>
+<ol>
+<li>Mở dashboard <code>Smart Greenhouse</code>, bấm <strong>Edit mode</strong> (nút bút ở thanh trên). Chưa bật Edit mode thì không thêm được widget.</li>
+<li>Bấm nút <strong>Add new widget</strong> (hoặc dấu <strong>+</strong> màu cam ở góc dưới bên phải). Hiện ra cửa sổ <strong>Select widgets bundle</strong>.</li>
+<li>Chọn <strong>bundle</strong> (ví dụ <em>Analogue gauges</em>). Có thể gõ tên vào ô tìm kiếm (kính lúp) ở trên cùng: gõ <code>Gauge</code> sẽ ra <em>Analogue gauges</em> và <em>Digital gauges</em> như ảnh 3 của bạn.</li>
+<li>Chọn <strong>widget</strong> trong bundle đó. Cửa sổ cấu hình mở ra, thường có các tab: <strong>Data</strong>, <strong>Settings</strong> (hoặc Appearance), <strong>Advanced</strong>.</li>
+<li>Tab <strong>Data</strong>: chọn nguồn dữ liệu rồi chọn khóa (xem các ví dụ bên dưới).</li>
+<li>Bấm <strong>Add</strong> (hoặc <strong>Apply</strong>). Widget xuất hiện trên dashboard: kéo để di chuyển, kéo góc để đổi kích thước.</li>
+<li><strong>Quan trọng:</strong> sau khi thêm xong, bấm nút <strong>Apply changes</strong> (dấu tick cam ở góc dưới phải). Không bấm thì thoát ra là mất.</li>
+</ol>
+<p><strong>Widget 1: Gauge nhiệt độ (Node 1, khóa <code>temperature</code>)</strong></p>
+<ol>
+<li>Add new widget → bundle <strong>Analogue gauges</strong> → chọn <strong>Radial gauge</strong> (đồng hồ tròn; nếu có nhiều loại, chọn đồng hồ tròn đơn giản nhất).</li>
+<li>Tab <strong>Data</strong>:
+   - <strong>Device</strong> (hoặc <em>Entity alias</em>): chọn <code>Node1</code>.
+   - Mục <strong>Time series / Data keys</strong>: bấm <strong>Add</strong> (hoặc <strong>+</strong>), chọn khóa <code>temperature</code> trong danh sách (khóa chỉ hiện nếu board đã gửi dữ liệu; nếu không thấy, gõ tay <code>temperature</code>).
+   - <strong>Label</strong>: <code>Nhiệt độ</code>.</li>
+<li>Tab <strong>Settings</strong> (hoặc Appearance): <strong>Min value</strong> <code>0</code>, <strong>Max value</strong> <code>50</code>, <strong>Units</strong> <code>°C</code>, tiêu đề <code>Nhiệt độ</code>.</li>
+<li><strong>Add</strong> → <strong>Apply changes</strong>. Kim phải nhảy theo giá trị khoảng 31 °C.</li>
+</ol>
+<p><strong>Widget 2, 3: Gauge độ ẩm và độ ẩm đất.</strong> Cách nhanh nhất: bấm vào widget gauge vừa tạo → biểu tượng <strong>Clone</strong> (hai tờ giấy chồng) hoặc làm lại như trên, đổi: khóa <code>humidity</code>, Min <code>0</code>, Max <code>100</code>, Units <code>%</code>, tiêu đề <code>Độ ẩm</code>; rồi khóa <code>soil</code>, Min <code>0</code>, Max <code>100</code>, Units <code>%</code>, tiêu đề <code>Độ ẩm đất</code>.</p>
+<p><strong>Widget 4: Biểu đồ đường (khóa <code>temperature</code>, <code>humidity</code>, <code>soil</code>)</strong></p>
+<ol>
+<li>Add new widget → bundle <strong>Charts</strong> → chọn <strong>Timeseries line chart</strong> (hoặc <em>Line chart</em>).</li>
+<li>Tab <strong>Data</strong>: Device <code>Node1</code>; thêm <strong>3 khóa</strong> <code>temperature</code>, <code>humidity</code>, <code>soil</code> (bấm Add data key 3 lần).</li>
+<li>Thanh thời gian ở đầu dashboard chọn <strong>Realtime – last 10 minutes</strong>. <strong>Add</strong> → <strong>Apply changes</strong>.</li>
+</ol>
+<p><strong>Widget 5: Hiển thị <code>ai_class</code> bằng chữ (Node 1)</strong></p>
+<ol>
+<li>Add new widget → bundle <strong>Cards</strong> → chọn <strong>Value card</strong> (hoặc <em>Latest values</em> / <em>Simple card</em>).</li>
+<li>Tab <strong>Data</strong>: Device <code>Node1</code>, khóa <code>ai_class</code>.</li>
+<li>Bấm biểu tượng <strong>bút</strong> cạnh khóa vừa thêm → ô <strong>Post-processing function</strong> (hoặc <em>Data post-processing</em>) dán đoạn mã ở mục 5.3 bên dưới → Save.</li>
+<li><strong>Add</strong> → <strong>Apply changes</strong>. Giá trị phải hiện chữ, ví dụ <code>Quá nóng/ẩm</code>, thay vì số <code>2</code>.</li>
+</ol>
+<p><strong>Widget 6: Bảng alarm</strong></p>
+<ol>
+<li>Add new widget → bundle <strong>Alarm widgets</strong> → chọn <strong>Alarms table</strong>.</li>
+<li>Tab <strong>Data</strong> (hoặc <em>Alarm source</em>): chọn <code>Node1</code> (có thể thêm <code>Node2</code>).</li>
+<li><strong>Add</strong> → <strong>Apply changes</strong>. Bảng trống là bình thường khi chưa có alarm.</li>
+</ol>
+<p><strong>Widget 7: Công tắc Auto/Manual của Node 1 (RPC <code>setMode</code>)</strong></p>
+<ol>
+<li>Add new widget → bundle <strong>Control widgets</strong> → chọn <strong>Switch control</strong> (công tắc gạt; ảnh 2 có sẵn). Bundle <strong>Buttons</strong> cũng có nút bấm kiểu mới, nhưng dùng Switch control cho dễ.</li>
+<li>Tab <strong>Data</strong> (hoặc <em>Target device</em>): chọn <code>Node1</code>.</li>
+<li>Tìm phần cấu hình RPC (tên có thể là <strong>RPC settings</strong>, <strong>Behavior</strong> hoặc <strong>Settings</strong>):
+   - <strong>RPC set value method</strong> (hoặc <em>Update value method / Action: Execute RPC</em>): gõ <strong><code>setMode</code></strong> (thay cho <code>setValue</code> mặc định). Chữ phải đúng hoa/thường.
+   - <strong>Retrieve value using / Initial value</strong>: chọn <strong>Time series</strong>, khóa <strong><code>auto</code></strong>. Nếu có tùy chọn <em>Execute RPC</em> để lấy giá trị thì <strong>không dùng</strong> (firmware không có <code>getValue</code>).
+   - <strong>Request timeout</strong>: <code>5000</code> ms.</li>
+<li><strong>Add</strong> → <strong>Apply changes</strong>.</li>
+<li>Thử: gạt công tắc. Công tắc gửi <code>true</code> hoặc <code>false</code> (đúng với <code>setMode</code>: <code>true</code> = Auto, <code>false</code> = Manual). LCD Node 1 đổi chế độ.</li>
+</ol>
+<p><strong>Widget 8: Công tắc Auto/Manual của Node 2:</strong> như Widget 7 nhưng Target device <code>Node2</code>.</p>
+<p><strong>Widget 9: Thanh kéo công suất sưởi (<code>setHeater</code>, Node 1)</strong></p>
+<ol>
+<li>Bundle <strong>Control widgets</strong> → <strong>Knob control</strong> (núm xoay, có sẵn ở ảnh 2) hoặc một slider.</li>
+<li>Target device <code>Node1</code>; <strong>RPC set value method</strong> <code>setHeater</code>; <strong>Min</strong> <code>0</code>, <strong>Max</strong> <code>255</code>.</li>
+<li>Chỉ có tác dụng khi Node 1 ở <strong>Manual</strong>. Ở Auto, lệnh bị từ chối.</li>
+</ol>
+<p><strong>Widget 10, 11: Quạt và bơm (Node 2)</strong></p>
+<ul>
+<li>Switch control, Target device <code>Node2</code>, <strong>RPC set value method</strong> <code>setFan</code> rồi làm thêm một cái với <code>setPump</code>.</li>
+<li>Chỉ nhận khi Node 2 ở <strong>Manual</strong>.</li>
+</ul>
+<p><strong>Widget 12: Thông tin kỹ thuật:</strong> bundle <strong>Cards</strong> → <strong>Value card</strong> hoặc <strong>Latest values</strong>, Device <code>Node1</code> thêm các khóa <code>rssi</code>, <code>heap</code>, <code>uptime</code>, <code>fw_version</code> (làm thêm cho <code>Node2</code>).</p>
+<p><strong>Kiểm tra từng widget khi làm xong:</strong> nếu widget không hiện số, rà theo thứ tự: (1) Device/alias đúng chưa; (2) tên khóa gõ đúng chưa (xem tab <strong>Latest telemetry</strong> của device); (3) khung thời gian ở đầu dashboard là <strong>Realtime</strong>; (4) board đang <strong>Active</strong>.</p>
+<p><strong>Mẹo:</strong> nếu có widget <strong>RPC debug terminal</strong> sẵn (như bạn đã thêm), dùng nó để thử nhanh <code>setMode</code> mà không cần dựng công tắc.</p>
+<h3 id="53-post-processing-oi-so-thanh-chu">5.3 Post-processing (đổi số thành chữ)</h3>
+<p>Trong cấu hình data key (biểu tượng bút cạnh key) → ô <strong>Post-processing function</strong>:</p>
+<p><code>ai_class</code>:</p>
+<pre><code class="language-js">var n = [&quot;Bình thường&quot;, &quot;Đất khô&quot;, &quot;Quá nóng/ẩm&quot;, &quot;Cảm biến lỗi&quot;];
+return n[Math.round(value)] || &quot;N/A&quot;;
+</code></pre>
+<p><code>fan</code> và <code>pump</code>:</p>
+<pre><code class="language-js">return value ? &quot;ON&quot; : &quot;OFF&quot;;
+</code></pre>
+<h3 id="54-cau-hinh-widget-ieu-khien-rpc">5.4 Cấu hình widget điều khiển RPC</h3>
+<p>Với mỗi widget ở dòng 10–14, trong cửa sổ cấu hình:</p>
+<table>
+<thead>
+<tr>
+<th>Trường</th>
+<th>Giá trị</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Target device</td>
+<td>alias <code>Node1</code> hoặc <code>Node2</code> đúng theo bảng</td>
+</tr>
+<tr>
+<td>RPC set value method</td>
+<td><code>setMode</code> / <code>setHeater</code> / <code>setFan</code> / <code>setPump</code> (thay cho <code>setValue</code> mặc định)</td>
+</tr>
+<tr>
+<td>Retrieve value using</td>
+<td><strong>Time series</strong> (hoặc Attribute), key <code>auto</code> cho công tắc Auto/Manual</td>
+</tr>
+<tr>
+<td>RPC get value method</td>
+<td><strong>Để trống / không dùng</strong> (firmware không có <code>getValue</code>)</td>
+</tr>
+<tr>
+<td>Parse value function</td>
+<td><code>return value ? true : false;</code> (công tắc)</td>
+</tr>
+<tr>
+<td>Request timeout</td>
+<td>5000 ms</td>
+</tr>
+</tbody>
+</table>
+<p>Firmware trả lời RPC hai chiều bằng <code>{"ok":true}</code> hoặc <code>{"ok":false,"reason":"auto_mode"}</code>. Ở chế độ Auto, bật <code>setFan</code>/<code>setPump</code>/kéo <code>setHeater</code> bị từ chối: widget báo lỗi hoặc không đổi là <strong>đúng</strong>; nên đưa cảnh này vào video.</p>
+<h3 id="55-kiem-thu-dashboard">5.5 Kiểm thử dashboard</h3>
+<ol>
+<li>Gạt <code>setMode</code> của Node 1 sang Manual → LCD Node 1 đổi sang Manual, telemetry <code>auto</code> = <code>false</code>.</li>
+<li>Kéo <code>setHeater</code> → NeoPixel Node 1 đổi độ sáng đỏ.</li>
+<li>Gạt <code>setMode</code> Node 2 sang Manual, bật <code>setFan</code> → LED D13 Node 2 sáng.</li>
+<li>Đưa lại về Auto rồi thử <code>setFan</code> → bị từ chối.</li>
+</ol>
+<p>Template: T11 yêu cầu "sử dụng template". Nếu CoreIOT có dashboard mẫu thì bắt đầu từ đó rồi chỉnh. Nếu tự dựng, <strong>ghi rõ trong báo cáo</strong> là tự thiết kế dựa trên widget library.</p>
+<ul>
+<li class="task"><label><input type="checkbox" data-i="5"> Ảnh toàn dashboard có dữ liệu thật → <code>docs/evidence/T11/dashboard.png</code></li>
+<li class="task"><label><input type="checkbox" data-i="6"> Video thao tác (Auto/Manual, heater, fan) → <code>docs/evidence/T11/rpc_demo.mp4</code></li>
+<li class="task"><label><input type="checkbox" data-i="7"> Xuất: danh sách Dashboards → biểu tượng <strong>Export</strong> → lưu <code>cloud/dashboard.json</code></li>
+</ul>
+<hr />
+<h2 id="6-quan-he-node1-node2">6. Quan hệ Node1 → Node2</h2>
+<p>RuleChain cần biết "Node 2 là thiết bị nào" khi gửi lệnh từ sự kiện của Node 1.</p>
+<ol>
+<li>Devices → bấm <code>Node1</code> → tab <strong>Relations</strong>.</li>
+<li>Bấm <strong>+</strong> (Add relation):
+   - Direction: <strong>From</strong> (Node1 là nguồn)
+   - Relation type: <code>Manages</code>
+   - Entity type: <strong>Device</strong>
+   - Entity: <code>Node2</code></li>
+<li><strong>Add</strong>; kiểm tra bảng quan hệ có dòng <code>Manages → Node2</code>.</li>
+</ol>
+<ul>
+<li class="task"><label><input type="checkbox" data-i="8"> Ảnh → <code>docs/evidence/T12/relation.png</code></li>
+</ul>
+<hr />
+<h2 id="7-alarm-rules-tren-device-profile">7. Alarm rules trên Device profile</h2>
+<p>Alarm rules đặt trên <strong>profile</strong> (không phải trên device). Alarm tạo <strong>một lần</strong> khi vi phạm bắt đầu và tự xóa khi hết, nên không bị spam.</p>
+<h3 id="71-profile_node1">7.1 Profile_Node1</h3>
+<ol>
+<li>Device profiles → bấm <code>Profile_Node1</code> → bật chế độ sửa (bút) → tab <strong>Alarm rules</strong> → <strong>Add alarm rule</strong>.</li>
+<li>Tạo lần lượt 4 alarm. Với mỗi alarm:
+   - <strong>Alarm type</strong>: theo bảng
+   - Mục <strong>Create alarm rules</strong> → Add create condition → severity theo bảng → <strong>Add condition</strong> → <strong>Add key filter</strong>:
+     Key type <strong>Time series</strong>, Key = tên khóa, Value type <strong>Numeric</strong>, Operation và Value theo bảng
+   - Mục <strong>Clear alarm rule</strong> → làm tương tự với điều kiện xóa</li>
+</ol>
+<table>
+<thead>
+<tr>
+<th>Alarm type</th>
+<th>Severity</th>
+<th>Tạo khi</th>
+<th>Xóa khi</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>High temperature</code></td>
+<td>Critical</td>
+<td><code>temperature</code> greater 35</td>
+<td><code>temperature</code> less or equal 33</td>
+</tr>
+<tr>
+<td><code>Low soil moisture</code></td>
+<td>Major</td>
+<td><code>soil</code> less 20</td>
+<td><code>soil</code> greater or equal 25</td>
+</tr>
+<tr>
+<td><code>High humidity</code></td>
+<td>Warning</td>
+<td><code>humidity</code> greater 85</td>
+<td><code>humidity</code> less or equal 80</td>
+</tr>
+<tr>
+<td><code>Sensor fault (AI)</code></td>
+<td>Critical</td>
+<td><code>ai_class</code> equal 3</td>
+<td><code>ai_class</code> not equal 3</td>
+</tr>
+</tbody>
+</table>
+<ol start="3">
+<li>Bấm <strong>Apply changes</strong> rồi <strong>Save</strong>.</li>
+</ol>
+<h3 id="72-profile_node2">7.2 Profile_Node2</h3>
+<p>Alarm <code>ESP-NOW lost</code>, severity Warning: tạo khi <code>espnow_age_s</code> greater 30; xóa khi <code>espnow_age_s</code> less or equal 10.</p>
+<h3 id="73-test-alarm">7.3 Test alarm</h3>
+<ol>
+<li>Gửi telemetry giả (bước 3) với <code>temperature</code> = 40 → device <code>Node1</code> → tab <strong>Alarms</strong> thấy <code>High temperature</code> trạng thái <strong>Active</strong>.</li>
+<li>Gửi lại <code>temperature</code> = 30 → alarm chuyển <strong>Cleared</strong>.</li>
+</ol>
+<p>Ngưỡng là giá trị khởi đầu: chỉnh theo số đo thực tế và ghi lý do vào báo cáo. Tên alarm type được cắt còn 16 ký tự khi hiện trên LCD Node 2.</p>
+<ul>
+<li class="task"><label><input type="checkbox" data-i="9"> Ảnh → <code>docs/evidence/T13/alarm_active.png</code>, <code>alarm_cleared.png</code></li>
+</ul>
+<hr />
+<h2 id="8-rulechain-t12">8. RuleChain (T12)</h2>
+<h3 id="81-cach-nhanh-import-file-co-san">8.1 Cách nhanh: import file có sẵn</h3>
+<ol>
+<li>Menu <strong>Rule chains</strong> → biểu tượng <strong>Import</strong> → chọn <code>cloud/rulechain_node1.json</code> → Import.</li>
+<li>Lặp lại với <code>cloud/rulechain_node2.json</code>.</li>
+<li>Mở từng chuỗi và đối chiếu với sơ đồ ở 8.2. Import lỗi hoặc thiếu nút → dựng tay theo 8.3. (Hai file này viết tay, chưa thử trên CoreIOT thật.)</li>
+</ol>
+<h3 id="82-so-o-can-co-rc_node1_ingest">8.2 Sơ đồ cần có (RC_Node1_Ingest)</h3>
+<pre><code>[Device Profile Node]
+   ├─ Success ───────► [Message Type Switch] ─ Post telemetry ─► [Save Timeseries]
+   ├─ Alarm Created ─► [Script: Tạo lệnh cảnh báo] ─┐
+   └─ Alarm Cleared ─► [Script: Tạo lệnh xóa]  ─────┴► [Change Originator → Node2] ─► [RPC call request]
+</code></pre>
+<p>Quan trọng: nút <strong>Device Profile Node</strong> bắt buộc phải có; chính nó đánh giá alarm rules ở bước 7 và phát ra <code>Alarm Created/Cleared</code>.</p>
+<h3 id="83-dung-tay">8.3 Dựng tay</h3>
+<ol>
+<li><strong>Rule chains</strong> → <strong>+</strong> → Name <code>RC_Node1_Ingest</code> → Add → mở chuỗi.</li>
+<li>Kéo nút từ thanh bên trái (dùng ô tìm kiếm theo tên):</li>
+</ol>
+<table>
+<thead>
+<tr>
+<th>Nút (tên tìm)</th>
+<th>Đặt tên</th>
+<th>Cấu hình</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Device profile node (Filter/Profile)</td>
+<td>Device Profile Node</td>
+<td>Mặc định</td>
+</tr>
+<tr>
+<td>Message type switch (Filter)</td>
+<td>Message Type Switch</td>
+<td>Mặc định</td>
+</tr>
+<tr>
+<td>Save timeseries (Action)</td>
+<td>Save Timeseries</td>
+<td>Mặc định</td>
+</tr>
+<tr>
+<td>Script (Transformation)</td>
+<td>Tạo lệnh cảnh báo</td>
+<td>JavaScript, mã bên dưới</td>
+</tr>
+<tr>
+<td>Script (Transformation)</td>
+<td>Tạo lệnh xóa</td>
+<td>JavaScript, mã bên dưới</td>
+</tr>
+<tr>
+<td>Change originator (Transformation)</td>
+<td>Chuyển sang Node2</td>
+<td>Originator source <strong>Related entity</strong>; Direction <strong>From</strong>; Max level 1; Relation type <code>Manages</code>; Entity type <strong>Device</strong></td>
+</tr>
+<tr>
+<td>RPC call request (Action)</td>
+<td>RPC cloudAlert</td>
+<td>Timeout 10 giây</td>
+</tr>
+</tbody>
+</table>
+<ol start="3">
+<li>Nối nút bằng cách kéo từ chấm ra bên phải nút này sang chấm vào bên trái nút kia, rồi chọn tên quan hệ:
+   - Input → Device Profile Node (tự động)
+   - Device Profile Node → Message Type Switch: <strong>Success</strong>
+   - Message Type Switch → Save Timeseries: <strong>Post telemetry</strong>
+   - Device Profile Node → Tạo lệnh cảnh báo: <strong>Alarm Created</strong>
+   - Device Profile Node → Tạo lệnh xóa: <strong>Alarm Cleared</strong>
+   - Hai script → Chuyển sang Node2: <strong>Success</strong>
+   - Chuyển sang Node2 → RPC cloudAlert: <strong>Success</strong></li>
+<li><strong>Apply changes</strong>.</li>
+</ol>
+<p><strong>Mã script "Tạo lệnh cảnh báo":</strong></p>
+<pre><code class="language-js">var level = (msg.severity === &quot;CRITICAL&quot;) ? 2 : 1;
+var text = (msg.type || &quot;ALARM&quot;);
+if (text.length &gt; 16) text = text.substring(0, 16);
+return { msg: { method: &quot;cloudAlert&quot;, params: { level: level, msg: text } },
+         metadata: metadata, msgType: msgType };
+</code></pre>
+<p><strong>Mã script "Tạo lệnh xóa":</strong></p>
+<pre><code class="language-js">return { msg: { method: &quot;cloudAlert&quot;, params: { level: 0, msg: &quot;&quot; } },
+         metadata: metadata, msgType: msgType };
+</code></pre>
+<p>Nút Script có biểu tượng <strong>Test script</strong>: nhập <code>msg</code> mẫu như <code>{"type":"High temperature","severity":"CRITICAL"}</code> để thử.</p>
+<p><strong>RC_Node2_Command:</strong> tạo chuỗi mới <code>RC_Node2_Command</code> với Device Profile Node → (Success) → Message Type Switch → (Post telemetry) → Save Timeseries.</p>
+<h3 id="84-gan-chuoi-vao-profile-bat-buoc">8.4 Gắn chuỗi vào profile (bắt buộc)</h3>
+<ol>
+<li>Device profiles → <code>Profile_Node1</code> → sửa → ô <strong>Default rule chain</strong> = <code>RC_Node1_Ingest</code> → Save.</li>
+<li><code>Profile_Node2</code> → <strong>Default rule chain</strong> = <code>RC_Node2_Command</code> → Save.</li>
+</ol>
+<p>Không gắn thì dữ liệu đi vào Root Rule Chain và chuỗi của bạn không chạy.</p>
+<h3 id="85-go-loi">8.5 Gỡ lỗi</h3>
+<ol>
+<li>Mở nút cần xem → bật <strong>Debug mode</strong> (All messages) → Apply.</li>
+<li>Gây sự kiện (đẩy <code>temperature</code> = 40), mở lại nút → tab <strong>Events</strong> (Debug) xem tin vào/ra và lỗi.</li>
+<li>Tắt Debug mode khi xong.</li>
+</ol>
+<table>
+<thead>
+<tr>
+<th>Triệu chứng</th>
+<th>Nguyên nhân</th>
+<th>Sửa</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Không lưu telemetry</td>
+<td>Profile chưa gắn rule chain</td>
+<td>Làm 8.4</td>
+</tr>
+<tr>
+<td>Có alarm, không có RPC</td>
+<td>Thiếu quan hệ <code>Manages</code>; Change originator sai hướng; chuỗi thiếu Device Profile Node</td>
+<td>Làm bước 6; đổi From ↔ To; kiểm tra 8.2</td>
+</tr>
+<tr>
+<td>Change originator báo Failure</td>
+<td>Không tìm được Node2</td>
+<td>Kiểm tra quan hệ</td>
+</tr>
+<tr>
+<td>RPC timeout/Failure</td>
+<td>Node 2 offline hoặc chưa trả lời RPC</td>
+<td>Kiểm tra Node 2 Active, Serial có <code>[RPC]</code></td>
+</tr>
+<tr>
+<td>RPC không xuống thiết bị</td>
+<td>Bản CoreIOT yêu cầu msgType riêng</td>
+<td>Thêm <code>msgType: "RPC_CALL_FROM_SERVER_TO_DEVICE"</code> vào <code>return</code> của hai script</td>
+</tr>
+<tr>
+<td>Trường <code>severity</code>/<code>type</code> rỗng</td>
+<td>Tên trường alarm khác</td>
+<td>Xem Debug ở nút Script để biết tên thật</td>
+</tr>
+</tbody>
+</table>
+<h3 id="86-kiem-thu-t12">8.6 Kiểm thử T12</h3>
+<ol>
+<li>Làm nóng DHT20 Node 1 (hoặc gửi telemetry giả) cho <code>temperature</code> &gt; 35.</li>
+<li>Quan sát: alarm Active → Node 2 LCD hiện cảnh báo, NeoPixel chớp đỏ.</li>
+<li>Hạ nhiệt → alarm Cleared → Node 2 xóa cảnh báo.</li>
+</ol>
+<ul>
+<li class="task"><label><input type="checkbox" data-i="10"> Ảnh sơ đồ → <code>docs/evidence/T12/rulechain_node1.png</code>, <code>rulechain_node2.png</code></li>
+<li class="task"><label><input type="checkbox" data-i="11"> Video → <code>docs/evidence/T12/rulechain_demo.mp4</code></li>
+<li class="task"><label><input type="checkbox" data-i="12"> Xuất: Rule chains → <strong>Export</strong> → ghi đè <code>cloud/rulechain_node1.json</code>, <code>rulechain_node2.json</code></li>
+</ul>
+<hr />
+<h2 id="9-notification-t13">9. Notification (T13)</h2>
+<p>Menu <strong>Notification center</strong>.</p>
+<p><strong>9.1 Recipients:</strong> tab <strong>Recipients</strong> → <strong>Add recipients group</strong> → Name <code>Nhóm Greenhouse</code>, Type <strong>Users</strong> → chọn tài khoản của bạn (và đồng đội nếu có quyền) → Add.</p>
+<p><strong>9.2 Template:</strong> tab <strong>Templates</strong> → Add:
+- Type <strong>Alarm</strong>
+- Subject: <code>[Greenhouse] {alarmType} ({alarmSeverity})</code>
+- Message: <code>Thiết bị: ${alarmOriginatorName}. Trạng thái: ${alarmStatus}.</code>
+- Delivery methods: bật <strong>Web</strong> (và <strong>Mobile app</strong> nếu có). Email/SMS cần cấu hình server nên đừng dựa vào.
+- Tên biến <code>${...}</code> có thể khác tên theo phiên bản: dùng gợi ý biến hiển thị cạnh ô nhập.</p>
+<p><strong>9.3 Rule 1 (alarm):</strong> tab <strong>Rules</strong> → Add rule: Name <code>Cảnh báo Greenhouse</code>; Trigger <strong>Alarm</strong>; Alarm types để trống (tất cả) hoặc chọn 5 loại ở bước 7; Severities Warning, Major, Critical; Notify on <strong>Created</strong> (thêm <strong>Cleared</strong> nếu muốn); Recipients <code>Nhóm Greenhouse</code>; Template vừa tạo.</p>
+<p><strong>9.4 Rule 2 (mất kết nối):</strong> Add rule: Name <code>Thiết bị mất kết nối</code>; Trigger <strong>Device activity</strong>; Devices <code>Node1</code>, <code>Node2</code>; Notify on <strong>Inactive</strong>; cùng Recipients, Template.</p>
+<p><strong>9.5 Test:</strong> gây alarm (bước 7.3) → biểu tượng <strong>chuông</strong> ở góc trên hiện thông báo → chụp. Tắt một node → sau một lúc có thông báo <em>Device inactive</em>.</p>
+<ul>
+<li class="task"><label><input type="checkbox" data-i="13"> Ảnh → <code>docs/evidence/T13/notification.png</code> (và ảnh điện thoại nếu cài app Core IoT)</li>
+</ul>
+<hr />
+<h2 id="10-ota-t14-lam-sau-cung">10. OTA (T14) – làm sau cùng</h2>
+<blockquote>
+<p>Chỉ thử OTA khi bạn chủ động. Giữ cáp USB và bản <code>1.0.0</code> để nạp lại nếu hỏng.</p>
+</blockquote>
+<p><strong>10.1 Điều kiện:</strong> board đã nạp bằng cáp với partition <code>min_spiffs</code> (build mặc định đã dùng); bản đang chạy là <code>FW_VERSION "1.0.0"</code>; log thấy <code>current_fw_version</code> hiện lên CoreIOT.</p>
+<p><strong>10.2 Tạo bản mới:</strong> sửa <code>FW_VERSION</code> trong <code>config.h</code> thành <code>"1.0.1"</code>, đổi một chi tiết dễ nhìn (ví dụ dòng chữ lúc khởi động trên LCD), build bằng <code>tools/make_ota_bin.sh</code> (hoặc xuất <code>.ino.bin</code>). Dùng file ứng dụng <code>.ino.bin</code>, <strong>không</strong> dùng <code>bootloader.bin</code>, <code>partitions.bin</code>, <code>*.merged.bin</code>. Thứ tự đúng: nạp cáp bản <code>1.0.0</code> trước và để board chạy; sau đó mới đổi source sang <code>1.0.1</code>, build ra <code>.bin</code> để upload lên CoreIOT (không nạp bản <code>1.0.1</code> bằng cáp).</p>
+<p><strong>10.3 Upload:</strong> menu <strong>OTA updates</strong> → <strong>+</strong> → điền:
+- Title <code>greenhouse-node1</code>
+- Version <code>1.0.1</code>
+- Device profile <code>Profile_Node1</code>
+- Package type <strong>Firmware</strong>
+- Upload binary file: chọn <code>.bin</code>
+- Checksum: để tự tính</p>
+<p>Lặp với <code>greenhouse-node2</code> / <code>Profile_Node2</code>. Cặp <em>Title + Version</em> phải duy nhất.</p>
+<p><strong>10.4 Gán cho device:</strong> Devices → <code>Node1</code> → Details → sửa → <strong>Assigned firmware</strong> chọn <code>greenhouse-node1 1.0.1</code> → Save. (Gán ở device ghi đè gán ở profile; khi test nên gán ở device.)</p>
+<p><strong>10.5 Quan sát:</strong> trên CoreIOT xem <code>fw_state</code> đi qua DOWNLOADING → DOWNLOADED → VERIFIED → UPDATING → UPDATED (tên chính xác cần xác nhận trên CoreIOT thật) và <code>current_fw_version</code> đổi sang <code>1.0.1</code>. Trên Serial thấy các dòng <code>[OTA]</code>. Đo thời gian từ lúc gán đến lúc <code>UPDATED</code> (≥ 3 lần) và ghi kích thước <code>.bin</code>.</p>
+<p><strong>10.6 Thử lỗi (tùy chọn):</strong> ngắt Wi-Fi giữa chừng → thiết bị vẫn chạy bản cũ, báo <code>FAILED</code>; gán lại thì tải lại được.</p>
+<ul>
+<li class="task"><label><input type="checkbox" data-i="14"> Ảnh trước/sau → <code>docs/evidence/T14/before.png</code>, <code>after.png</code>; log → <code>ota_log.txt</code>; video → <code>ota_demo.mp4</code></li>
+<li class="task"><label><input type="checkbox" data-i="15"> Số đo → <code>docs/measurements/ota_time.csv</code></li>
+</ul>
+<hr />
+<h2 id="11-xuat-file-va-minh-chung">11. Xuất file và minh chứng</h2>
+<ol>
+<li>Export dashboard, 2 rule chain (và device profile nếu có nút Export) vào <code>cloud/</code>.</li>
+<li>Kiểm tra không lộ token: <code>grep -ri token cloud/*.json</code> phải trống (hoặc chỉ là từ khóa, không phải giá trị).</li>
+<li>Cập nhật <code>cloud/notes.md</code> (ngày export, cách import lại) và bảng trạng thái trong <code>CLAUDE.md</code>.</li>
+<li>Cập nhật báo cáo: Mục 3.6.1–3.6.3 và bảng tự đánh giá (đổi "Chưa" thành "Có" <strong>chỉ khi</strong> đã có ảnh/log).</li>
+</ol>
+<p>Danh sách minh chứng tổng hợp:</p>
+<table>
+<thead>
+<tr>
+<th>Mã</th>
+<th>File</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>T11</td>
+<td><code>latest_telemetry_node1/2.png</code>, <code>dashboard.png</code>, <code>rpc_demo.mp4</code>, <code>serial_node1/2.txt</code>, <code>cloud/dashboard.json</code></td>
+</tr>
+<tr>
+<td>T12</td>
+<td><code>profiles.png</code>, <code>relation.png</code>, <code>rulechain_node1/2.png</code>, <code>rulechain_demo.mp4</code>, <code>cloud/rulechain_node1/2.json</code></td>
+</tr>
+<tr>
+<td>T13</td>
+<td><code>alarm_active.png</code>, <code>alarm_cleared.png</code>, <code>notification.png</code></td>
+</tr>
+<tr>
+<td>T14</td>
+<td><code>before.png</code>, <code>after.png</code>, <code>ota_log.txt</code>, <code>ota_demo.mp4</code>, <code>docs/measurements/ota_time.csv</code></td>
+</tr>
+</tbody>
+</table>
+<p>Ảnh nên thấy rõ giờ hệ thống và tên device, <strong>không lộ token</strong>.</p>
+<hr />
+<h2 id="12-su-co-thuong-gap">12. Sự cố thường gặp</h2>
+<table>
+<thead>
+<tr>
+<th>Triệu chứng</th>
+<th>Kiểm tra theo thứ tự</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Device không Active</td>
+<td>Token đúng; host/cổng theo Check connectivity; Wi-Fi 2.4 GHz; Serial <code>state=5</code> = token sai</td>
+</tr>
+<tr>
+<td>Có dữ liệu nhưng dashboard trống</td>
+<td>Alias trỏ đúng device; tên khóa widget khớp telemetry; timewindow Realtime</td>
+</tr>
+<tr>
+<td>Widget RPC báo timeout</td>
+<td>Thiết bị online; firmware subscribe <code>v1/devices/me/rpc/request/+</code>; Serial thấy <code>[RPC]</code></td>
+</tr>
+<tr>
+<td>Alarm không tạo</td>
+<td>Alarm rule gắn trên <strong>profile</strong>; key type Time series; tên khóa đúng; giá trị thật vượt ngưỡng</td>
+</tr>
+<tr>
+<td>RuleChain không chạy</td>
+<td>Đã gắn Default rule chain (8.4); có Device Profile Node; xem Debug</td>
+</tr>
+<tr>
+<td>Không có notification</td>
+<td>Rule Alarm đã bật; Recipients có tài khoản bạn; kênh Web bật; xem biểu tượng chuông</td>
+</tr>
+<tr>
+<td>OTA không bắt đầu</td>
+<td>Gói đúng profile; đã gán cho device; board dùng partition <code>min_spiffs</code>; Title/Version khác bản đang chạy</td>
+</tr>
+<tr>
+<td>Mất kết nối ngẫu nhiên</td>
+<td>Hai board dùng chung token hoặc client ID; Wi-Fi yếu (xem <code>rssi</code>)</td>
+</tr>
+</tbody>
+</table>
+<p>Tài liệu tham khảo: ThingsBoard MQTT Device API (https://thingsboard.io/docs/reference/mqtt-api/), OTA updates (https://thingsboard.io/docs/user-guide/ota-updates/), Rule engine action nodes (https://thingsboard.io/docs/reference/rule-engine/nodes/action/; link lấy từ <code>COREIOT_SETUP.md</code>); chi tiết hơn nằm ở <code>COREIOT_SETUP.md</code> và <code>cloud/COREIOT_CHECKLIST.md</code>.</p></main></div>
+<script>
+(function(){
+  var key="coreiot-guide:"+location.pathname, saved={};
+  try{saved=JSON.parse(localStorage.getItem(key)||"{}")}catch(e){}
+  var boxes=[].slice.call(document.querySelectorAll('li.task input'));
+  function upd(){document.getElementById('done').textContent=boxes.filter(function(b){return b.checked}).length;document.getElementById('total').textContent=boxes.length}
+  boxes.forEach(function(b){b.checked=!!saved[b.dataset.i];b.addEventListener('change',function(){saved[b.dataset.i]=b.checked;try{localStorage.setItem(key,JSON.stringify(saved))}catch(e){};upd()})});
+  upd();
+  document.querySelectorAll('pre').forEach(function(p){var b=document.createElement('button');b.className='cp';b.textContent='Copy';
+    b.onclick=function(){navigator.clipboard.writeText(p.innerText.replace(/Copy$/,'').trim()).then(function(){b.textContent='Đã copy';setTimeout(function(){b.textContent='Copy'},1200)})};p.appendChild(b)});
+})();
+</script></body></html>
