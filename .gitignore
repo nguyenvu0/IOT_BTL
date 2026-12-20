@@ -54,3 +54,6 @@ ThongBao_BaiTapLon_IoT.docx
 docs/video/thu_am/recordings/
 docs/video/thu_am/_tmp/
 docs/video/hyperframes/.hyperframes/
+
+# Giong doc TTS ban nhap (video nop dung giong nhom tu thu)
+docs/video/hyperframes/voice/
